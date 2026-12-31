@@ -2,7 +2,7 @@
 
 ## Názov
 
-Avorythm — živý dabing a titulky pomocou AI
+Stream2Heart — živý dabing a titulky pomocou AI
 
 ## Krátky opis
 
@@ -10,7 +10,7 @@ Preklad vybranej karty pomocou AI: živý dabing, dvojjazyčné titulky a synchr
 
 ## Podrobný opis
 
-Sledujte kurzy, videá a filmy alebo počúvajte podcasty vo svojom jazyku. Avorythm používa AI na preklad zvuku z karty prehliadača, ktorú výslovne vyberiete. Počúvajte živý dabing, zobrazte si titulky v pôvodnom jazyku aj ich preklad alebo si nechajte pôvodný zvuk a čítajte iba preklad.
+Sledujte kurzy, videá a filmy alebo počúvajte podcasty vo svojom jazyku. Stream2Heart používa AI na preklad zvuku z karty prehliadača, ktorú výslovne vyberiete. Počúvajte živý dabing, zobrazte si titulky v pôvodnom jazyku aj ich preklad alebo si nechajte pôvodný zvuk a čítajte iba preklad.
 
 Vyberte si prehrávanie s nízkym oneskorením na pôvodnej stránke alebo synchronizované nahrávanie s prehrávačom. Synchronizované nahrávanie beží s predstihom, zatiaľ čo v samostatnom prehrávači môžete pozastaviť prehrávanie, preskakovať na iné miesto a prejsť do režimu celej obrazovky. Nahrávanie môžete ukončiť ručne.
 
@@ -20,13 +20,13 @@ Rozšírenie funguje samostatne, bez počítačovej aplikácie, Python, FFmpeg, 
 
 Nastavenie: v nastaveniach zadajte vlastný kľúč API pre Gemini zo služby Google AI Studio, výslovne udeľte súhlas s odosielaním zvuku z vybranej karty do Google Gemini, zvoľte jazyk a stlačte Spustiť. Voliteľný presný režim používa Groq Whisper na prepis, Gemini na preklad textu a Gemini 3.8 Flash TTS na tvorbu reči. Vyžaduje kľúč Groq, voliteľné povolenie prístupu k hostiteľovi a samostatný súhlas so spracovaním zvuku.
 
-Ochrana súkromia: zachytávanie sa začne až po udelení súhlasu a stlačení tlačidla Spustiť. Zvuk a prepisy z vybranej karty sa odosielajú priamo poskytovateľom AI potrebným na požadované spracovanie, nikdy nie správcovi Avorythm. Bez reklám, analytiky či sprostredkovacieho servera prevádzkovaného vývojárom.
+Ochrana súkromia: zachytávanie sa začne až po udelení súhlasu a stlačení tlačidla Spustiť. Zvuk a prepisy z vybranej karty sa odosielajú priamo poskytovateľom AI potrebným na požadované spracovanie, nikdy nie správcovi Stream2Heart. Bez reklám, analytiky či sprostredkovacieho servera prevádzkovaného vývojárom.
 
 Kľúče API sa predvolene uchovávajú iba počas relácie. Zapamätanie kľúča každého poskytovateľa v tomto zariadení je samostatne voliteľné a predvolene vypnuté. Uložené kópie sa nesynchronizujú a rozšírenie ich nešifruje. Vypnutím zapamätania sa odstráni kópia v zariadení; vymazaním kľúča sa odstráni kópia v zariadení aj v relácii.
 
-Bežné nahrávanie so štyrmi výstupmi je predvolene vypnuté. Synchronizovaný režim nahráva lokálne na účely prehrávania a exportu a v súkromnom úložisku Chrome uchováva iba posledný záznam. Stiahnuté súbory sa ukladajú do priečinka Downloads/Avorythm.
+Bežné nahrávanie so štyrmi výstupmi je predvolene vypnuté. Synchronizovaný režim nahráva lokálne na účely prehrávania a exportu a v súkromnom úložisku Chrome uchováva iba posledný záznam. Stiahnuté súbory sa ukladajú do priečinka Downloads/Stream2Heart.
 
-Avorythm je bezplatný a má otvorený zdrojový kód. Bezplatné kvóty a dostupnosť modelov externých služieb AI sa môžu meniť. Živé spracovanie si vyžaduje čas na prenos cez sieť a nezaručuje nulové oneskorenie ani dokonalý preklad; dôležitý obsah si overte. Médiá chránené technológiou DRM a interné stránky prehliadača môžu brániť zachytávaniu.
+Stream2Heart je bezplatný a má otvorený zdrojový kód. Bezplatné kvóty a dostupnosť modelov externých služieb AI sa môžu meniť. Živé spracovanie si vyžaduje čas na prenos cez sieť a nezaručuje nulové oneskorenie ani dokonalý preklad; dôležitý obsah si overte. Médiá chránené technológiou DRM a interné stránky prehliadača môžu brániť zachytávaniu.
 
 Zdrojový kód: https://github.com/finedesignz/avorythm
 

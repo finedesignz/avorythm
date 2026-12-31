@@ -102,7 +102,7 @@ test('Gemini Live applies its caption calibration once before playback and downl
   assert.deepEqual(started, {ok: true});
   assert.equal(files.has('avorythm-capture-stale.webm'), false);
   assert.equal(files.has('avorythm-sync-artifact-stale-timeline.json'), false);
-  assert.equal(files.has('unrelated-user-file.bin'), true, 'cleanup must stay inside Avorythm-owned files');
+  assert.equal(files.has('unrelated-user-file.bin'), true, 'cleanup must stay inside Stream2Heart-owned files');
   assert.equal(
     [...files.keys()].filter((name) => name.startsWith('avorythm-capture-')).length,
     1,

@@ -2,7 +2,7 @@
 
 ## Name
 
-Avorythm — KI-Live-Übersetzung & Untertitel
+Stream2Heart — KI-Live-Übersetzung & Untertitel
 
 ## Kurzbeschreibung
 
@@ -10,7 +10,7 @@ Tab-Audio mit KI übersetzen: Live-Vertonung, zweisprachige Untertitel, getrennt
 
 ## Ausführliche Beschreibung
 
-Sehen Sie Kurse, Videos und Filme oder hören Sie Podcasts in Ihrer Sprache. Avorythm übersetzt mit KI den Ton des Browser-Tabs, den Sie selbst auswählen. Hören Sie die Übersetzung als Live-Vertonung, lesen Sie Original- und übersetzte Untertitel oder behalten Sie den Originalton und lesen Sie nur die Übersetzung.
+Sehen Sie Kurse, Videos und Filme oder hören Sie Podcasts in Ihrer Sprache. Stream2Heart übersetzt mit KI den Ton des Browser-Tabs, den Sie selbst auswählen. Hören Sie die Übersetzung als Live-Vertonung, lesen Sie Original- und übersetzte Untertitel oder behalten Sie den Originalton und lesen Sie nur die Übersetzung.
 
 Die Erweiterung bietet 79 Zielsprachen, darunter Deutsch, Englisch, Persisch, Arabisch, vereinfachtes und traditionelles Chinesisch, Französisch, Italienisch, Spanisch, Russisch, Japanisch, Koreanisch, Türkisch, Portugiesisch, Hindi, Urdu und viele weitere.
 
@@ -25,11 +25,11 @@ Die Erweiterung funktioniert eigenständig: keine Desktop-App, kein Python, FFmp
 
 So starten Sie: Hinterlegen Sie Ihren eigenen Gemini-API-Schlüssel aus Google AI Studio in den Einstellungen, erlauben Sie ausdrücklich die Übermittlung des ausgewählten Tab-Audios an Google Gemini, wählen Sie eine Sprache und klicken Sie auf Start. Der optionale präzise Weg verwendet Groq Whisper zur Transkription, Gemini zur Textübersetzung und Gemini 3.8 Flash TTS zur Spracherzeugung. Dafür benötigen Sie einen Groq-Schlüssel, eine optionale Website-/Host-Berechtigung und eine separate Einwilligung zur Audioverarbeitung.
 
-Datenschutz: Die Erfassung beginnt erst nach Ihrer Einwilligung und einem Klick auf Start. Audio und Transkripte des ausgewählten Tabs gehen direkt an die benötigten KI-Dienste, niemals an den Avorythm-Entwickler. Es gibt keine Werbung, Nutzungsanalyse oder vom Entwickler betriebenen Vermittlungsserver. API-Schlüssel bleiben standardmäßig nur für die Browsersitzung gespeichert. Sie können jeden Anbieterschlüssel optional auf diesem Gerät merken lassen. Gespeicherte Kopien werden weder synchronisiert noch von der Erweiterung verschlüsselt. Das Deaktivieren löscht die Gerätekopie; das Löschen des Schlüssels entfernt sowohl die Geräte- als auch die Sitzungskopie.
+Datenschutz: Die Erfassung beginnt erst nach Ihrer Einwilligung und einem Klick auf Start. Audio und Transkripte des ausgewählten Tabs gehen direkt an die benötigten KI-Dienste, niemals an den Stream2Heart-Entwickler. Es gibt keine Werbung, Nutzungsanalyse oder vom Entwickler betriebenen Vermittlungsserver. API-Schlüssel bleiben standardmäßig nur für die Browsersitzung gespeichert. Sie können jeden Anbieterschlüssel optional auf diesem Gerät merken lassen. Gespeicherte Kopien werden weder synchronisiert noch von der Erweiterung verschlüsselt. Das Deaktivieren löscht die Gerätekopie; das Löschen des Schlüssels entfernt sowohl die Geräte- als auch die Sitzungskopie.
 
-Die gewöhnliche Aufnahme der vier Ausgaben ist standardmäßig ausgeschaltet. Der synchronisierte Modus zeichnet lokal für Wiedergabe und Export auf und behält nur die letzte Aufnahme im privaten Chrome-Speicher. Heruntergeladene Dateien landen in Downloads/Avorythm.
+Die gewöhnliche Aufnahme der vier Ausgaben ist standardmäßig ausgeschaltet. Der synchronisierte Modus zeichnet lokal für Wiedergabe und Export auf und behält nur die letzte Aufnahme im privaten Chrome-Speicher. Heruntergeladene Dateien landen in Downloads/Stream2Heart.
 
-Avorythm ist kostenlos und Open Source. Kostenlose Kontingente und die Modellverfügbarkeit externer Anbieter können sich ändern. Live-Verarbeitung benötigt Netzwerkzeit und garantiert weder null Verzögerung noch perfekte Übersetzungen. Prüfen Sie wichtige Inhalte selbst. DRM-geschützte Medien und interne Browserseiten können die Erfassung verhindern.
+Stream2Heart ist kostenlos und Open Source. Kostenlose Kontingente und die Modellverfügbarkeit externer Anbieter können sich ändern. Live-Verarbeitung benötigt Netzwerkzeit und garantiert weder null Verzögerung noch perfekte Übersetzungen. Prüfen Sie wichtige Inhalte selbst. DRM-geschützte Medien und interne Browserseiten können die Erfassung verhindern.
 
 Quellcode: https://github.com/finedesignz/avorythm
 

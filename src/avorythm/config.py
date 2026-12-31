@@ -12,11 +12,11 @@ from dotenv import load_dotenv
 
 from .models import Settings
 
-APP_NAME = "Avorythm"
+APP_NAME = "Stream2Heart"
 LEGACY_APP_NAMES = ("Lingora", "Dubira", "Voxilyra", "LingoDub")
 KEYRING_SERVICES = {
-    "gemini": "Avorythm Gemini API",
-    "groq": "Avorythm Groq API",
+    "gemini": "Stream2Heart Gemini API",
+    "groq": "Stream2Heart Groq API",
 }
 LEGACY_KEYRING_SERVICES = {
     "gemini": (

@@ -56,7 +56,7 @@ foreach ($size in 16, 32, 48, 128) {
 }
 $handle = $master.GetHicon()
 $windowsIcon = [Drawing.Icon]::FromHandle($handle)
-$iconStream = [IO.File]::Create((Join-Path $resolvedOutput "Avorythm.ico"))
+$iconStream = [IO.File]::Create((Join-Path $resolvedOutput "Stream2Heart.ico"))
 $windowsIcon.Save($iconStream)
 $iconStream.Dispose()
 $windowsIcon.Dispose()

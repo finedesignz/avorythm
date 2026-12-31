@@ -33,7 +33,7 @@ def client(
     monkeypatch.setattr("avorythm.api.DeviceCatalog.scan", catalog)
     static = tmp_path / "static"
     static.mkdir()
-    (static / "index.html").write_text("Avorythm", encoding="utf-8")
+    (static / "index.html").write_text("Stream2Heart", encoding="utf-8")
     return TestClient(
         create_app(
             store,

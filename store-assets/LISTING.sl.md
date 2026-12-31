@@ -2,7 +2,7 @@
 
 ## Ime
 
-Avorythm — Sprotna govorna sinhronizacija in podnapisi z AI
+Stream2Heart — Sprotna govorna sinhronizacija in podnapisi z AI
 
 ## Kratek opis
 
@@ -10,7 +10,7 @@ Prevajanje z AI za izbrani zavihek: sprotna govorna sinhronizacija, dvojezični 
 
 ## Podroben opis
 
-Oglejte si tečaje, videoposnetke in filme ali poslušajte podkaste v svojem jeziku. Avorythm z AI prevaja zvok iz zavihka brskalnika, ki ga izrecno izberete. Poslušajte sproti sinhroniziran govor, spremljajte izvirne in prevedene podnapise ali obdržite izvirni zvok in berite samo prevod.
+Oglejte si tečaje, videoposnetke in filme ali poslušajte podkaste v svojem jeziku. Stream2Heart z AI prevaja zvok iz zavihka brskalnika, ki ga izrecno izberete. Poslušajte sproti sinhroniziran govor, spremljajte izvirne in prevedene podnapise ali obdržite izvirni zvok in berite samo prevod.
 
 Izberite predvajanje z majhno zakasnitvijo na izvirni strani ali usklajeno snemanje s predvajalnikom. Pri usklajenem snemanju zajem poteka vnaprej, neodvisni predvajalnik pa omogoča premor, preskakovanje po posnetku in celozaslonski prikaz. Snemanje lahko končate ročno.
 
@@ -20,13 +20,13 @@ Razširitev deluje samostojno, brez namizne aplikacije, Python, FFmpeg, localhos
 
 Nastavitev: v nastavitve vnesite svoj ključ API za Gemini iz Google AI Studio, izrecno privolite v pošiljanje zvoka iz izbranega zavihka storitvi Google Gemini, izberite jezik in pritisnite Start. Neobvezni natančni način uporablja Groq Whisper za prepis, Gemini za prevajanje besedila in Gemini 3.8 Flash TTS za govor. Zanj potrebujete ključ Groq, neobvezno dovoljenje za dostop do gostitelja in ločeno privolitev za pošiljanje zvoka.
 
-Zasebnost: zajem se začne šele po privolitvi in pritisku na Start. Zvok iz izbranega zavihka in prepisi se pošljejo neposredno ponudnikom AI, potrebnim za zahtevano obdelavo, nikoli vzdrževalcu razširitve Avorythm. Brez oglasov, analitike ali posredniškega strežnika, ki bi ga upravljal razvijalec.
+Zasebnost: zajem se začne šele po privolitvi in pritisku na Start. Zvok iz izbranega zavihka in prepisi se pošljejo neposredno ponudnikom AI, potrebnim za zahtevano obdelavo, nikoli vzdrževalcu razširitve Stream2Heart. Brez oglasov, analitike ali posredniškega strežnika, ki bi ga upravljal razvijalec.
 
 Ključi API se privzeto hranijo samo za čas seje. Shranjevanje ključa posameznega ponudnika v tej napravi lahko omogočite ločeno; privzeto je izklopljeno. Shranjene kopije se ne sinhronizirajo in jih razširitev ne šifrira. Če shranjevanje izklopite, se kopija v napravi izbriše; če ključ počistite, se izbrišeta kopiji v napravi in seji.
 
-Običajno snemanje s štirimi izhodnimi datotekami je privzeto izklopljeno. Usklajeni način snema lokalno za predvajanje in izvoz ter v zasebni shrambi brskalnika Chrome ohrani samo zadnji zajem. Prenesene datoteke se shranijo v Downloads/Avorythm.
+Običajno snemanje s štirimi izhodnimi datotekami je privzeto izklopljeno. Usklajeni način snema lokalno za predvajanje in izvoz ter v zasebni shrambi brskalnika Chrome ohrani samo zadnji zajem. Prenesene datoteke se shranijo v Downloads/Stream2Heart.
 
-Avorythm je brezplačen in odprtokoden. Brezplačne kvote in razpoložljivost modelov zunanjih storitev AI se lahko spremenijo. Sprotna obdelava zahteva čas za omrežni prenos in ne zagotavlja delovanja brez zakasnitve ali popolnega prevoda; pomembno vsebino preverite. Mediji, zaščiteni z DRM, in notranje strani brskalnika lahko preprečijo zajem.
+Stream2Heart je brezplačen in odprtokoden. Brezplačne kvote in razpoložljivost modelov zunanjih storitev AI se lahko spremenijo. Sprotna obdelava zahteva čas za omrežni prenos in ne zagotavlja delovanja brez zakasnitve ali popolnega prevoda; pomembno vsebino preverite. Mediji, zaščiteni z DRM, in notranje strani brskalnika lahko preprečijo zajem.
 
 Izvorna koda: https://github.com/finedesignz/avorythm
 

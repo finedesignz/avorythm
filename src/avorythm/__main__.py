@@ -31,7 +31,7 @@ class NativeApi:
     def show_subtitles(self, width: int = 720, height: int = 180) -> bool:
         if self._subtitle_window is None and self._webview is not None:
             self._subtitle_window = self._webview.create_window(
-                "Avorythm Subtitles",
+                "Stream2Heart Subtitles",
                 "http://127.0.0.1:8765/subtitle-window.html",
                 js_api=self,
                 width=720,
@@ -63,7 +63,7 @@ class NativeApi:
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Avorythm desktop application")
+    parser = argparse.ArgumentParser(description="Stream2Heart desktop application")
     parser.add_argument("--no-browser", action="store_true")
     parser.add_argument("--browser", action="store_true", help="open in the default browser")
     return parser.parse_args()
@@ -75,7 +75,7 @@ def running_app() -> str:
             payload = json.loads(response.read().decode("utf-8"))
             if response.status != 200 or payload.get("status") != "ok":
                 return "none"
-            return "avorythm" if payload.get("app") == "Avorythm" else "legacy"
+            return "avorythm" if payload.get("app") == "Stream2Heart" else "legacy"
     except (OSError, ValueError, urllib.error.URLError):
         return "none"
 
@@ -92,7 +92,7 @@ def stop_legacy_app() -> None:
         if running_app() == "none":
             return
         time.sleep(0.1)
-    raise SystemExit("Close the older translation process before starting Avorythm.")
+    raise SystemExit("Close the older translation process before starting Stream2Heart.")
 
 
 def main() -> None:
@@ -136,10 +136,10 @@ def main() -> None:
         if app_is_running():
             break
         if not thread.is_alive():
-            raise SystemExit("Avorythm local server could not start.")
+            raise SystemExit("Stream2Heart local server could not start.")
         time.sleep(0.05)
     else:
-        raise SystemExit("Avorythm local server did not become ready.")
+        raise SystemExit("Stream2Heart local server did not become ready.")
 
     try:
         import webview  # type: ignore[import-not-found]
@@ -147,7 +147,7 @@ def main() -> None:
         native_api = NativeApi(webview)
         webview.settings["ALLOW_DOWNLOADS"] = True
         main_window = webview.create_window(
-            "Avorythm",
+            "Stream2Heart",
             "http://127.0.0.1:8765",
             js_api=native_api,
             width=1360,
@@ -156,7 +156,7 @@ def main() -> None:
             background_color="#070914",
         )
         if main_window is None:
-            raise RuntimeError("Avorythm native window could not be created")
+            raise RuntimeError("Stream2Heart native window could not be created")
         def close_native_windows() -> None:
             server.should_exit = True
             if native_api._subtitle_window is not None:

@@ -2,7 +2,7 @@
 
 ## Nom
 
-Avorythm — Doblatge en directe i subtítols amb IA
+Stream2Heart — Doblatge en directe i subtítols amb IA
 
 ## Descripció breu
 
@@ -10,7 +10,7 @@ Traducció amb IA de la pestanya seleccionada: doblatge en directe, subtítols b
 
 ## Descripció detallada
 
-Mira cursos, vídeos i pel·lícules o escolta pòdcasts en la teva llengua. Avorythm utilitza IA per traduir l’àudio de la pestanya del navegador que seleccionis expressament. Escolta la veu doblada en directe, consulta els subtítols originals i traduïts o mantén l’àudio original i llegeix només la traducció.
+Mira cursos, vídeos i pel·lícules o escolta pòdcasts en la teva llengua. Stream2Heart utilitza IA per traduir l’àudio de la pestanya del navegador que seleccionis expressament. Escolta la veu doblada en directe, consulta els subtítols originals i traduïts o mantén l’àudio original i llegeix només la traducció.
 
 Tria entre la reproducció de baixa latència a la pàgina original i el gravador i reproductor sincronitzats. La captura sincronitzada va per davant de la reproducció, mentre que el reproductor independent permet posar el vídeo en pausa, desplaçar-se per la gravació i veure’l a pantalla completa. També pots acabar la gravació manualment.
 
@@ -20,13 +20,13 @@ L’extensió funciona de manera independent, sense l’aplicació d’escriptor
 
 Configuració: introdueix a Configuració la teva clau d’API de Gemini, obtinguda a Google AI Studio; dona el consentiment exprés per enviar l’àudio de la pestanya seleccionada a Google Gemini; tria una llengua i prem Inicia. El mode de precisió opcional utilitza Groq Whisper per transcriure, Gemini per traduir el text i Gemini 3.8 Flash TTS per generar la veu. Requereix una clau de Groq, un permís opcional d’accés a l’amfitrió i un consentiment separat per a l’àudio.
 
-Privadesa: la captura només comença després que hagis donat el consentiment i premut Inicia. L’àudio de la pestanya seleccionada i les transcripcions s’envien directament als proveïdors d’IA necessaris per al processament sol·licitat, mai al responsable d’Avorythm. Sense anuncis, analítica ni cap servidor intermediari gestionat pel desenvolupador.
+Privadesa: la captura només comença després que hagis donat el consentiment i premut Inicia. L’àudio de la pestanya seleccionada i les transcripcions s’envien directament als proveïdors d’IA necessaris per al processament sol·licitat, mai al responsable d’Stream2Heart. Sense anuncis, analítica ni cap servidor intermediari gestionat pel desenvolupador.
 
 Per defecte, les claus d’API només es conserven durant la sessió. L’opció de recordar la clau de cada proveïdor en aquest dispositiu és independent, opcional i està desactivada per defecte. Les còpies desades no se sincronitzen ni són xifrades per l’extensió. Si desactives l’opció de recordar una clau, se’n suprimeix la còpia del dispositiu; si esborres una clau, se’n suprimeixen tant la còpia del dispositiu com la de la sessió.
 
-La gravació convencional amb quatre sortides està desactivada per defecte. El mode sincronitzat grava localment per permetre la reproducció i l’exportació, i només conserva la captura més recent a l’emmagatzematge privat de Chrome. Els fitxers descarregats es desen a Downloads/Avorythm.
+La gravació convencional amb quatre sortides està desactivada per defecte. El mode sincronitzat grava localment per permetre la reproducció i l’exportació, i només conserva la captura més recent a l’emmagatzematge privat de Chrome. Els fitxers descarregats es desen a Downloads/Stream2Heart.
 
-Avorythm és gratuït i de codi obert. Les quotes gratuïtes i la disponibilitat dels models dels serveis externs d’IA poden canviar. El processament en directe necessita temps de connexió i no garanteix una latència nul·la ni una traducció perfecta; verifica la informació important. Els continguts protegits amb DRM i les pàgines internes del navegador poden impedir la captura.
+Stream2Heart és gratuït i de codi obert. Les quotes gratuïtes i la disponibilitat dels models dels serveis externs d’IA poden canviar. El processament en directe necessita temps de connexió i no garanteix una latència nul·la ni una traducció perfecta; verifica la informació important. Els continguts protegits amb DRM i les pàgines internes del navegador poden impedir la captura.
 
 Codi font: https://github.com/finedesignz/avorythm
 

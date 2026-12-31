@@ -1,18 +1,18 @@
-# Guida di Avorythm
+# Guida di Stream2Heart
 
 [English](HELP.md) · [فارسی](HELP.fa.md) · [简体中文](HELP.zh-CN.md) · [Privacy](../PRIVACY.md)
 
-Avorythm è composto da due prodotti indipendenti: l’app desktop per programmi e file locali e l’estensione Chrome/Edge che traduce solo la scheda scelta esplicitamente. L’estensione non richiede app desktop, Python, FFmpeg o localhost.
+Stream2Heart è composto da due prodotti indipendenti: l’app desktop per programmi e file locali e l’estensione Chrome/Edge che traduce solo la scheda scelta esplicitamente. L’estensione non richiede app desktop, Python, FFmpeg o localhost.
 
 ## Lingue e privacy
 
-Sono disponibili inglese, persiano, arabo, cinese semplificato/tradizionale, tedesco, francese, italiano, spagnolo, russo, giapponese, coreano, turco, portoghese, olandese, polacco, ucraino, hindi, urdu, ebraico, indonesiano, malese, vietnamita, tailandese e altre lingue. Le chiavi Google e Groq restano nella sessione del browser per impostazione predefinita; la registrazione è disattivata. Avorythm non invia contenuti al manutentore e non usa pubblicità o analytics.
+Sono disponibili inglese, persiano, arabo, cinese semplificato/tradizionale, tedesco, francese, italiano, spagnolo, russo, giapponese, coreano, turco, portoghese, olandese, polacco, ucraino, hindi, urdu, ebraico, indonesiano, malese, vietnamita, tailandese e altre lingue. Le chiavi Google e Groq restano nella sessione del browser per impostazione predefinita; la registrazione è disattivata. Stream2Heart non invia contenuti al manutentore e non usa pubblicità o analytics.
 
 ## App desktop
 
 1. Scarica il pacchetto dal [pagina Releases](https://github.com/finedesignz/avorythm/releases). L’installer Windows include FFmpeg.
 2. Apri Advanced settings, inserisci una chiave Gemini e salvala. Per i file aggiungi anche una chiave Groq Whisper.
-3. Per tradurre VLC o un’altra app in diretta, instrada l’uscita dell’app verso un dispositivo loopback/monitor e sceglilo come ingresso Avorythm. I file caricati non richiedono dispositivi virtuali.
+3. Per tradurre VLC o un’altra app in diretta, instrada l’uscita dell’app verso un dispositivo loopback/monitor e sceglilo come ingresso Stream2Heart. I file caricati non richiedono dispositivi virtuali.
 4. In File Studio scegli lingua, voce e **Precise sync** o **Fast**. Al termine scarica `original.wav`, `dubbed.wav`, `source.srt` e `translated.srt`.
 
 I quattro canali sono indipendenti: puoi combinare audio originale, doppiaggio, sottotitoli sorgente e tradotti, regolare i volumi e aprire la finestra dei sottotitoli mobile e ridimensionabile.

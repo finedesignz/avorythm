@@ -138,7 +138,7 @@ jobs:
         shell: pwsh
         run: |
           $target = Join-Path $env:RUNNER_TEMP "avorythm-extension-package"
-          Expand-Archive -LiteralPath dist/Avorythm-Extension.zip -DestinationPath $target
+          Expand-Archive -LiteralPath dist/Stream2Heart-Extension.zip -DestinationPath $target
           foreach ($required in @("manifest.json", "LICENSE", "THIRD_PARTY_NOTICES.md", "licenses/OFL-Vazirmatn.txt")) {
             if (-not (Test-Path -LiteralPath (Join-Path $target $required) -PathType Leaf)) {
               throw "Extension package is missing $required"
@@ -149,7 +149,7 @@ jobs:
           if ($manifest.version -ne $tagVersion) {
             throw "Extension package version $($manifest.version) does not match tag $tagVersion"
           }
-          if (Test-Path -LiteralPath (Join-Path $target "icons/Avorythm.ico")) {
+          if (Test-Path -LiteralPath (Join-Path $target "icons/Stream2Heart.ico")) {
             throw "Windows-only ICO must not be included in the Chrome package"
           }
       - name: Install Inno Setup
@@ -172,13 +172,13 @@ jobs:
       - name: Mark installer as unsigned
         if: runner.os == 'Windows'
         shell: pwsh
-        run: Move-Item -LiteralPath dist/Avorythm-Setup-x64.exe -Destination dist/Avorythm-Setup-x64-unsigned.exe
+        run: Move-Item -LiteralPath dist/Stream2Heart-Setup-x64.exe -Destination dist/Stream2Heart-Setup-x64-unsigned.exe
       - uses: actions/upload-artifact@v7
         with:
           name: release-${{ matrix.artifact }}
           path: |
-            dist/Avorythm-*.zip
-            dist/Avorythm-Setup-x64*.exe
+            dist/Stream2Heart-*.zip
+            dist/Stream2Heart-Setup-x64*.exe
           if-no-files-found: error
 
   publish:
@@ -195,7 +195,7 @@ jobs:
           merge-multiple: true
       - name: Create checksums
         working-directory: dist
-        run: sha256sum Avorythm-* > SHA256SUMS.txt
+        run: sha256sum Stream2Heart-* > SHA256SUMS.txt
       - uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ env.RELEASE_TAG }}
@@ -203,8 +203,8 @@ jobs:
           body: |
             The Windows installer is not code-signed. See the [privacy policy](https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md).
           files: |
-            dist/Avorythm-*.zip
-            dist/Avorythm-Setup-x64*.exe
+            dist/Stream2Heart-*.zip
+            dist/Stream2Heart-Setup-x64*.exe
             dist/SHA256SUMS.txt
 
   # Optional: upload the Chrome extension to the Chrome Web Store and submit it for
@@ -233,7 +233,7 @@ jobs:
           merge-multiple: true
       - name: Check the package matches the tag
         run: |
-          version=$(unzip -p dist/Avorythm-Extension.zip manifest.json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).version))')
+          version=$(unzip -p dist/Stream2Heart-Extension.zip manifest.json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).version))')
           test "$version" = "${RELEASE_TAG#v}" || { echo "Package version $version does not match $RELEASE_TAG"; exit 1; }
       - name: Upload and submit for review
         env:
@@ -243,4 +243,4 @@ jobs:
           CWS_PUBLISHER_ID: ${{ secrets.CWS_PUBLISHER_ID }}
           CWS_EXTENSION_ID: ${{ secrets.CWS_EXTENSION_ID }}
           CWS_PUBLISH_TYPE: ${{ vars.CWS_PUBLISH_TYPE || 'DEFAULT_PUBLISH' }}
-        run: node scripts/publish-webstore.mjs dist/Avorythm-Extension.zip
+        run: node scripts/publish-webstore.mjs dist/Stream2Heart-Extension.zip

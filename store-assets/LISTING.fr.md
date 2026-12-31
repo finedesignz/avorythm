@@ -2,7 +2,7 @@
 
 ## Nom
 
-Avorythm — Doublage et sous-titres en direct par IA
+Stream2Heart — Doublage et sous-titres en direct par IA
 
 ## Description courte
 
@@ -10,7 +10,7 @@ Traduisez l’audio d’un onglet par IA : doublage en direct, sous-titres bilin
 
 ## Description détaillée
 
-Regardez des cours, des vidéos et des films, ou écoutez des podcasts dans votre langue. Avorythm utilise l’IA pour traduire l’audio de l’onglet que vous choisissez vous-même. Écoutez le doublage en direct, affichez les sous-titres d’origine et leur traduction, ou conservez le son original et lisez simplement le texte traduit.
+Regardez des cours, des vidéos et des films, ou écoutez des podcasts dans votre langue. Stream2Heart utilise l’IA pour traduire l’audio de l’onglet que vous choisissez vous-même. Écoutez le doublage en direct, affichez les sous-titres d’origine et leur traduction, ou conservez le son original et lisez simplement le texte traduit.
 
 L’extension propose 79 langues cibles, dont le français, l’anglais, le persan, l’arabe, le chinois simplifié et traditionnel, l’allemand, l’italien, l’espagnol, le russe, le japonais, le coréen, le turc, le portugais, l’hindi, l’ourdou et bien d’autres.
 
@@ -25,11 +25,11 @@ L’extension est autonome : pas besoin d’application de bureau, de Python, de
 
 Pour commencer, saisissez votre propre clé API Gemini de Google AI Studio dans les paramètres, autorisez explicitement l’envoi de l’audio de l’onglet sélectionné à Google Gemini, choisissez une langue et cliquez sur Démarrer. Le parcours précis facultatif utilise Groq Whisper pour la transcription, Gemini pour la traduction du texte et Gemini 3.8 Flash TTS pour générer la voix. Il nécessite une clé Groq, une autorisation facultative pour les sites (permission d’hôte) et un consentement distinct pour le traitement audio.
 
-Confidentialité : la capture ne commence qu’après votre consentement et un clic sur Démarrer. L’audio et les transcriptions de l’onglet choisi sont envoyés directement aux services d’IA nécessaires, jamais au développeur d’Avorythm. Il n’y a ni publicité, ni outil d’analyse, ni serveur relais exploité par le développeur. Par défaut, les clés ne sont conservées que pour la session du navigateur. Vous pouvez choisir de mémoriser séparément chaque clé sur cet appareil. Les copies enregistrées ne sont ni synchronisées ni chiffrées par l’extension. Désactiver cette option supprime la copie locale ; effacer une clé supprime à la fois la copie locale et celle de la session.
+Confidentialité : la capture ne commence qu’après votre consentement et un clic sur Démarrer. L’audio et les transcriptions de l’onglet choisi sont envoyés directement aux services d’IA nécessaires, jamais au développeur d’Stream2Heart. Il n’y a ni publicité, ni outil d’analyse, ni serveur relais exploité par le développeur. Par défaut, les clés ne sont conservées que pour la session du navigateur. Vous pouvez choisir de mémoriser séparément chaque clé sur cet appareil. Les copies enregistrées ne sont ni synchronisées ni chiffrées par l’extension. Désactiver cette option supprime la copie locale ; effacer une clé supprime à la fois la copie locale et celle de la session.
 
-L’enregistrement classique des quatre sorties est désactivé par défaut. Le mode synchronisé enregistre localement pour la lecture et l’exportation, et ne conserve que le dernier enregistrement dans le stockage privé de Chrome. Les fichiers téléchargés sont placés dans Downloads/Avorythm.
+L’enregistrement classique des quatre sorties est désactivé par défaut. Le mode synchronisé enregistre localement pour la lecture et l’exportation, et ne conserve que le dernier enregistrement dans le stockage privé de Chrome. Les fichiers téléchargés sont placés dans Downloads/Stream2Heart.
 
-Avorythm est gratuit et open source. Les quotas gratuits et les modèles disponibles chez les fournisseurs externes peuvent évoluer. Le traitement en direct nécessite du temps réseau et ne garantit ni une latence nulle ni des traductions parfaites. Vérifiez les contenus importants. Les médias protégés par DRM et les pages internes du navigateur peuvent empêcher la capture.
+Stream2Heart est gratuit et open source. Les quotas gratuits et les modèles disponibles chez les fournisseurs externes peuvent évoluer. Le traitement en direct nécessite du temps réseau et ne garantit ni une latence nulle ni des traductions parfaites. Vérifiez les contenus importants. Les médias protégés par DRM et les pages internes du navigateur peuvent empêcher la capture.
 
 Code source : https://github.com/finedesignz/avorythm
 

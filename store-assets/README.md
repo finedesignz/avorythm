@@ -1,14 +1,14 @@
 # Chrome Web Store visuals / تصاویر فروشگاه کروم / Chrome 网上应用店图片
 
-These are **listing assets**, not extension-package files. In each localized listing, upload the matching language set. The current campaign is the dark, product-led set generated on 2026-10-05; it uses a deep graphite canvas, restrained violet/cyan accents, and the real Avorythm UI as the visual anchor. Small and marquee promotional tiles are global in Chrome Web Store: upload the English versions there. Localized promo variants are available for use outside those global slots.
+These are **listing assets**, not extension-package files. In each localized listing, upload the matching language set. The current campaign is the dark, product-led set generated on 2026-10-05; it uses a deep graphite canvas, restrained violet/cyan accents, and the real Stream2Heart UI as the visual anchor. Small and marquee promotional tiles are global in Chrome Web Store: upload the English versions there. Localized promo variants are available for use outside those global slots.
 
 ## Update the package and listing
 
-Upload `Avorythm-Extension-v1.1.21.zip` under **Package → Upload new package**. It includes 51 supported store locales and the current localized **Title from package** and **Summary from package**. These fields come from `_locales/*/messages.json` and match the Name and Short description fields in the listing files.
+Upload `Stream2Heart-Extension-v1.1.21.zip` under **Package → Upload new package**. It includes 51 supported store locales and the current localized **Title from package** and **Summary from package**. These fields come from `_locales/*/messages.json` and match the Name and Short description fields in the listing files.
 
 The **Detailed description** and screenshots are separate dashboard fields: uploading the extension ZIP does not update them. Select each listing language, paste the Detailed description from its linked `LISTING.<language>.md`, add matching screenshots, and save. The 79 translation targets, 51 packaged store locales, and three interface languages are separate counts. Chrome does not offer a separate store locale for every translation target.
 
-فایل `Avorythm-Extension-v1.1.21.zip` را در **Package → Upload new package** بارگذاری کن. این بسته ۵۱ زبان پشتیبانی‌شدهٔ فروشگاه دارد و نام و توضیح کوتاه هر زبان را از متن‌های جدید میخواند. برای توضیح بلند باید زبان موردنظر را در **Store listing** انتخاب کنی و بخش «توضیح کامل» فایل همان زبان را در فرم قرار بدهی؛ عکس‌ها هم جدا بارگذاری میشوند. تعداد زبان‌های ترجمه ۷۹، زبان‌های صفحهٔ فروشگاه ۵۱ و زبان‌های رابط برنامه ۳ است.
+فایل `Stream2Heart-Extension-v1.1.21.zip` را در **Package → Upload new package** بارگذاری کن. این بسته ۵۱ زبان پشتیبانی‌شدهٔ فروشگاه دارد و نام و توضیح کوتاه هر زبان را از متن‌های جدید میخواند. برای توضیح بلند باید زبان موردنظر را در **Store listing** انتخاب کنی و بخش «توضیح کامل» فایل همان زبان را در فرم قرار بدهی؛ عکس‌ها هم جدا بارگذاری میشوند. تعداد زبان‌های ترجمه ۷۹، زبان‌های صفحهٔ فروشگاه ۵۱ و زبان‌های رابط برنامه ۳ است.
 
 Sources: [localized listing fields](https://developer.chrome.com/docs/webstore/cws-dashboard-listing#localize-your-listing) and [supported locales](https://developer.chrome.com/docs/extensions/reference/api/i18n#locales).
 

@@ -14,14 +14,14 @@ Font Name was declared by the package metadata used for this distribution.
 
 ## FFmpeg
 
-Avorythm's Windows release build pins Chocolatey's FFmpeg package to `9.0.1` and includes
+Stream2Heart's Windows release build pins Chocolatey's FFmpeg package to `9.0.1` and includes
 unmodified `ffmpeg.exe` from the
 [Gyan.dev FFmpeg Windows builds](https://www.gyan.dev/ffmpeg/builds/). The bundled build
 is licensed under GNU GPL version 3 and its license text is included at
 `licenses/FFmpeg-GPL-3.0.txt` in the source repository and `LICENSES/FFmpeg-GPL-3.0.txt`
 in the installed application.
 
-FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project. Avorythm is
+FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project. Stream2Heart is
 not affiliated with or endorsed by the FFmpeg project or Gyan.dev. Corresponding FFmpeg
 source and build information are available from the links above and
 [ffmpeg.org](https://ffmpeg.org/).

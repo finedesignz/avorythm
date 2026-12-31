@@ -31,14 +31,14 @@ def test_build_reads_the_canonical_project_version() -> None:
 
 
 def test_macos_bundle_metadata_uses_release_version_and_audio_consent(tmp_path: Path) -> None:
-    app = tmp_path / "Avorythm.app"
+    app = tmp_path / "Stream2Heart.app"
     plist_path = app / "Contents" / "Info.plist"
     plist_path.parent.mkdir(parents=True)
     with plist_path.open("wb") as destination:
         plistlib.dump(
             {
-                "CFBundleDisplayName": "Avorythm",
-                "CFBundleIdentifier": "Avorythm",
+                "CFBundleDisplayName": "Stream2Heart",
+                "CFBundleIdentifier": "Stream2Heart",
                 "CFBundleShortVersionString": "0.0.0",
             },
             destination,

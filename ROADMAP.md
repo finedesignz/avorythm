@@ -1,6 +1,6 @@
 # Roadmap
 
-Avorythm is developed in public. Priorities are shaped by real-world use, accessibility needs, and community feedback rather than fixed release dates.
+Stream2Heart is developed in public. Priorities are shaped by real-world use, accessibility needs, and community feedback rather than fixed release dates.
 
 ## Available today
 

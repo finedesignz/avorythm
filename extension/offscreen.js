@@ -583,7 +583,7 @@ class SessionRecorder {
       target: 'background',
       type: 'download',
       url,
-      filename: `Avorythm/${this.stamp}/${filename}`
+      filename: `Stream2Heart/${this.stamp}/${filename}`
     });
     if (!response?.ok) throw new Error(response?.error || 'download_failed');
   }

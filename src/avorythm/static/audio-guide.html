@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>Avorythm · Audio setup</title>
+  <title>Stream2Heart · Audio setup</title>
   <link rel="icon" href="/assets/avorythm-logo.png" type="image/png">
   <style>
     @font-face{font-family:Vazirmatn;src:url('/assets/vazirmatn-arabic.woff2')}@font-face{font-family:Vazirmatn;src:url('/assets/vazirmatn-latin.woff2');unicode-range:U+0000-024F}
@@ -13,7 +13,7 @@
 </head>
 <body>
   <header class="top">
-    <div class="brand"><img src="/assets/avorythm-logo.png" alt=""><span><b>Avorythm</b><small data-fa="آموزش تنظیم صدای ویندوز" data-en="Windows audio setup guide" data-zh-hans="Windows 音频设置指南">آموزش تنظیم صدای ویندوز</small></span></div>
+    <div class="brand"><img src="/assets/avorythm-logo.png" alt=""><span><b>Stream2Heart</b><small data-fa="آموزش تنظیم صدای ویندوز" data-en="Windows audio setup guide" data-zh-hans="Windows 音频设置指南">آموزش تنظیم صدای ویندوز</small></span></div>
     <div class="actions"><a href="/" data-fa="بازگشت به داشبورد" data-en="Back to dashboard" data-zh-hans="返回仪表盘">بازگشت به داشبورد</a><button id="openMixer" type="button" data-fa="باز کردن Volume Mixer" data-en="Open Volume Mixer" data-zh-hans="打开音量合成器">باز کردن Volume Mixer</button><select id="language" aria-label="界面语言"><option value="fa">فارسی</option><option value="en">English</option><option value="zh-Hans">中文（简体）</option></select></div>
   </header>
 
@@ -21,18 +21,18 @@
     <section class="hero">
       <span class="eyebrow">AMM VIRTUAL AUDIO ROUTE</span>
       <h1 data-fa="سه انتخاب؛ بدون هم‌پوشانی دو صدا" data-en="Three choices; no overlapping speech" data-zh-hans="三个选择；不会出现两种声音重叠">سه انتخاب؛ بدون هم‌پوشانی دو صدا</h1>
-      <p data-fa="این تصویر از تنظیم واقعی سیستم گرفته شده است. فقط مسیر زیر را عیناً بساز: Chrome وارد دستگاه مجازی شود، Avorythm از میکروفون مجازی بگیرد و صدای دوبله را از هدفون یا اسپیکر واقعی پخش کند." data-en="This is a real Windows setup. Recreate only this route: Chrome outputs to the virtual device, Avorythm captures its virtual microphone, and the dub plays through your physical headphones or speakers." data-zh-hans="这是真实的 Windows 设置截图。只需照此构建路由：Chrome 输出到虚拟设备，Avorythm 从虚拟麦克风采集，配音通过你的物理耳机或扬声器播放。">این تصویر از تنظیم واقعی سیستم گرفته شده است. فقط مسیر زیر را عیناً بساز: Chrome وارد دستگاه مجازی شود، Avorythm از میکروفون مجازی بگیرد و صدای دوبله را از هدفون یا اسپیکر واقعی پخش کند.</p>
+      <p data-fa="این تصویر از تنظیم واقعی سیستم گرفته شده است. فقط مسیر زیر را عیناً بساز: Chrome وارد دستگاه مجازی شود، Stream2Heart از میکروفون مجازی بگیرد و صدای دوبله را از هدفون یا اسپیکر واقعی پخش کند." data-en="This is a real Windows setup. Recreate only this route: Chrome outputs to the virtual device, Stream2Heart captures its virtual microphone, and the dub plays through your physical headphones or speakers." data-zh-hans="这是真实的 Windows 设置截图。只需照此构建路由：Chrome 输出到虚拟设备，Stream2Heart 从虚拟麦克风采集，配音通过你的物理耳机或扬声器播放。">این تصویر از تنظیم واقعی سیستم گرفته شده است. فقط مسیر زیر را عیناً بساز: Chrome وارد دستگاه مجازی شود، Stream2Heart از میکروفون مجازی بگیرد و صدای دوبله را از هدفون یا اسپیکر واقعی پخش کند.</p>
     </section>
 
     <section class="route" aria-label="Audio route">
       <article data-step="1"><small data-fa="برنامهٔ منبع" data-en="Source app" data-zh-hans="源应用">برنامهٔ منبع</small><b>Google Chrome</b><code>Output → Speakers (AMM Virtual Audio Device)</code></article>
-      <article data-step="2"><small data-fa="ورودی Avorythm" data-en="Avorythm input" data-zh-hans="Avorythm 输入">ورودی Avorythm</small><b data-fa="صدای برنامه" data-en="Application audio" data-zh-hans="应用音频">صدای برنامه</b><code>Input → Microphone (AMM Virtual Audio Device)</code></article>
-      <article data-step="3"><small data-fa="خروجی Avorythm" data-en="Avorythm output" data-zh-hans="Avorythm 输出">خروجی Avorythm</small><b data-fa="چیزی که می‌شنوی" data-en="What you hear" data-zh-hans="你听到的内容">چیزی که می‌شنوی</b><code>Output → Default / Physical headphones</code></article>
+      <article data-step="2"><small data-fa="ورودی Stream2Heart" data-en="Stream2Heart input" data-zh-hans="Stream2Heart 输入">ورودی Stream2Heart</small><b data-fa="صدای برنامه" data-en="Application audio" data-zh-hans="应用音频">صدای برنامه</b><code>Input → Microphone (AMM Virtual Audio Device)</code></article>
+      <article data-step="3"><small data-fa="خروجی Stream2Heart" data-en="Stream2Heart output" data-zh-hans="Stream2Heart 输出">خروجی Stream2Heart</small><b data-fa="چیزی که می‌شنوی" data-en="What you hear" data-zh-hans="你听到的内容">چیزی که می‌شنوی</b><code>Output → Default / Physical headphones</code></article>
     </section>
 
     <section class="screenshot-card">
-      <img src="/assets/audio-routing-guide.png" alt="Windows Volume Mixer showing Chrome output routed to AMM Virtual Audio Device and Avorythm input routed from AMM Virtual Audio Device">
-      <div class="caption"><p data-fa="در ردیف Google Chrome فقط Output device را روی Speakers (AMM Virtual Audio Device) بگذار. در ردیف Avorythm.exe، Output device باید Default بماند و Input device روی Microphone (AMM Virtual Audio Device) قرار بگیرد." data-en="For Google Chrome, set only Output device to Speakers (AMM Virtual Audio Device). For Avorythm.exe, leave Output device on Default and set Input device to Microphone (AMM Virtual Audio Device)." data-zh-hans="对于 Google Chrome，只需将 Output device 设置为 Speakers (AMM Virtual Audio Device)。对于 Avorythm.exe，Output device 保持 Default，并将 Input device 设置为 Microphone (AMM Virtual Audio Device)。">در ردیف Google Chrome فقط Output device را روی Speakers (AMM Virtual Audio Device) بگذار. در ردیف Avorythm.exe، Output device باید Default بماند و Input device روی Microphone (AMM Virtual Audio Device) قرار بگیرد.</p><strong data-fa="تصویر مرجع واقعی" data-en="Real reference screenshot" data-zh-hans="真实参考截图">تصویر مرجع واقعی</strong></div>
+      <img src="/assets/audio-routing-guide.png" alt="Windows Volume Mixer showing Chrome output routed to AMM Virtual Audio Device and Stream2Heart input routed from AMM Virtual Audio Device">
+      <div class="caption"><p data-fa="در ردیف Google Chrome فقط Output device را روی Speakers (AMM Virtual Audio Device) بگذار. در ردیف Stream2Heart.exe، Output device باید Default بماند و Input device روی Microphone (AMM Virtual Audio Device) قرار بگیرد." data-en="For Google Chrome, set only Output device to Speakers (AMM Virtual Audio Device). For Stream2Heart.exe, leave Output device on Default and set Input device to Microphone (AMM Virtual Audio Device)." data-zh-hans="对于 Google Chrome，只需将 Output device 设置为 Speakers (AMM Virtual Audio Device)。对于 Stream2Heart.exe，Output device 保持 Default，并将 Input device 设置为 Microphone (AMM Virtual Audio Device)。">در ردیف Google Chrome فقط Output device را روی Speakers (AMM Virtual Audio Device) بگذار. در ردیف Stream2Heart.exe، Output device باید Default بماند و Input device روی Microphone (AMM Virtual Audio Device) قرار بگیرد.</p><strong data-fa="تصویر مرجع واقعی" data-en="Real reference screenshot" data-zh-hans="真实参考截图">تصویر مرجع واقعی</strong></div>
     </section>
 
     <section class="steps">
@@ -42,14 +42,14 @@
           <li data-fa="فیلم را در Chrome یا برنامهٔ منبع پخش کن تا در Volume Mixer دیده شود." data-en="Play the media in Chrome or the source app so it appears in Volume Mixer." data-zh-hans="在 Chrome 或源应用中播放媒体，使其出现在音量合成器中。">فیلم را در Chrome یا برنامهٔ منبع پخش کن تا در Volume Mixer دیده شود.</li>
           <li data-fa="Settings → System → Sound → Volume mixer را باز کن." data-en="Open Settings → System → Sound → Volume mixer." data-zh-hans="打开 Settings → System → Sound → Volume mixer。">Settings → System → Sound → Volume mixer را باز کن.</li>
           <li data-fa="Output برنامهٔ منبع را روی Speakers (AMM Virtual Audio Device) بگذار." data-en="Set the source app output to Speakers (AMM Virtual Audio Device)." data-zh-hans="将源应用的 Output 设置为 Speakers (AMM Virtual Audio Device)。">Output برنامهٔ منبع را روی Speakers (AMM Virtual Audio Device) بگذار.</li>
-          <li data-fa="در Avorythm، ورودی AMM Loopback/Virtual را انتخاب کن." data-en="Select the AMM loopback/virtual capture inside Avorythm." data-zh-hans="在 Avorythm 中选择 AMM Loopback/Virtual 捕获输入。">در Avorythm، ورودی AMM Loopback/Virtual را انتخاب کن.</li>
-          <li data-fa="خروجی Avorythm را روی Default یا هدفون واقعی بگذار و صدای اصلی را روی صفر نگه دار." data-en="Keep Avorythm output on Default or physical headphones and set original volume to zero." data-zh-hans="Avorythm 输出保持在 Default 或物理耳机，并将原始音量设为零。">خروجی Avorythm را روی Default یا هدفون واقعی بگذار و صدای اصلی را روی صفر نگه دار.</li>
+          <li data-fa="در Stream2Heart، ورودی AMM Loopback/Virtual را انتخاب کن." data-en="Select the AMM loopback/virtual capture inside Stream2Heart." data-zh-hans="在 Stream2Heart 中选择 AMM Loopback/Virtual 捕获输入。">در Stream2Heart، ورودی AMM Loopback/Virtual را انتخاب کن.</li>
+          <li data-fa="خروجی Stream2Heart را روی Default یا هدفون واقعی بگذار و صدای اصلی را روی صفر نگه دار." data-en="Keep Stream2Heart output on Default or physical headphones and set original volume to zero." data-zh-hans="Stream2Heart 输出保持在 Default 或物理耳机，并将原始音量设为零。">خروجی Stream2Heart را روی Default یا هدفون واقعی بگذار و صدای اصلی را روی صفر نگه دار.</li>
         </ol>
       </article>
       <article class="card warning">
         <h2 data-fa="اشتباه خطرناک" data-en="Avoid feedback" data-zh-hans="避免反馈">اشتباه خطرناک</h2>
         <ul>
-          <li><b data-fa="خروجی Avorythm را روی AMM Virtual نگذار." data-en="Never route Avorythm output back to AMM Virtual." data-zh-hans="切勿将 Avorythm 输出路由回 AMM Virtual。">خروجی Avorythm را روی AMM Virtual نگذار.</b></li>
+          <li><b data-fa="خروجی Stream2Heart را روی AMM Virtual نگذار." data-en="Never route Stream2Heart output back to AMM Virtual." data-zh-hans="切勿将 Stream2Heart 输出路由回 AMM Virtual。">خروجی Stream2Heart را روی AMM Virtual نگذار.</b></li>
           <li data-fa="این کار صدای دوبله را دوباره Capture می‌کند و اکو/حلقهٔ صوتی می‌سازد." data-en="That captures the dub again and creates echo or a feedback loop." data-zh-hans="这会再次捕获配音，产生回声或反馈环路。">این کار صدای دوبله را دوباره Capture می‌کند و اکو/حلقهٔ صوتی می‌سازد.</li>
           <li data-fa="برای شنیدن فقط دوبله، Original را ۰٪ و Dubbed را ۱۰۰٪ بگذار." data-en="For dub-only listening, set Original to 0% and Dubbed to 100%." data-zh-hans="若只想听配音，请将 Original 设为 0%、Dubbed 设为 100%。">برای شنیدن فقط دوبله، Original را ۰٪ و Dubbed را ۱۰۰٪ بگذار.</li>
         </ul>

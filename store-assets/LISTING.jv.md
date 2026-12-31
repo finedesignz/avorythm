@@ -2,7 +2,7 @@
 
 ## Jeneng
 
-Avorythm — Sulih Swara Langsung lan Subtitel nganggo AI
+Stream2Heart — Sulih Swara Langsung lan Subtitel nganggo AI
 
 ## Katrangan cekak
 
@@ -10,7 +10,7 @@ Terjemahan AI kanggo tab sing dipilih: sulih swara langsung, subtitel dwibasa, l
 
 ## Katrangan rinci
 
-Tonton kursus, video, lan film, utawa rungokna podcast nganggo basa sing panjenengan pilih. Avorythm nggunakake AI kanggo nerjemahake audio saka tab browser sing panjenengan pilih kanthi cetha. Panjenengan bisa ngrungokake sulih swara langsung, ndeleng subtitel basa asli lan terjemahane, utawa tetep ngrungokake audio asli lan mung maca terjemahane.
+Tonton kursus, video, lan film, utawa rungokna podcast nganggo basa sing panjenengan pilih. Stream2Heart nggunakake AI kanggo nerjemahake audio saka tab browser sing panjenengan pilih kanthi cetha. Panjenengan bisa ngrungokake sulih swara langsung, ndeleng subtitel basa asli lan terjemahane, utawa tetep ngrungokake audio asli lan mung maca terjemahane.
 
 Pilih puter maneh kanthi wektu tundha sing sithik ing kaca asli, utawa gunakake perekam lan pamuter sing diselarasake. Nalika ngrekam kanthi mode iki, proses njupuk rekaman lumaku luwih dhisik, dene pamuter sing kapisah bisa dijeda, digeser menyang wektu tartamtu, lan ditampilake layar wutuh. Rekaman bisa dirampungake kanthi manual.
 
@@ -20,13 +20,13 @@ Ekstensi iki bisa digunakake kanthi mandhiri, tanpa aplikasi desktop, Python, FF
 
 Persiyapan: lebokna kunci API Gemini duweke panjenengan saka Google AI Studio ing Setelan, wenehana idin kanthi cetha kanggo ngirim audio saka tab sing dipilih menyang Google Gemini, pilih basa, banjur pencet Start. Mode presisi opsional nggunakake Groq Whisper kanggo transkripsi, Gemini kanggo nerjemahake teks, lan Gemini 3.8 Flash TTS kanggo swara. Mode iki mbutuhake kunci Groq, idin akses host sing opsional, lan idin audio sing kapisah.
 
-Privasi: njupuk audio mung diwiwiti sawise panjenengan menehi idin lan mencet Start. Audio lan transkrip saka tab sing dipilih dikirim langsung menyang panyedhiya AI sing dibutuhake kanggo pangolahan sing dijaluk, ora tau menyang pangurus Avorythm. Ora ana iklan, analitik, utawa server perantara sing dioperasikake pangembang.
+Privasi: njupuk audio mung diwiwiti sawise panjenengan menehi idin lan mencet Start. Audio lan transkrip saka tab sing dipilih dikirim langsung menyang panyedhiya AI sing dibutuhake kanggo pangolahan sing dijaluk, ora tau menyang pangurus Stream2Heart. Ora ana iklan, analitik, utawa server perantara sing dioperasikake pangembang.
 
 Kanthi setelan gawan, kunci API mung disimpen sajrone sesi. Pilihan kanggo ngelingi kunci saben panyedhiya ing piranti iki bisa diaktifake kanthi kapisah lan, kanthi setelan gawan, ora aktif. Salinan sing disimpen ora disinkronake lan ora dienkripsi dening ekstensi. Mateni pilihan kanggo ngelingi kunci bakal mbusak salinane ing piranti; mbusak kunci bakal mbusak salinan ing piranti lan ing sesi.
 
-Kanthi setelan gawan, rekaman biasa kanthi patang asil ora aktif. Mode sing diselarasake ngrekam kanthi lokal kanggo puter maneh lan ekspor, lan mung nyimpen rekaman paling anyar ing panyimpenan pribadi Chrome. Berkas sing diundhuh disimpen ing Downloads/Avorythm.
+Kanthi setelan gawan, rekaman biasa kanthi patang asil ora aktif. Mode sing diselarasake ngrekam kanthi lokal kanggo puter maneh lan ekspor, lan mung nyimpen rekaman paling anyar ing panyimpenan pribadi Chrome. Berkas sing diundhuh disimpen ing Downloads/Stream2Heart.
 
-Avorythm gratis lan sumber terbuka. Kuota gratis lan kasedhiyan model saka layanan AI njaba bisa owah. Pangolahan langsung mbutuhake wektu jaringan lan ora njamin tanpa wektu tundha utawa terjemahan sing sampurna; priksa maneh isi sing penting. Media sing dilindhungi DRM lan kaca internal browser bisa ngalangi pangambilan audio.
+Stream2Heart gratis lan sumber terbuka. Kuota gratis lan kasedhiyan model saka layanan AI njaba bisa owah. Pangolahan langsung mbutuhake wektu jaringan lan ora njamin tanpa wektu tundha utawa terjemahan sing sampurna; priksa maneh isi sing penting. Media sing dilindhungi DRM lan kaca internal browser bisa ngalangi pangambilan audio.
 
 Kode sumber: https://github.com/finedesignz/avorythm
 

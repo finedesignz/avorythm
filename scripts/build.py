@@ -12,7 +12,7 @@ from pathlib import Path
 
 MACOS_BUNDLE_IDENTIFIER = "io.github.finedesignz.avorythm"
 MACOS_MICROPHONE_USAGE = (
-    "Avorythm uses audio-input access only after you start live translation "
+    "Stream2Heart uses audio-input access only after you start live translation "
     "from a selected input or loopback device."
 )
 
@@ -25,8 +25,8 @@ def _project_version(root: Path) -> str:
 def _macos_icon(root: Path) -> Path:
     """Build a native icon from the canonical artwork using macOS system tools."""
     source = root / "assets" / "branding" / "avorythm-logo.png"
-    iconset = root / "build" / "Avorythm.iconset"
-    destination = root / "build" / "Avorythm.icns"
+    iconset = root / "build" / "Stream2Heart.iconset"
+    destination = root / "build" / "Stream2Heart.icns"
     shutil.rmtree(iconset, ignore_errors=True)
     iconset.mkdir(parents=True, exist_ok=True)
     destination.unlink(missing_ok=True)
@@ -55,7 +55,7 @@ def _macos_icon(root: Path) -> Path:
         check=True,
     )
     if not destination.is_file():
-        raise SystemExit("macOS icon generation did not produce Avorythm.icns")
+        raise SystemExit("macOS icon generation did not produce Stream2Heart.icns")
     return destination
 
 
@@ -67,7 +67,7 @@ def _write_macos_bundle_metadata(product: Path, version: str) -> Path:
         metadata = plistlib.load(source)
     metadata.update(
         {
-            "CFBundleDisplayName": "Avorythm",
+            "CFBundleDisplayName": "Stream2Heart",
             "CFBundleIdentifier": MACOS_BUNDLE_IDENTIFIER,
             "CFBundleShortVersionString": version,
             "CFBundleVersion": version,
@@ -142,7 +142,7 @@ def main() -> None:
         "--onedir",
         "--windowed",
         "--name",
-        "Avorythm",
+        "Stream2Heart",
         "--paths",
         "src",
         "--collect-all",
@@ -185,7 +185,7 @@ def main() -> None:
         command.extend(
             [
                 "--icon",
-                "extension/icons/Avorythm.ico",
+                "extension/icons/Stream2Heart.ico",
                 "--version-file",
                 "assets/windows-version.txt",
                 "--collect-all",
@@ -210,12 +210,12 @@ def main() -> None:
     command.append("scripts/launcher.py")
     subprocess.run(command, cwd=root, check=True)
 
-    product = root / "dist" / ("Avorythm.app" if system == "Darwin" else "Avorythm")
+    product = root / "dist" / ("Stream2Heart.app" if system == "Darwin" else "Stream2Heart")
     if not product.exists():
         raise SystemExit(f"PyInstaller output is missing: {product}")
     if system == "Darwin":
         _finalize_macos_bundle(product, version)
-    archive = root / "dist" / f"Avorythm-{system}-{architecture}"
+    archive = root / "dist" / f"Stream2Heart-{system}-{architecture}"
     archive.with_suffix(".zip").unlink(missing_ok=True)
     shutil.make_archive(str(archive), "zip", root_dir=product.parent, base_dir=product.name)
     print(f"Created {archive.with_suffix('.zip')}")

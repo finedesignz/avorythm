@@ -1,4 +1,4 @@
-// i18n consistency checker for Avorythm.
+// i18n consistency checker for Stream2Heart.
 //
 // Validates that every UI locale is complete across all four i18n entry
 // points (desktop app, help page, audio guide, browser extension) and that
@@ -255,7 +255,7 @@ function checkSelectOptions(filePath) {
 
 export function runChecks() {
   failures = 0;
-  console.log('═══ Avorythm i18n Consistency Check ═══');
+  console.log('═══ Stream2Heart i18n Consistency Check ═══');
   console.log(`Expected locales: ${EXPECTED_LOCALES.join(', ')}\n`);
 
   console.log('── JS Dictionary Key Alignment ──');

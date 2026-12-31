@@ -1,6 +1,6 @@
 # Architecture
 
-Avorythm contains two independent products: a cross-platform desktop application and a Manifest V3 browser extension. Neither requires the other.
+Stream2Heart contains two independent products: a cross-platform desktop application and a Manifest V3 browser extension. Neither requires the other.
 
 ## Product boundaries
 
@@ -27,7 +27,7 @@ The desktop UI is served only on `127.0.0.1:8765`. pywebview hosts that same UI 
 | `TokenGovernor` | conservative rolling Gemini reservations |
 | FastAPI | loopback-only dashboard API and allowlisted local files |
 
-`src/avorythm` is the desktop application's only package and public entry point. Configuration and keyring migration reads earlier local application names once, then writes only to Avorythm's paths.
+`src/avorythm` is the desktop application's only package and public entry point. Configuration and keyring migration reads earlier local application names once, then writes only to Stream2Heart's paths.
 
 ## Browser playback paths
 

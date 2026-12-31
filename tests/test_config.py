@@ -67,7 +67,7 @@ def test_legacy_subtitle_mode_migrates_to_independent_channels(tmp_path: Path) -
 
 
 def test_legacy_settings_are_written_once_to_the_current_path(tmp_path: Path) -> None:
-    store = ConfigStore(tmp_path / "Avorythm")
+    store = ConfigStore(tmp_path / "Stream2Heart")
     legacy = tmp_path / "Lingora" / "settings.json"
     legacy.parent.mkdir(parents=True)
     legacy.write_text(json.dumps({"target_language": "tr"}), encoding="utf-8")
@@ -93,7 +93,7 @@ def test_legacy_key_is_copied_to_current_keyring_service(
     )
 
     assert ConfigStore(tmp_path).get_api_key() == "legacy-secret-key"
-    assert saved["Avorythm Gemini API"] == "legacy-secret-key"
+    assert saved["Stream2Heart Gemini API"] == "legacy-secret-key"
 
 
 def test_api_key_is_delegated_to_os_keyring(

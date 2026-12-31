@@ -2,7 +2,7 @@
 
 ## Név
 
-Avorythm — MI-alapú élő szinkron és feliratok
+Stream2Heart — MI-alapú élő szinkron és feliratok
 
 ## Rövid leírás
 
@@ -10,7 +10,7 @@ MI-alapú fordítás a kiválasztott lapon: élő szinkron, kétnyelvű felirato
 
 ## Részletes leírás
 
-Nézzen tanfolyamokat, videókat és filmeket, vagy hallgasson podcastokat a saját nyelvén. Az Avorythm mesterséges intelligenciával fordítja le a kifejezetten kiválasztott böngészőlap hangját. Hallgassa élőben a szinkronizált beszédet, kövesse az eredeti és a lefordított feliratokat, vagy tartsa meg az eredeti hangot, és csak a fordítást olvassa.
+Nézzen tanfolyamokat, videókat és filmeket, vagy hallgasson podcastokat a saját nyelvén. Az Stream2Heart mesterséges intelligenciával fordítja le a kifejezetten kiválasztott böngészőlap hangját. Hallgassa élőben a szinkronizált beszédet, kövesse az eredeti és a lefordított feliratokat, vagy tartsa meg az eredeti hangot, és csak a fordítást olvassa.
 
 Válasszon az eredeti oldalon működő, alacsony késleltetésű lejátszás, illetve a szinkronizált rögzítő és lejátszó között. Szinkronizált módban a rögzítés a lejátszás előtt jár, a különálló lejátszóval pedig szüneteltetheti a lejátszást, a felvétel más pontjára ugorhat, és teljes képernyőre válthat. A rögzítést kézzel is befejezheti.
 
@@ -20,13 +20,13 @@ A bővítmény önállóan működik: nincs szüksége asztali alkalmazásra, Py
 
 Beállítás: adja meg a Google AI Studióban beszerzett saját Gemini API-kulcsát a Beállításokban, kifejezetten járuljon hozzá a kiválasztott lap hangjának a Google Gemini részére történő továbbításához, válasszon nyelvet, majd nyomja meg az Indítás gombot. Az opcionális precíz mód a Groq Whisper szolgáltatást használja az átíráshoz, a Geminit a szöveg fordításához, a Gemini 3.8 Flash TTS szolgáltatást pedig a beszédhez. Ehhez Groq-kulcs, opcionális gazdagépi engedély és külön hozzájárulás szükséges a hang továbbításához.
 
-Adatvédelem: a hangrögzítés csak a hozzájárulás megadása és az Indítás gomb megnyomása után kezdődik. A kiválasztott lap hangja és az átiratok közvetlenül a kért feldolgozáshoz szükséges MI-szolgáltatókhoz kerülnek, az Avorythm fejlesztőjéhez soha. Nincsenek hirdetések, analitika vagy a fejlesztő által üzemeltetett közvetítőszerver.
+Adatvédelem: a hangrögzítés csak a hozzájárulás megadása és az Indítás gomb megnyomása után kezdődik. A kiválasztott lap hangja és az átiratok közvetlenül a kért feldolgozáshoz szükséges MI-szolgáltatókhoz kerülnek, az Stream2Heart fejlesztőjéhez soha. Nincsenek hirdetések, analitika vagy a fejlesztő által üzemeltetett közvetítőszerver.
 
 Az API-kulcsok alapértelmezés szerint csak a munkamenet idejére maradnak meg. Az egyes szolgáltatók kulcsainak megjegyzése ezen az eszközön külön-külön választható, és alapértelmezés szerint ki van kapcsolva. Az eszközön tárolt példányok nem szinkronizálódnak, és a bővítmény nem titkosítja őket. A megjegyzés kikapcsolása törli az eszközön tárolt példányt; a kulcs törlése az eszközön és a munkamenetben tárolt példányt is törli.
 
-A hagyományos, négy kimenetet mentő rögzítés alapértelmezés szerint ki van kapcsolva. A szinkronizált mód helyben rögzít a lejátszáshoz és az exportáláshoz, és a Chrome privát tárhelyén csak a legutóbbi felvételt tartja meg. A letöltött fájlok a Downloads/Avorythm mappába kerülnek.
+A hagyományos, négy kimenetet mentő rögzítés alapértelmezés szerint ki van kapcsolva. A szinkronizált mód helyben rögzít a lejátszáshoz és az exportáláshoz, és a Chrome privát tárhelyén csak a legutóbbi felvételt tartja meg. A letöltött fájlok a Downloads/Stream2Heart mappába kerülnek.
 
-Az Avorythm ingyenes és nyílt forráskódú. A külső MI-szolgáltatások ingyenes használati keretei és modelljeinek elérhetősége változhat. Az élő feldolgozás hálózati időt igényel, és nem garantál sem nulla késleltetést, sem tökéletes fordítást; a fontos tartalmakat ellenőrizze. A DRM-védelemmel ellátott média és a böngésző belső oldalai megakadályozhatják a rögzítést.
+Az Stream2Heart ingyenes és nyílt forráskódú. A külső MI-szolgáltatások ingyenes használati keretei és modelljeinek elérhetősége változhat. Az élő feldolgozás hálózati időt igényel, és nem garantál sem nulla késleltetést, sem tökéletes fordítást; a fontos tartalmakat ellenőrizze. A DRM-védelemmel ellátott média és a böngésző belső oldalai megakadályozhatják a rögzítést.
 
 Forráskód: https://github.com/finedesignz/avorythm
 

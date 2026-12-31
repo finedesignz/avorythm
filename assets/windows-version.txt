@@ -15,12 +15,12 @@ VSVersionInfo(
         "040904B0",
         [
           StringStruct("CompanyName", "finedesignz"),
-          StringStruct("FileDescription", "Avorythm multilingual live translation"),
+          StringStruct("FileDescription", "Stream2Heart multilingual live translation"),
             StringStruct("FileVersion", "1.1.21"),
-          StringStruct("InternalName", "Avorythm"),
+          StringStruct("InternalName", "Stream2Heart"),
           StringStruct("LegalCopyright", "Copyright (c) 2026 Mohammad Saleh Mahdinejad"),
-          StringStruct("OriginalFilename", "Avorythm.exe"),
-          StringStruct("ProductName", "Avorythm Live Translator"),
+          StringStruct("OriginalFilename", "Stream2Heart.exe"),
+          StringStruct("ProductName", "Stream2Heart Live Translator"),
             StringStruct("ProductVersion", "1.1.21"),
         ],
       )

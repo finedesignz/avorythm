@@ -20,9 +20,9 @@ def test_release_versions_stay_aligned() -> None:
     assert package["project"]["version"] == __version__
     assert manifest["version"] == __version__
     assert f'#define MyAppVersion "{__version__}"' in installer
-    assert '#define MyAppProductName "Avorythm Live Translator"' in installer
+    assert '#define MyAppProductName "Stream2Heart Live Translator"' in installer
     assert "VersionInfoProductName={#MyAppProductName}" in installer
-    assert 'StringStruct("ProductName", "Avorythm Live Translator")' in windows_metadata
+    assert 'StringStruct("ProductName", "Stream2Heart Live Translator")' in windows_metadata
     assert f'StringStruct("FileVersion", "{__version__}")' in windows_metadata
     assert f'StringStruct("ProductVersion", "{__version__}")' in windows_metadata
     assert re.search(rf"filevers=\({re.escape(tuple_text)}\)", windows_metadata)

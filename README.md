@@ -1,9 +1,9 @@
-# Avorythm (working name)
+# Stream2Heart
 
 Live translation and dubbing for browser and desktop audio. This fork is becoming a Chrome
 extension that dubs jw.org videos; see [the plan](.planning/ROADMAP.md).
 
-Based on Avorythm by Mohammad Saleh Mahdinejad, under the [MIT license](LICENSE).
+Based on [Avorythm](https://github.com/msmahdinejad/avorythm) by Mohammad Saleh Mahdinejad, under the [MIT license](LICENSE).
 
 ## Current state
 
