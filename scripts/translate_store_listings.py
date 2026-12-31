@@ -146,9 +146,9 @@ def translate(code: str, name: str) -> dict[str, str]:
             md += f"## {headings[1]}\n\n{value['short']}\n\n"
             md += f"## {headings[2]}\n\n{description}\n\n"
             urls = [
-                "https://github.com/msmahdinejad/avorythm",
-                "https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md",
-                "https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md",
+                "https://github.com/finedesignz/avorythm",
+                "https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md",
+                "https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md",
             ]
             for label, url in zip(value["link_labels"], urls, strict=True):
                 md += f"{label}: {url}\n\n"

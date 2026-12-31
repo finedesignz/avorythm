@@ -28,11 +28,11 @@ Kanthi setelan gawan, rekaman biasa kanthi patang asil ora aktif. Mode sing dise
 
 Avorythm gratis lan sumber terbuka. Kuota gratis lan kasedhiyan model saka layanan AI njaba bisa owah. Pangolahan langsung mbutuhake wektu jaringan lan ora njamin tanpa wektu tundha utawa terjemahan sing sampurna; priksa maneh isi sing penting. Media sing dilindhungi DRM lan kaca internal browser bisa ngalangi pangambilan audio.
 
-Kode sumber: https://github.com/msmahdinejad/avorythm
+Kode sumber: https://github.com/finedesignz/avorythm
 
-Pandhuan pangguna (basa Inggris): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Pandhuan pangguna (basa Inggris): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Kabijakan privasi: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Kabijakan privasi: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Apa sing anyar ing 1.1.21
 

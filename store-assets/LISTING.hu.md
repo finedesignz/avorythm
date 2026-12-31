@@ -28,11 +28,11 @@ A hagyományos, négy kimenetet mentő rögzítés alapértelmezés szerint ki v
 
 Az Avorythm ingyenes és nyílt forráskódú. A külső MI-szolgáltatások ingyenes használati keretei és modelljeinek elérhetősége változhat. Az élő feldolgozás hálózati időt igényel, és nem garantál sem nulla késleltetést, sem tökéletes fordítást; a fontos tartalmakat ellenőrizze. A DRM-védelemmel ellátott média és a böngésző belső oldalai megakadályozhatják a rögzítést.
 
-Forráskód: https://github.com/msmahdinejad/avorythm
+Forráskód: https://github.com/finedesignz/avorythm
 
-Felhasználói útmutató (angolul): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Felhasználói útmutató (angolul): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Adatvédelmi szabályzat: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Adatvédelmi szabályzat: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Újdonságok az 1.1.21-ös verzióban
 

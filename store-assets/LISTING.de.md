@@ -31,11 +31,11 @@ Die gewöhnliche Aufnahme der vier Ausgaben ist standardmäßig ausgeschaltet. D
 
 Avorythm ist kostenlos und Open Source. Kostenlose Kontingente und die Modellverfügbarkeit externer Anbieter können sich ändern. Live-Verarbeitung benötigt Netzwerkzeit und garantiert weder null Verzögerung noch perfekte Übersetzungen. Prüfen Sie wichtige Inhalte selbst. DRM-geschützte Medien und interne Browserseiten können die Erfassung verhindern.
 
-Quellcode: https://github.com/msmahdinejad/avorythm
+Quellcode: https://github.com/finedesignz/avorythm
 
-Vollständige Anleitung auf Englisch: https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Vollständige Anleitung auf Englisch: https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Datenschutzerklärung: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Datenschutzerklärung: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Neu in 1.1.21
 

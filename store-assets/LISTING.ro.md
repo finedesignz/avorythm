@@ -28,11 +28,11 @@ Confidențialitate: capturarea începe numai după ce vă dați consimțământu
 
 Avorythm este gratuit și cu sursă deschisă. Cotele gratuite și disponibilitatea modelelor oferite de serviciile AI externe se pot schimba. Procesarea în direct necesită timp pentru comunicarea prin rețea și nu garantează latență zero sau o traducere perfectă; verificați conținutul important. Conținutul media protejat prin DRM și paginile interne ale browserului pot împiedica capturarea.
 
-Cod sursă: https://github.com/msmahdinejad/avorythm
+Cod sursă: https://github.com/finedesignz/avorythm
 
-Ghid de utilizare (în engleză): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Ghid de utilizare (în engleză): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Politica de confidențialitate: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Politica de confidențialitate: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Noutăți în 1.1.21
 

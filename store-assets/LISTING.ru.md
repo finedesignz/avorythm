@@ -31,11 +31,11 @@ Avorythm — ИИ-озвучка и субтитры в реальном вре�
 
 Avorythm бесплатен и имеет открытый исходный код. Бесплатные квоты и доступность моделей внешних сервисов могут меняться. Живая обработка требует времени на сетевые запросы и не гарантирует нулевую задержку или идеальный перевод. Проверяйте важные материалы. Защита DRM и внутренние страницы браузера могут блокировать захват.
 
-Исходный код: https://github.com/msmahdinejad/avorythm
+Исходный код: https://github.com/finedesignz/avorythm
 
-Руководство: https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.ru.md
+Руководство: https://github.com/finedesignz/avorythm/blob/main/docs/HELP.ru.md
 
-Политика конфиденциальности: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Политика конфиденциальности: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Новое в версии 1.1.21
 

@@ -31,11 +31,11 @@ La registrazione normale dei quattro file è disattivata per impostazione predef
 
 Avorythm è gratuito e open source. Le quote gratuite e i modelli disponibili dei fornitori esterni possono cambiare. L’elaborazione live richiede tempo di rete e non garantisce ritardo zero o traduzioni perfette. Verifica i contenuti importanti. I contenuti protetti da DRM e le pagine interne del browser possono impedire l’acquisizione.
 
-Codice sorgente: https://github.com/msmahdinejad/avorythm
+Codice sorgente: https://github.com/finedesignz/avorythm
 
-Guida: https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.it.md
+Guida: https://github.com/finedesignz/avorythm/blob/main/docs/HELP.it.md
 
-Informativa sulla privacy: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Informativa sulla privacy: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Novità della versione 1.1.21
 

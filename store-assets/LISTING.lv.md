@@ -28,11 +28,11 @@ Parastā četru izvadu ierakstīšana pēc noklusējuma ir izslēgta. Sinhroniz�
 
 Avorythm ir bezmaksas atvērtā pirmkoda programmatūra. Ārējo AI pakalpojumu bezmaksas limiti un modeļu pieejamība var mainīties. Tiešraides apstrādei nepieciešams tīkla savienojuma laiks, un tā negarantē nulles latentumu vai nevainojamu tulkojumu; svarīgu saturu pārbaudiet. DRM aizsargāti multivides materiāli un iekšējās pārlūka lapas var novērst tveršanu.
 
-Avots: https://github.com/msmahdinejad/avorythm
+Avots: https://github.com/finedesignz/avorythm
 
-Lietotāja rokasgrāmata (angļu valodā): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Lietotāja rokasgrāmata (angļu valodā): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Privātuma politika: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Privātuma politika: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Kas jauns versijā 1.1.21
 

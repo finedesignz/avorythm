@@ -28,11 +28,11 @@ API ಕೀಲಿಗಳು ಪೂರ್ವನಿಯೋಜಿತವಾಗಿ ಆ �
 
 Avorythm ಉಚಿತ ಮತ್ತು ಮುಕ್ತ ಮೂಲದ ಯೋಜನೆ. ಬಾಹ್ಯ AI ಸೇವೆಗಳ ಉಚಿತ ಬಳಕೆಯ ಮಿತಿಗಳು ಮತ್ತು ಮಾದರಿಗಳ ಲಭ್ಯತೆ ಬದಲಾಗಬಹುದು. ನೇರ ಪ್ರಕ್ರಿಯೆಗೆ ನೆಟ್‌ವರ್ಕ್ ಸಮಯ ಬೇಕಾಗುತ್ತದೆ; ಶೂನ್ಯ ವಿಳಂಬ ಅಥವಾ ಪರಿಪೂರ್ಣ ಅನುವಾದದ ಖಾತರಿ ಇಲ್ಲ. ಪ್ರಮುಖ ವಿಷಯವನ್ನು ಪರಿಶೀಲಿಸಿ. DRM ರಕ್ಷಿತ ಮಾಧ್ಯಮ ಮತ್ತು ಬ್ರೌಸರ್‌ನ ಆಂತರಿಕ ಪುಟಗಳಲ್ಲಿ ಸೆರೆಹಿಡಿಯುವಿಕೆ ಸಾಧ್ಯವಾಗದೇ ಇರಬಹುದು.
 
-ಮೂಲ ಕೋಡ್: https://github.com/msmahdinejad/avorythm
+ಮೂಲ ಕೋಡ್: https://github.com/finedesignz/avorythm
 
-ಬಳಕೆದಾರ ಮಾರ್ಗದರ್ಶಿ (ಇಂಗ್ಲಿಷ್): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+ಬಳಕೆದಾರ ಮಾರ್ಗದರ್ಶಿ (ಇಂಗ್ಲಿಷ್): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-ಗೌಪ್ಯತಾ ನೀತಿ: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+ಗೌಪ್ಯತಾ ನೀತಿ: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21ರಲ್ಲಿ ಹೊಸದೇನು
 

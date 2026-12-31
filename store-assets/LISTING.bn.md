@@ -28,11 +28,11 @@ Avorythm — AI লাইভ ডাবিং ও সাবটাইটেল
 
 Avorythm বিনামূল্যে ব্যবহার করা যায় এবং এর সোর্স কোড উন্মুক্ত। বাহ্যিক AI সেবাগুলোর বিনামূল্যের ব্যবহারসীমা ও মডেলের প্রাপ্যতা বদলাতে পারে। লাইভ প্রক্রিয়াকরণে নেটওয়ার্কের কারণে সময় লাগে; শূন্য বিলম্ব বা নির্ভুল অনুবাদের নিশ্চয়তা নেই। গুরুত্বপূর্ণ বিষয়বস্তু যাচাই করে নিন। DRM-সুরক্ষিত মিডিয়া ও ব্রাউজারের অভ্যন্তরীণ পৃষ্ঠায় অডিও সংগ্রহ করা সম্ভব নাও হতে পারে।
 
-সোর্স কোড: https://github.com/msmahdinejad/avorythm
+সোর্স কোড: https://github.com/finedesignz/avorythm
 
-ব্যবহার নির্দেশিকা (ইংরেজি): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+ব্যবহার নির্দেশিকা (ইংরেজি): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-গোপনীয়তা নীতি: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+গোপনীয়তা নীতি: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 সংস্করণে নতুন যা আছে
 

@@ -28,11 +28,11 @@ A gravação normal das quatro saídas está desativada por predefinição. O mo
 
 O Avorythm é gratuito e de código aberto. As quotas gratuitas e a disponibilidade dos modelos dos serviços externos de IA podem mudar. O processamento em direto requer tempo de comunicação pela rede e não garante latência nula nem uma tradução perfeita; confirme os conteúdos importantes. Os conteúdos protegidos por DRM e as páginas internas do navegador podem impedir a captura.
 
-Código-fonte: https://github.com/msmahdinejad/avorythm
+Código-fonte: https://github.com/finedesignz/avorythm
 
-Guia do utilizador (em inglês): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Guia do utilizador (em inglês): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Política de privacidade: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Política de privacidade: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Novidades da versão 1.1.21
 

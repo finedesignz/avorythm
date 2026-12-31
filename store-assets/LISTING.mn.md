@@ -28,11 +28,11 @@ API түлхүүрүүдийг анхдагчаар зөвхөн тухайн с
 
 Avorythm нь үнэгүй, нээлттэй эхийн програм. Гаднын AI үйлчилгээний үнэгүй хэрэглээний хязгаар болон загваруудын хүртээмж өөрчлөгдөж болно. Шууд боловсруулалтад сүлжээгээр дамжуулах хугацаа шаардагдах бөгөөд огт саатахгүй эсвэл орчуулга төгс байна гэсэн баталгаа байхгүй; чухал агуулгыг нягтлаарай. DRM хамгаалалттай медиа болон хөтчийн дотоод хуудсууд дуу бичихэд саад болж болзошгүй.
 
-Эх код: https://github.com/msmahdinejad/avorythm
+Эх код: https://github.com/finedesignz/avorythm
 
-Хэрэглэгчийн гарын авлага (англи хэлээр): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Хэрэглэгчийн гарын авлага (англи хэлээр): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Нууцлалын бодлого: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Нууцлалын бодлого: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 хувилбарын шинэ зүйлс
 

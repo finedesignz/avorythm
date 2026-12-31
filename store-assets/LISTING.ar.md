@@ -31,11 +31,11 @@ Avorythm — دبلجة مباشرة وترجمة نصية بالذكاء الا
 
 Avorythm مجاني ومفتوح المصدر. قد تتغير الحصص المجانية وتوافر نماذج الخدمات الخارجية. المعالجة المباشرة تتطلب وقتًا للشبكة ولا تضمن انعدام التأخير أو دقة كل ترجمة؛ راجع المحتوى المهم بنفسك. قد تمنع حماية DRM وصفحات المتصفح الداخلية التقاط المحتوى.
 
-المصدر: https://github.com/msmahdinejad/avorythm
+المصدر: https://github.com/finedesignz/avorythm
 
-الدليل: https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.ar.md
+الدليل: https://github.com/finedesignz/avorythm/blob/main/docs/HELP.ar.md
 
-سياسة الخصوصية: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+سياسة الخصوصية: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## الجديد في 1.1.21
 

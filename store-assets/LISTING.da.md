@@ -28,11 +28,11 @@ Almindelig optagelse med fire output er som standard slået fra. Synkroniseret t
 
 Avorythm er gratis og har åben kildekode. Gratis kvoter og tilgængeligheden af modeller hos eksterne AI-tjenester kan ændre sig. Behandling i realtid kræver tid til netværkskommunikation og garanterer hverken nul forsinkelse eller fejlfri oversættelse; kontrollér vigtigt indhold. DRM-beskyttede medier og browserens interne sider kan forhindre optagelse.
 
-Kildekode: https://github.com/msmahdinejad/avorythm
+Kildekode: https://github.com/finedesignz/avorythm
 
-Brugervejledning (engelsk): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Brugervejledning (engelsk): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Privatlivspolitik: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Privatlivspolitik: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Nyheder i 1.1.21
 

@@ -28,11 +28,11 @@ Avorythm — AI සජීවී හඬකැවීම සහ උපසිරැ�
 
 Avorythm නොමිලේ ලබාගත හැකි විවෘත මූලාශ්‍ර යෙදුමකි. බාහිර AI සේවාවල නොමිලේ භාවිත සීමා සහ මාදිලි ලබාගත හැකි තත්ත්වය වෙනස් විය හැකිය. සජීවී සැකසුමට ජාලය හරහා කාලයක් ගත වන අතර ප්‍රමාදයක් නොමැති බවට හෝ පරිවර්තනය පරිපූර්ණ බවට සහතිකයක් නැත; වැදගත් අන්තර්ගතය තහවුරු කරගන්න. DRM මඟින් ආරක්ෂිත මාධ්‍ය සහ බ්‍රවුසරයේ අභ්‍යන්තර පිටු ශ්‍රව්‍ය ග්‍රහණයට බාධා කළ හැකිය.
 
-මූලාශ්‍රය: https://github.com/msmahdinejad/avorythm
+මූලාශ්‍රය: https://github.com/finedesignz/avorythm
 
-පරිශීලක මාර්ගෝපදේශය (ඉංග්‍රීසි): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+පරිශීලක මාර්ගෝපදේශය (ඉංග්‍රීසි): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-පෞද්ගලිකත්ව ප්‍රතිපත්තිය: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+පෞද්ගලිකත්ව ප්‍රතිපත්තිය: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 හි අලුත් දේ
 

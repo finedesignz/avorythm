@@ -28,11 +28,11 @@ API 키는 기본적으로 현재 세션에만 보관됩니다. 각 제공업체
 
 Avorythm은 무료 오픈 소스입니다. 외부 AI 서비스의 무료 사용 한도와 모델 제공 여부는 변경될 수 있습니다. 실시간 처리에는 네트워크 통신 시간이 필요하므로 지연이 전혀 없거나 번역이 완벽하다고 보장하지 않습니다. 중요한 내용은 확인하세요. DRM으로 보호된 미디어와 브라우저 내부 페이지에서는 캡처가 불가능할 수 있습니다.
 
-소스 코드: https://github.com/msmahdinejad/avorythm
+소스 코드: https://github.com/finedesignz/avorythm
 
-사용자 가이드(영어): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+사용자 가이드(영어): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-개인정보 처리방침: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+개인정보 처리방침: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21의 새로운 기능
 

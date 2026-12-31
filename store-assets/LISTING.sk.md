@@ -28,11 +28,11 @@ Bežné nahrávanie so štyrmi výstupmi je predvolene vypnuté. Synchronizovan�
 
 Avorythm je bezplatný a má otvorený zdrojový kód. Bezplatné kvóty a dostupnosť modelov externých služieb AI sa môžu meniť. Živé spracovanie si vyžaduje čas na prenos cez sieť a nezaručuje nulové oneskorenie ani dokonalý preklad; dôležitý obsah si overte. Médiá chránené technológiou DRM a interné stránky prehliadača môžu brániť zachytávaniu.
 
-Zdrojový kód: https://github.com/msmahdinejad/avorythm
+Zdrojový kód: https://github.com/finedesignz/avorythm
 
-Používateľská príručka (v angličtine): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Používateľská príručka (v angličtine): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Zásady ochrany súkromia: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Zásady ochrany súkromia: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Čo je nové vo verzii 1.1.21
 

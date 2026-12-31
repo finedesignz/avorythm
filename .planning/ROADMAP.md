@@ -23,7 +23,8 @@
 **Depends on:** nothing
 **Requirements:** BRND-01, BRND-02
 **Before deleting desktop code:** give the extension its own packaging and release job (today it is packaged inside the Windows desktop job in release.yml and publishing depends on it), and separate tests and i18n checks that read desktop files.
-**Success:** owner-reference search finds only the license notice; checks pass.
+**Success:** owner-reference search finds only attribution and changelog history; checks pass.
+**Progress (2026-12-31):** owner links, site, video, marketing art and signing setup removed; product name, new icons and listing pending. Desktop code kept until the voice-helper decision.
 
 ### Phase 3: Sign-in and backend
 **Goal:** Titanium Licensing sign-in and translation through a rotator lease.
@@ -33,6 +34,8 @@
 **Success:** a signed-in user gets a translation; no key or token in the extension.
 
 ### Phase 4: jw.org dubbing
+**Targets:** stream.jw.org first (signed-in player), then www.jw.org videos.
+**First:** reproduce the owner's report (2026-12-31) that the current extension neither buffers nor translates on stream.jw.org. Unconfirmed leads: protected or cross-origin player, media inside a frame the source bridge does not reach, or missing keys or retired model names.
 **Goal:** Dubbed, captioned playback in step with the video.
 **Depends on:** Phases 1 and 3
 **Requirements:** DUB-01 to DUB-07

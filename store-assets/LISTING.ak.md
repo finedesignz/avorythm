@@ -28,11 +28,11 @@ Recording a ɛma output anan no nyinaa yɛ adwuma no, wɔdum no fi ase. Synchron
 
 Avorythm yɛ ade a wontua ho ka na source code no abue. AI external services no free quotas ne model availability betumi asesa. Live processing hia network bere na ɛnhyɛ bɔ sɛ latency rentɔ koraa anaa nkyerɛase no bɛyɛ pɛpɛɛpɛ; hwɛ nsɛm a ɛho hia no mu bio. DRM-protected media ne browser nkratafa a ɛyɛ internal no betumi asiw capture kwan.
 
-Fibea: https://github.com/msmahdinejad/avorythm
+Fibea: https://github.com/finedesignz/avorythm
 
-Dwumadie ho akwankyerɛ (English): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Dwumadie ho akwankyerɛ (English): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Kokoamsɛm ho nhyehyɛe: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Kokoamsɛm ho nhyehyɛe: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Dɛn na ɛyɛ foforo wɔ version 1.1.21 mu
 

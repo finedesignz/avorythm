@@ -28,11 +28,11 @@ Dörd çıxış faylı yaradan adi yazma rejimi standart olaraq söndürülüb. 
 
 Avorythm pulsuz və açıq mənbəlidir. Xarici süni intellekt xidmətlərinin pulsuz istifadə limitləri və modellərinin əlçatanlığı dəyişə bilər. Canlı emal şəbəkə üzərindən vaxt tələb edir və sıfır gecikməyə və ya qüsursuz tərcüməyə zəmanət vermir; vacib məzmunu yoxlayın. DRM ilə qorunan media və brauzerin daxili səhifələri səsin tutulmasına mane ola bilər.
 
-Mənbə kodu: https://github.com/msmahdinejad/avorythm
+Mənbə kodu: https://github.com/finedesignz/avorythm
 
-İstifadəçi təlimatı (ingiliscə): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+İstifadəçi təlimatı (ingiliscə): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Məxfilik siyasəti: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Məxfilik siyasəti: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 versiyasında yeniliklər
 

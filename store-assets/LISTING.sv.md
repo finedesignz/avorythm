@@ -28,11 +28,11 @@ Vanlig inspelning med fyra utdata är avstängd som standard. Det synkroniserade
 
 Avorythm är gratis och har öppen källkod. Gratis kvoter och tillgången till modeller hos externa AI-tjänster kan förändras. Bearbetning i realtid kräver tid för nätverksöverföring och garanterar varken noll fördröjning eller perfekt översättning; kontrollera viktigt innehåll. DRM-skyddat material och webbläsarens interna sidor kan hindra ljudinsamling.
 
-Källkod: https://github.com/msmahdinejad/avorythm
+Källkod: https://github.com/finedesignz/avorythm
 
-Användarhandbok (engelska): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Användarhandbok (engelska): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Integritetspolicy: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Integritetspolicy: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Nyheter i 1.1.21
 

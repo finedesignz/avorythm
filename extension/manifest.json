@@ -13,7 +13,7 @@
   "background": {"service_worker": "background.js", "type": "module"},
   "action": {"default_popup": "popup.html", "default_title": "__MSG_actionTitle__"},
   "options_ui": {"page": "options.html", "open_in_tab": true},
-  "homepage_url": "https://github.com/msmahdinejad/avorythm",
+  "homepage_url": "https://github.com/finedesignz/avorythm",
   "icons": {"16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png"},
   "web_accessible_resources": [{
     "resources": ["assets/vazirmatn-arabic.woff2", "assets/vazirmatn-latin.woff2"],

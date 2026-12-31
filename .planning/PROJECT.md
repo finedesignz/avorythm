@@ -1,7 +1,7 @@
 # Project: jw.org dubbing extension (working title; fork of Avorythm)
 
 ## What this is
-A rebranded Chrome extension, built from the Avorythm fork, that translates and dubs jw.org streaming videos.
+A rebranded Chrome extension, built from the Avorythm fork, that translates and dubs video on stream.jw.org (main target; signed-in viewers) and www.jw.org (secondary).
 
 ## Core value
 Watch a jw.org video in your language, dubbed in a voice as close to the speaker's as possible.

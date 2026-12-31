@@ -28,11 +28,11 @@ Gewone opname met vier uitvoere is by verstek af. Gesinchroniseerde modus neem p
 
 Avorythm is gratis en oopbron. Gratis gebruikskwotas en die beskikbaarheid van modelle by eksterne KI-dienste kan verander. Regstreekse verwerking verg tyd oor die netwerk en waarborg nie geen vertraging of 'n perfekte vertaling nie; kontroleer belangrike inhoud. DRM-beskermde media en interne blaaierbladsye kan vaslegging verhinder.
 
-Bronkode: https://github.com/msmahdinejad/avorythm
+Bronkode: https://github.com/finedesignz/avorythm
 
-Gebruikersgids (Engels): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Gebruikersgids (Engels): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Privaatheidsbeleid: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Privaatheidsbeleid: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Wat is nuut in 1.1.21
 

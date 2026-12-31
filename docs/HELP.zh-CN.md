@@ -1,6 +1,6 @@
 # Avorythm 使用指南
 
-[English](HELP.md) · [فارسی](HELP.fa.md) · [安装扩展](https://chromewebstore.google.com/detail/avorythm-live-translation/kbdbbedijheicmmnmoidamdaodjbhjje) · [隐私政策](../PRIVACY.md)
+[English](HELP.md) · [فارسی](HELP.fa.md) · [安装扩展](https://github.com/finedesignz/avorythm) · [隐私政策](../PRIVACY.md)
 
 Avorythm 有两个独立产品：浏览器扩展翻译所选 Chrome 或 Edge 标签页，不需要安装桌面应用、Python、FFmpeg 或虚拟声卡；桌面应用处理其他程序的声音及上传文件。扩展界面提供简体中文；桌面应用目前提供英文和波斯文界面。
 
@@ -10,7 +10,7 @@ Avorythm 有两个独立产品：浏览器扩展翻译所选 Chrome 或 Edge 标
 
 ![Avorythm 桌面应用英文界面](images/app-en.png)
 
-从 [Releases](https://github.com/msmahdinejad/avorythm/releases) 下载适合系统的安装包。Windows 安装包已包含 FFmpeg。启动后在高级设置中保存 Gemini API 密钥；处理上传文件还需要 Groq API 密钥。若当前网络无法直连 Google，可在应用内设置代理，例如 `http://127.0.0.1:10808`。这项设置只影响桌面应用的 API 请求，不改变 Chrome 的代理路由。密钥保存在操作系统的凭据库中。
+从 [Releases](https://github.com/finedesignz/avorythm/releases) 下载适合系统的安装包。Windows 安装包已包含 FFmpeg。启动后在高级设置中保存 Gemini API 密钥；处理上传文件还需要 Groq API 密钥。若当前网络无法直连 Google，可在应用内设置代理，例如 `http://127.0.0.1:10808`。这项设置只影响桌面应用的 API 请求，不改变 Chrome 的代理路由。密钥保存在操作系统的凭据库中。
 
 ### 翻译其他程序的实时声音
 
@@ -37,7 +37,7 @@ macOS 可以选择 BlackHole 一类的回环设备；Linux 可选择对应的 Pi
 
 ![简体中文扩展弹出页](images/extension/popup-zh-CN.png)
 
-1. 从 [Chrome 网上应用店](https://chromewebstore.google.com/detail/avorythm-live-translation/kbdbbedijheicmmnmoidamdaodjbhjje) 安装并固定扩展图标。若使用 GitHub 发布包，请解压 `Avorythm-Extension.zip`，在 `chrome://extensions` 开启开发者模式，然后选择“加载已解压的扩展程序”。
+1. 从 [Chrome 网上应用店](https://github.com/finedesignz/avorythm) 安装并固定扩展图标。若使用 GitHub 发布包，请解压 `Avorythm-Extension.zip`，在 `chrome://extensions` 开启开发者模式，然后选择“加载已解压的扩展程序”。
 2. 打开扩展，进入“设置”，填入自己的 Google AI Studio Gemini API 密钥。密钥默认仅保留当前浏览器会话，完全退出后会清除。Gemini 和 Groq 可分别开启“在此设备上记住密钥”；该副本仅保存在此浏览器配置文件中，不会同步，也不由扩展加密。共用设备请勿开启。关闭选项会删除设备副本并保留当前会话；清除密钥会删除两份副本。恢复默认设置也会删除设备副本。
 3. 在“授权与隐私”中勾选“我允许将所选标签页的音频发送到 Google Gemini”。这是开始翻译前必须完成的步骤；音频只在你点击“开始翻译”后发送。
 4. 选择目标语言以及播放方式。Google AI Studio 的免费额度和模型可用性可能变化；免费使用不等于无限量使用。

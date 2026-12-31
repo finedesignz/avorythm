@@ -10,7 +10,7 @@ Avorythm состоит из двух независимых продуктов:
 
 ## Настольное приложение
 
-1. Скачайте сборку со страницы [Releases](https://github.com/msmahdinejad/avorythm/releases). В установщик Windows уже входит FFmpeg.
+1. Скачайте сборку со страницы [Releases](https://github.com/finedesignz/avorythm/releases). В установщик Windows уже входит FFmpeg.
 2. Откройте Advanced settings, добавьте ключ Gemini. Для файлового режима добавьте ключ Groq Whisper.
 3. Для перевода VLC или другой программы в реальном времени направьте её звук на loopback/monitor и выберите этот источник в Avorythm. Для загруженных файлов виртуальное устройство не нужно.
 4. В File Studio выберите язык, голос и режим **Precise sync** или **Fast**. После обработки доступны `original.wav`, `dubbed.wav`, `source.srt` и `translated.srt`.
@@ -19,7 +19,7 @@ Avorythm состоит из двух независимых продуктов:
 
 ## Расширение браузера
 
-Установите [Avorythm из Chrome Web Store](https://chromewebstore.google.com/detail/avorythm-live-translation/kbdbbedijheicmmnmoidamdaodjbhjje) или включите Developer mode на `chrome://extensions` и выберите Load unpacked после распаковки ZIP.
+Установите [Avorythm из Chrome Web Store](https://github.com/finedesignz/avorythm) или включите Developer mode на `chrome://extensions` и выберите Load unpacked после распаковки ZIP.
 
 При первом запуске откройте Settings, введите ключ Gemini и явно подтвердите отправку аудио выбранной вкладки в Google Gemini. Выберите язык и режим:
 
@@ -28,4 +28,4 @@ Avorythm состоит из двух независимых продуктов:
 
 Четыре канала можно включать независимо. Запись начинается только после включения опции и нажатия Start.
 
-Если возникла проблема, прочитайте [полную английскую инструкцию](HELP.md) или создайте [Issue](https://github.com/msmahdinejad/avorythm/issues), приложив шаги воспроизведения и логи.
+Если возникла проблема, прочитайте [полную английскую инструкцию](HELP.md) или создайте [Issue](https://github.com/finedesignz/avorythm/issues), приложив шаги воспроизведения и логи.

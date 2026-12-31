@@ -28,11 +28,11 @@ Avorythm — एआई प्रत्यक्ष डबिङ र उपशी
 
 Avorythm निःशुल्क र खुला स्रोत हो। बाह्य एआई सेवाका निःशुल्क कोटा र मोडेलको उपलब्धता परिवर्तन हुन सक्छ। प्रत्यक्ष प्रशोधनका लागि नेटवर्क समय आवश्यक हुन्छ र यसले शून्य विलम्बता वा पूर्ण अनुवादको ग्यारेन्टी गर्दैन; महत्त्वपूर्ण सामग्री आफैं जाँच गर्नुहोस्। DRM-सुरक्षित मिडिया र आन्तरिक ब्राउजर पृष्ठहरूले क्याप्चर रोक्न सक्छन्।
 
-स्रोत: https://github.com/msmahdinejad/avorythm
+स्रोत: https://github.com/finedesignz/avorythm
 
-प्रयोगकर्ता मार्गदर्शिका (English): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+प्रयोगकर्ता मार्गदर्शिका (English): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-गोपनीयता नीति: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+गोपनीयता नीति: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 मा नयाँ के छ
 

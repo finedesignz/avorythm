@@ -21,4 +21,4 @@ Avorythm is developed in public. Priorities are shaped by real-world use, access
 - Better accessibility, keyboard navigation, and additional interface languages
 - Microsoft Edge Add-ons distribution
 
-Feature requests and bug reports are welcome in [GitHub Issues](https://github.com/msmahdinejad/avorythm/issues).
+Feature requests and bug reports are welcome in [GitHub Issues](https://github.com/finedesignz/avorythm/issues).

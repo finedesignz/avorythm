@@ -28,11 +28,11 @@ Venjuleg upptaka með fjórum úttökum er sjálfgefið óvirk. Samstilltur hamu
 
 Avorythm er ókeypis og opinn hugbúnaður. Ókeypis kvótar og aðgengi að líkönum hjá ytri gervigreindarþjónustum geta breyst. Vinnsla í beinni krefst nettengingar og tryggir ekki enga bið eða fullkomna þýðingu; staðfestu mikilvægt efni. DRM-varinn miðill og innri vafrasíður geta komið í veg fyrir upptöku.
 
-Uppruni: https://github.com/msmahdinejad/avorythm
+Uppruni: https://github.com/finedesignz/avorythm
 
-Notendaleiðbeiningar (enska): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Notendaleiðbeiningar (enska): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Persónuverndarstefna: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Persónuverndarstefna: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Hvað er nýtt í 1.1.21
 

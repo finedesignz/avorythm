@@ -28,11 +28,11 @@ API keys डीफॉल्टनुसार फक्त सत्रापु
 
 Avorythm विनामूल्य आणि मुक्त स्रोत आहे. बाह्य AI सेवांचे विनामूल्य कोटे आणि मॉडेलची उपलब्धता बदलू शकते. थेट प्रक्रियेसाठी नेटवर्कला वेळ लागतो आणि शून्य विलंब किंवा अचूक भाषांतराची हमी दिली जात नाही; महत्त्वाच्या सामग्रीची पडताळणी करा. DRM-संरक्षित माध्यमे आणि ब्राउझरची अंतर्गत पृष्ठे कॅप्चरला प्रतिबंध करू शकतात.
 
-स्रोत: https://github.com/msmahdinejad/avorythm
+स्रोत: https://github.com/finedesignz/avorythm
 
-वापरकर्ता मार्गदर्शक (English): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+वापरकर्ता मार्गदर्शक (English): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-गोपनीयता धोरण: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+गोपनीयता धोरण: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 मध्ये नवीन काय आहे
 

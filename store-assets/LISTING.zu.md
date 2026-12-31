@@ -28,11 +28,11 @@ Ukuqopha okuvamile okukhiqiza amafayela amane kuvaliwe ngokuzenzakalelayo. Imodi
 
 I-Avorythm imahhala futhi ikhodi yayo ivulekile. Izabelo zokusebenzisa mahhala nokutholakala kwamamodeli ezinsizakalo ze-AI zangaphandle kungashintsha. Ukucubungula bukhoma kudinga isikhathi senethiwekhi futhi akuqinisekisi ukungabikho kokubambezeleka noma ukuhumusha okuphelele; qinisekisa okuqukethwe okubalulekile. Imidiya evikelwe nge-DRM namakhasi angaphakathi esiphequluli kungase kuvimbele ukuqopha.
 
-Ikhodi yomthombo: https://github.com/msmahdinejad/avorythm
+Ikhodi yomthombo: https://github.com/finedesignz/avorythm
 
-Umhlahlandlela womsebenzisi (ngesiNgisi): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Umhlahlandlela womsebenzisi (ngesiNgisi): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Inqubomgomo yobumfihlo: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Inqubomgomo yobumfihlo: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Yini entsha ku-1.1.21
 

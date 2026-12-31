@@ -28,11 +28,11 @@ AI превод за избрания раздел: дублаж на живо, 
 
 Avorythm е безплатен проект с отворен код. Безплатните квоти и наличността на моделите на външните AI услуги могат да се променят. Обработката на живо изисква време за работа в мрежата и не гарантира нулева латентност или перфектен превод; проверявайте важната информация. Медии, защитени с DRM, и вътрешни страници на браузъра може да не позволяват заснемане.
 
-Източник: https://github.com/msmahdinejad/avorythm
+Източник: https://github.com/finedesignz/avorythm
 
-Ръководство за потребителя (на английски): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Ръководство за потребителя (на английски): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Политика за поверителност: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Политика за поверителност: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Какво ново във версия 1.1.21
 

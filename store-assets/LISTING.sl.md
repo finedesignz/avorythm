@@ -28,11 +28,11 @@ Običajno snemanje s štirimi izhodnimi datotekami je privzeto izklopljeno. Uskl
 
 Avorythm je brezplačen in odprtokoden. Brezplačne kvote in razpoložljivost modelov zunanjih storitev AI se lahko spremenijo. Sprotna obdelava zahteva čas za omrežni prenos in ne zagotavlja delovanja brez zakasnitve ali popolnega prevoda; pomembno vsebino preverite. Mediji, zaščiteni z DRM, in notranje strani brskalnika lahko preprečijo zajem.
 
-Izvorna koda: https://github.com/msmahdinejad/avorythm
+Izvorna koda: https://github.com/finedesignz/avorythm
 
-Uporabniški priročnik (v angleščini): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Uporabniški priročnik (v angleščini): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Pravilnik o zasebnosti: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Pravilnik o zasebnosti: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Novosti v različici 1.1.21
 

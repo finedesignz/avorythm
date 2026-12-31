@@ -1,11 +1,11 @@
 #define MyAppName "Avorythm"
 #define MyAppProductName "Avorythm Live Translator"
 #define MyAppVersion "1.1.21"
-#define MyAppPublisher "Mohammad Saleh Mahdinejad"
-#define MyAppURL "https://github.com/msmahdinejad/avorythm"
+#define MyAppPublisher "finedesignz"
+#define MyAppURL "https://github.com/finedesignz/avorythm"
 
 [Setup]
-AppId={{AFCD98B9-7323-4FE9-BCCF-C105D2148BB1}
+AppId={{94B1C6EA-3971-4040-A056-BD631F49FA39}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
@@ -28,7 +28,7 @@ UninstallDisplayIcon={app}\Avorythm.exe
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 VersionInfoCompany={#MyAppPublisher}
-VersionInfoCopyright=Copyright (c) 2026 {#MyAppPublisher}
+VersionInfoCopyright=Copyright (c) 2026 Mohammad Saleh Mahdinejad and contributors
 VersionInfoDescription=Avorythm multilingual live translation installer
 VersionInfoProductName={#MyAppProductName}
 VersionInfoProductVersion={#MyAppVersion}

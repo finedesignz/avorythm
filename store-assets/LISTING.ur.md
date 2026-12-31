@@ -28,11 +28,11 @@ API کلیدیں پہلے سے طے شدہ طور پر صرف موجودہ سی�
 
 Avorythm مفت اور اوپن سورس ہے۔ بیرونی AI خدمات کے مفت استعمال کی حدود اور ماڈلز کی دستیابی بدل سکتی ہے۔ براہِ راست کارروائی میں نیٹ ورک کی وجہ سے وقت لگتا ہے؛ صفر تاخیر یا بے عیب ترجمے کی ضمانت نہیں دی جاتی۔ اہم مواد کی تصدیق کریں۔ DRM سے محفوظ میڈیا اور براؤزر کے اندرونی صفحات سے آواز ریکارڈ کرنا ممکن نہ بھی ہو۔
 
-ماخذ: https://github.com/msmahdinejad/avorythm
+ماخذ: https://github.com/finedesignz/avorythm
 
-صارف رہنما (انگریزی): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+صارف رہنما (انگریزی): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-رازداری کی پالیسی: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+رازداری کی پالیسی: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## ورژن 1.1.21 میں نیا کیا ہے
 

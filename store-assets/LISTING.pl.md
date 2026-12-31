@@ -28,11 +28,11 @@ Zwykłe nagrywanie czterech plików wyjściowych jest domyślnie wyłączone. Tr
 
 Avorythm jest bezpłatne i ma otwarty kod źródłowy. Bezpłatne limity i dostępność modeli zewnętrznych usług AI mogą się zmieniać. Przetwarzanie na żywo wymaga czasu na komunikację sieciową i nie gwarantuje zerowego opóźnienia ani bezbłędnego tłumaczenia; ważne treści należy weryfikować. Materiały chronione przez DRM i wewnętrzne strony przeglądarki mogą uniemożliwiać przechwytywanie.
 
-Kod źródłowy: https://github.com/msmahdinejad/avorythm
+Kod źródłowy: https://github.com/finedesignz/avorythm
 
-Podręcznik użytkownika (po angielsku): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Podręcznik użytkownika (po angielsku): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Polityka prywatności: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Polityka prywatności: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Co nowego w wersji 1.1.21
 

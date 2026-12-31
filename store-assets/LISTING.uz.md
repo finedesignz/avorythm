@@ -28,11 +28,11 @@ To‘rtta alohida natijani saqlaydigan oddiy yozib olish rejimi odatda o‘chiq 
 
 Avorythm bepul va ochiq kodli. Tashqi sun’iy intellekt xizmatlarining bepul foydalanish limitlari va modellarining mavjudligi o‘zgarishi mumkin. Jonli ishlov berish tarmoq orqali vaqt talab qiladi va kechikish umuman bo‘lmasligini yoki tarjima mukammal chiqishini kafolatlamaydi; muhim ma’lumotlarni tekshiring. DRM bilan himoyalangan media va brauzerning ichki sahifalaridan audio yozib olish imkonsiz bo‘lishi mumkin.
 
-Manba kodi: https://github.com/msmahdinejad/avorythm
+Manba kodi: https://github.com/finedesignz/avorythm
 
-Foydalanuvchi qo‘llanmasi (ingliz tilida): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Foydalanuvchi qo‘llanmasi (ingliz tilida): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Maxfiylik siyosati: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Maxfiylik siyosati: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 versiyasidagi yangiliklar
 

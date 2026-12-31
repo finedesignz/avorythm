@@ -28,11 +28,11 @@ Avorythm — дубляж і субтытры ў рэальным часе на 
 
 Avorythm — бясплатнае праграмнае забеспячэнне з адкрытым зыходным кодам. Бясплатныя ліміты і даступнасць мадэляў знешніх сэрвісаў ШІ могуць змяняцца. Для апрацоўкі ў рэальным часе патрэбны час на перадачу па сетцы, і яна НЕ гарантуе нулявой затрымкі або ідэальнага перакладу; правярайце важную інфармацыю. Медыя з абаронай DRM і ўнутраныя старонкі браўзера могуць перашкаджаць захопу.
 
-Зыходны код: https://github.com/msmahdinejad/avorythm
+Зыходны код: https://github.com/finedesignz/avorythm
 
-Кіраўніцтва карыстальніка (англійская мова): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Кіраўніцтва карыстальніка (англійская мова): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Палітыка прыватнасці: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Палітыка прыватнасці: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Што новага ў версіі 1.1.21
 

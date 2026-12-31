@@ -28,11 +28,11 @@ La gravació convencional amb quatre sortides està desactivada per defecte. El 
 
 Avorythm és gratuït i de codi obert. Les quotes gratuïtes i la disponibilitat dels models dels serveis externs d’IA poden canviar. El processament en directe necessita temps de connexió i no garanteix una latència nul·la ni una traducció perfecta; verifica la informació important. Els continguts protegits amb DRM i les pàgines internes del navegador poden impedir la captura.
 
-Codi font: https://github.com/msmahdinejad/avorythm
+Codi font: https://github.com/finedesignz/avorythm
 
-Guia d’ús (en anglès): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Guia d’ús (en anglès): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Política de privadesa: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Política de privadesa: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Novetats de la versió 1.1.21
 

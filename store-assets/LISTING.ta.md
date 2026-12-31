@@ -28,11 +28,11 @@ API விசைகள் இயல்பாக அந்த அமர்வி�
 
 Avorythm இலவசமான, திறந்த மூல மென்பொருள். வெளிப்புற AI சேவைகளின் இலவச பயன்பாட்டு வரம்புகளும் மாதிரிகள் கிடைக்கும் நிலையும் மாறலாம். நேரடி செயலாக்கத்திற்கு இணையத் தொடர்பு நேரம் தேவை; தாமதமே இருக்காது என்றோ மொழிபெயர்ப்பு பிழையற்றதாக இருக்கும் என்றோ உத்தரவாதம் இல்லை. முக்கியமான உள்ளடக்கத்தைச் சரிபார்க்கவும். DRM பாதுகாப்புள்ள ஊடகங்களும் உலாவியின் உள்பக்கங்களும் ஒலியைப் பதிவு செய்வதைத் தடுக்கலாம்.
 
-மூலக் குறியீடு: https://github.com/msmahdinejad/avorythm
+மூலக் குறியீடு: https://github.com/finedesignz/avorythm
 
-பயனர் வழிகாட்டி (ஆங்கிலம்): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+பயனர் வழிகாட்டி (ஆங்கிலம்): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-தனியுரிமைக் கொள்கை: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+தனியுரிமைக் கொள்கை: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 பதிப்பில் புதிதாக என்ன உள்ளது
 

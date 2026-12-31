@@ -33,11 +33,11 @@ Avorythm — AI 实时配音与字幕
 
 Avorythm 免费且开源。受 DRM 保护的视频或 Chrome 内部页面可能无法直接录制。实时处理需要网络时间，无法保证零延迟或每句话都准确；请自行核对重要内容。
 
-源代码：https://github.com/msmahdinejad/avorythm
+源代码：https://github.com/finedesignz/avorythm
 
-使用指南：https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.zh-CN.md
+使用指南：https://github.com/finedesignz/avorythm/blob/main/docs/HELP.zh-CN.md
 
-隐私政策：https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+隐私政策：https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 更新内容
 

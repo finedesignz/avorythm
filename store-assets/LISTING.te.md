@@ -28,11 +28,11 @@ API కీలు అప్రమేయంగా ప్రస్తుత సె�
 
 Avorythm ఉచితం, ఓపెన్ సోర్స్. బాహ్య AI సేవల ఉచిత వినియోగ పరిమితులు, మోడళ్ల లభ్యత మారవచ్చు. ప్రత్యక్ష ప్రాసెసింగ్‌కు నెట్‌వర్క్ సమయం అవసరం; ఆలస్యం అసలు ఉండదని లేదా అనువాదం సంపూర్ణంగా ఉంటుందని హామీ లేదు. ముఖ్యమైన విషయాలను ధృవీకరించుకోండి. DRM రక్షణ ఉన్న మీడియా, బ్రౌజర్ అంతర్గత పేజీలు క్యాప్చర్‌ను నిరోధించవచ్చు.
 
-మూల కోడ్: https://github.com/msmahdinejad/avorythm
+మూల కోడ్: https://github.com/finedesignz/avorythm
 
-వినియోగదారు మార్గదర్శిని (ఇంగ్లీష్): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+వినియోగదారు మార్గదర్శిని (ఇంగ్లీష్): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-గోప్యతా విధానం: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+గోప్యతా విధానం: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21లో కొత్తవి
 

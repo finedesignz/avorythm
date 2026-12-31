@@ -28,11 +28,11 @@ Avorythm — በAI ቀጥታ ድምፅ ትርጉም እና ንዑስ ርዕሶ�
 
 Avorythm ነፃ እና ክፍት ምንጭ ነው። የውጭ AI አገልግሎቶች ነፃ የአጠቃቀም ገደቦች እና የሞዴሎች ተገኝነት ሊለወጡ ይችላሉ። የቀጥታ ሂደት የአውታረ መረብ ጊዜ ይፈልጋል፤ ምንም መዘግየት እንደማይኖር ወይም ትርጉሙ ፍጹም እንደሚሆን ዋስትና አይሰጥም። አስፈላጊ ይዘትን ያረጋግጡ። በDRM የተጠበቁ ሚዲያዎች እና የአሳሹ ውስጣዊ ገጾች ቀረጻን ሊከለክሉ ይችላሉ።
 
-ምንጭ ኮድ: https://github.com/msmahdinejad/avorythm
+ምንጭ ኮድ: https://github.com/finedesignz/avorythm
 
-የተጠቃሚ መመሪያ (በእንግሊዝኛ): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+የተጠቃሚ መመሪያ (በእንግሊዝኛ): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-የግላዊነት ፖሊሲ: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+የግላዊነት ፖሊሲ: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## በ1.1.21 ምን አዲስ ነገር አለ
 

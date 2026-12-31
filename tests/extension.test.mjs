@@ -110,7 +110,7 @@ test('public surfaces link to the canonical project and privacy policy', () => {
   const popup = readFileSync(new URL('../extension/popup.html', import.meta.url), 'utf8');
   const options = readFileSync(new URL('../extension/options.html', import.meta.url), 'utf8');
   const manifest = JSON.parse(readFileSync(new URL('../extension/manifest.json', import.meta.url), 'utf8'));
-  const homepage = 'https://github.com/msmahdinejad/avorythm';
+  const homepage = 'https://github.com/finedesignz/avorythm';
   assert.equal(manifest.homepage_url, homepage);
   assert.match(app, new RegExp(homepage));
   assert.match(popup, new RegExp(homepage));
@@ -310,8 +310,8 @@ test('ships three-language illustrated user guides and locale-aware extension li
   assert.match(popup, /helpLink/);
 });
 
-test('Chinese README and guide point to existing local images', () => {
-  for (const document of ['../README.zh-CN.md', '../docs/HELP.zh-CN.md']) {
+test('Chinese guide points to existing local images', () => {
+  for (const document of ['../docs/HELP.zh-CN.md']) {
     const source = new URL(document, import.meta.url);
     const markdown = readFileSync(source, 'utf8');
     const images = [
@@ -345,9 +345,7 @@ test('ships the exact localized Chrome Web Store image set', () => {
     assert.equal(png.subarray(1, 4).toString(), 'PNG');
   }
   assert.deepEqual(dimensions(new URL('../assets/branding/readme-cover-zh-CN.png', import.meta.url)), [1600, 900]);
-  assert.deepEqual(dimensions(new URL('../assets/marketing/desktop-cover-zh-CN.png', import.meta.url)), [1600, 1000]);
   assert.deepEqual(dimensions(new URL('../assets/branding/github-social-zh-CN.png', import.meta.url)), [1280, 640]);
-  assert.deepEqual(dimensions(new URL('../assets/marketing/launch-poster-zh-CN.png', import.meta.url)), [1080, 1350]);
 });
 
 test('hidden popup notices stay hidden', () => {

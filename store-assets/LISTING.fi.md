@@ -28,11 +28,11 @@ Tavallinen neljän tulosteen tallennus on oletusarvoisesti pois käytöstä. Syn
 
 Avorythm on ilmainen ja avoimen lähdekoodin sovellus. Ulkoisten tekoälypalvelujen ilmaiskiintiöt ja mallien saatavuus voivat muuttua. Reaaliaikainen käsittely vaatii verkkoyhteyden välityksellä tapahtuvaan tiedonsiirtoon aikaa eikä takaa viiveettömyyttä tai virheetöntä käännöstä. Tarkista tärkeä sisältö. DRM-suojattu media ja selaimen sisäiset sivut voivat estää äänen kaappauksen.
 
-Lähdekoodi: https://github.com/msmahdinejad/avorythm
+Lähdekoodi: https://github.com/finedesignz/avorythm
 
-Käyttöopas (englanniksi): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Käyttöopas (englanniksi): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Tietosuojakäytäntö: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Tietosuojakäytäntö: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Uutta versiossa 1.1.21
 

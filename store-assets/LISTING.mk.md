@@ -28,11 +28,11 @@ API-клучевите стандардно се чуваат само во те
 
 Avorythm е бесплатен и со отворен код. Бесплатните квоти и достапноста на моделите кај надворешните AI-услуги може да се променат. За обработката во живо е потребно време за пренос преку мрежа и не се гарантираат нулто доцнење или совршен превод; проверувајте ја важната содржина. Медиуми заштитени со DRM и внатрешни страници на прелистувачот може да го спречат снимањето.
 
-Изворен код: https://github.com/msmahdinejad/avorythm
+Изворен код: https://github.com/finedesignz/avorythm
 
-Упатство за корисници (англиски): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Упатство за корисници (англиски): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Политика за приватност: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Политика за приватност: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Што е ново во 1.1.21
 

@@ -28,11 +28,11 @@ Perekaman empat keluaran biasa secara default dinonaktifkan. Mode tersinkronisas
 
 Avorythm gratis dan bersumber terbuka. Kuota gratis dan ketersediaan model dari layanan AI eksternal dapat berubah. Pemrosesan langsung memerlukan waktu jaringan dan tidak menjamin latensi nol atau terjemahan yang sempurna; periksa kembali konten penting. Media yang dilindungi DRM dan halaman internal browser mungkin mencegah perekaman.
 
-Sumber: https://github.com/msmahdinejad/avorythm
+Sumber: https://github.com/finedesignz/avorythm
 
-Panduan pengguna (English): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Panduan pengguna (English): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Kebijakan privasi: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Kebijakan privasi: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Yang baru di 1.1.21
 

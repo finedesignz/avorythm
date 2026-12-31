@@ -28,11 +28,11 @@ APIキーは初期設定ではセッション中にのみ保持されます。�
 
 Avorythm は無料のオープンソースソフトウェアです。外部AIサービスの無料利用枠やモデルの提供状況は変わる場合があります。リアルタイム処理にはネットワーク通信の時間が必要で、遅延がゼロになることや翻訳が完全に正確であることは保証されません。重要な内容は確認してください。DRMで保護されたメディアやブラウザー内部のページでは、キャプチャできない場合があります。
 
-ソースコード: https://github.com/msmahdinejad/avorythm
+ソースコード: https://github.com/finedesignz/avorythm
 
-ユーザーガイド（英語）: https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+ユーザーガイド（英語）: https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-プライバシーポリシー: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+プライバシーポリシー: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 の新機能
 

@@ -31,11 +31,11 @@ L’enregistrement classique des quatre sorties est désactivé par défaut. Le 
 
 Avorythm est gratuit et open source. Les quotas gratuits et les modèles disponibles chez les fournisseurs externes peuvent évoluer. Le traitement en direct nécessite du temps réseau et ne garantit ni une latence nulle ni des traductions parfaites. Vérifiez les contenus importants. Les médias protégés par DRM et les pages internes du navigateur peuvent empêcher la capture.
 
-Code source : https://github.com/msmahdinejad/avorythm
+Code source : https://github.com/finedesignz/avorythm
 
-Guide complet en anglais : https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Guide complet en anglais : https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Politique de confidentialité : https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Politique de confidentialité : https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Nouveautés de la version 1.1.21
 

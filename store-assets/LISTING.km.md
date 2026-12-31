@@ -28,11 +28,11 @@ Avorythm — ការបញ្ចូលសំឡេងបកប្រែ និ
 
 Avorythm ឥតគិតថ្លៃ និងមានកូដប្រភពបើកចំហ។ កូតាប្រើប្រាស់ឥតគិតថ្លៃ និងភាពអាចប្រើបាននៃម៉ូដែល AI ពីសេវាខាងក្រៅអាចផ្លាស់ប្តូរ។ ការដំណើរការផ្ទាល់ត្រូវការពេលវេលាសម្រាប់ការទំនាក់ទំនងតាមបណ្តាញ ហើយមិនធានាថាគ្មានភាពយឺតយ៉ាវ ឬបកប្រែបានល្អឥតខ្ចោះទេ។ សូមផ្ទៀងផ្ទាត់ខ្លឹមសារសំខាន់ៗ។ មេឌៀដែលការពារដោយ DRM និងទំព័រខាងក្នុងរបស់កម្មវិធីរុករក អាចរារាំងការចាប់យកសំឡេង។
 
-កូដប្រភព: https://github.com/msmahdinejad/avorythm
+កូដប្រភព: https://github.com/finedesignz/avorythm
 
-មគ្គុទ្ទេសក៍អ្នកប្រើ (ជាភាសាអង់គ្លេស): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+មគ្គុទ្ទេសក៍អ្នកប្រើ (ជាភាសាអង់គ្លេស): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-គោលការណ៍ឯកជនភាព: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+គោលការណ៍ឯកជនភាព: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## អ្វីដែលថ្មីក្នុងកំណែ 1.1.21
 

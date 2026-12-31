@@ -28,11 +28,11 @@ Avorythm — AI લાઇવ ડબિંગ અને સબટાઇટલ્�
 
 Avorythm મફત અને ઓપન સોર્સ છે. બાહ્ય AI સેવાઓની મફત ઉપયોગ મર્યાદાઓ અને મોડલની ઉપલબ્ધતા બદલાઈ શકે છે. લાઇવ પ્રક્રિયામાં નેટવર્કને કારણે સમય લાગે છે અને તે શૂન્ય વિલંબ અથવા સંપૂર્ણ સચોટ અનુવાદની ખાતરી આપતી નથી; મહત્વપૂર્ણ સામગ્રીની ચકાસણી કરો. DRM-સંરક્ષિત મીડિયા અને બ્રાઉઝરના આંતરિક પેજ કૅપ્ચર થવામાં અવરોધ ઊભો કરી શકે છે.
 
-સ્રોત: https://github.com/msmahdinejad/avorythm
+સ્રોત: https://github.com/finedesignz/avorythm
 
-વપરાશકર્તા માર્ગદર્શિકા (અંગ્રેજી): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+વપરાશકર્તા માર્ગદર્શિકા (અંગ્રેજી): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-ગોપનીયતા નીતિ: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+ગોપનીયતા નીતિ: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21માં નવું શું છે
 

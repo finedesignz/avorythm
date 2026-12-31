@@ -10,7 +10,7 @@ Avorythm منتجان مستقلان: تطبيق سطح مكتب للبرامج 
 
 ## تطبيق سطح المكتب
 
-1. نزّل إصدار نظامك من [Releases](https://github.com/msmahdinejad/avorythm/releases) وشغّله. مثبت Windows يتضمن FFmpeg.
+1. نزّل إصدار نظامك من [Releases](https://github.com/finedesignz/avorythm/releases) وشغّله. مثبت Windows يتضمن FFmpeg.
 2. افتح الإعدادات المتقدمة وأدخل مفتاح Gemini. لمعالجة الملفات أضف مفتاح Groq Whisper.
 3. للترجمة الحية من VLC أو برنامج آخر، وجّه صوت البرنامج إلى جهاز loopback/monitor ثم اختره كمدخل Avorythm. معالجة الملفات لا تحتاج إلى جهاز افتراضي.
 4. في استوديو الملفات اختر اللغة والصوت ووضع **Precise sync** أو **Fast**. بعد المعالجة تحصل على `original.wav` و`dubbed.wav` و`source.srt` و`translated.srt`.
@@ -19,7 +19,7 @@ Avorythm منتجان مستقلان: تطبيق سطح مكتب للبرامج 
 
 ## إضافة المتصفح
 
-ثبّت الإضافة من [Chrome Web Store](https://chromewebstore.google.com/detail/avorythm-live-translation/kbdbbedijheicmmnmoidamdaodjbhjje)، أو فعّل Developer mode في `chrome://extensions` واختر Load unpacked بعد فك الحزمة.
+ثبّت الإضافة من [Chrome Web Store](https://github.com/finedesignz/avorythm)، أو فعّل Developer mode في `chrome://extensions` واختر Load unpacked بعد فك الحزمة.
 
 في أول تشغيل افتح Settings وأدخل مفتاح Gemini ووافق صراحةً على إرسال صوت علامة التبويب المحددة إلى Google Gemini. اختر اللغة ثم أحد الوضعين:
 
@@ -28,4 +28,4 @@ Avorythm منتجان مستقلان: تطبيق سطح مكتب للبرامج 
 
 المسارات الأربعة مستقلة: الصوت الأصلي، صوت الدبلجة، ترجمة المصدر، والترجمة العربية/المستهدفة. التسجيل لا يبدأ إلا بعد الضغط على Start وتفعيله.
 
-للمشكلات راجع [الدليل الإنجليزي](HELP.md) أو افتح [Issue](https://github.com/msmahdinejad/avorythm/issues) مع خطوات إعادة الإنتاج وسجل وحدة التحكم.
+للمشكلات راجع [الدليل الإنجليزي](HELP.md) أو افتح [Issue](https://github.com/finedesignz/avorythm/issues) مع خطوات إعادة الإنتاج وسجل وحدة التحكم.

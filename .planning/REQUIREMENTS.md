@@ -3,7 +3,7 @@
 **Modules:** installs Titanium Licensing, token rotator access, Zero Exposure, observability, Titanium UI; new extension and backend.
 
 ## Voice and dubbing
-- [ ] DUB-01 Dub the audio of a playing jw.org video into a chosen language.
+- [ ] DUB-01 Dub the audio of a playing video on stream.jw.org (first) or www.jw.org into a chosen language.
 - [ ] DUB-02 Dub stays in step with the picture, including pause and seek.
 - [ ] DUB-03 Output voice is matched to the speaker as closely as the chosen engine allows; falls back to a chosen preset voice and says so.
 - [ ] DUB-04 Translated captions on screen.
@@ -29,7 +29,7 @@
 
 ## Out of scope for v1
 - Desktop app and uploaded-media studio (removed in Phase 2).
-- Sites other than jw.org.
+- Sites other than stream.jw.org and www.jw.org.
 - Downloading or redistributing jw.org media.
 
 ## Traceability

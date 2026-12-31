@@ -28,11 +28,11 @@ Avorythm — Ζωντανή μεταγλώττιση και υπότιτλοι �
 
 Το Avorythm είναι δωρεάν και ανοιχτού κώδικα. Τα δωρεάν όρια χρήσης και η διαθεσιμότητα των μοντέλων εξωτερικών υπηρεσιών AI ενδέχεται να αλλάξουν. Η ζωντανή επεξεργασία απαιτεί χρόνο για τη μεταφορά δεδομένων μέσω δικτύου και δεν εγγυάται μηδενική καθυστέρηση ή τέλεια μετάφραση· επαληθεύετε το σημαντικό περιεχόμενο. Πολυμέσα με προστασία DRM και εσωτερικές σελίδες του προγράμματος περιήγησης ενδέχεται να εμποδίζουν την καταγραφή.
 
-Πηγαίος κώδικας: https://github.com/msmahdinejad/avorythm
+Πηγαίος κώδικας: https://github.com/finedesignz/avorythm
 
-Οδηγός χρήσης (στα αγγλικά): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Οδηγός χρήσης (στα αγγλικά): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Πολιτική απορρήτου: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Πολιτική απορρήτου: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Τι νέο υπάρχει στην 1.1.21
 

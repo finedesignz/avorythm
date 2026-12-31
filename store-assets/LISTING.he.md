@@ -28,11 +28,11 @@ Avorythm — דיבוב חי וכתוביות בעזרת AI
 
 Avorythm הוא חינמי ובקוד פתוח. המכסות החינמיות והזמינות של מודלים בשירותי AI חיצוניים עשויות להשתנות. עיבוד בזמן אמת תלוי בזמן התגובה של הרשת ואינו מבטיח השהיה אפסית או תרגום מושלם; מומלץ לאמת תוכן חשוב. מדיה המוגנת באמצעות DRM ודפים פנימיים של הדפדפן עשויים למנוע לכידה.
 
-קוד המקור: https://github.com/msmahdinejad/avorythm
+קוד המקור: https://github.com/finedesignz/avorythm
 
-מדריך למשתמש (באנגלית): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+מדריך למשתמש (באנגלית): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-מדיניות פרטיות: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+מדיניות פרטיות: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## מה חדש ב-1.1.21
 

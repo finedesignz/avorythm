@@ -28,11 +28,11 @@ Avorythm — პირდაპირი დუბლირება და ს�
 
 Avorythm უფასოა და მისი საწყისი კოდი ღიაა. გარე ხელოვნური ინტელექტის სერვისების უფასო კვოტები და მოდელების ხელმისაწვდომობა შეიძლება შეიცვალოს. პირდაპირ დამუშავებას ქსელური კავშირისთვის დრო სჭირდება და არ იძლევა ნულოვანი დაყოვნების ან სრულყოფილი თარგმანის გარანტიას; მნიშვნელოვანი ინფორმაცია გადაამოწმეთ. DRM-ით დაცულმა მედიამ და ბრაუზერის შიდა გვერდებმა შეიძლება ხმის ჩაწერა შეაფერხოს.
 
-საწყისი კოდი: https://github.com/msmahdinejad/avorythm
+საწყისი კოდი: https://github.com/finedesignz/avorythm
 
-მომხმარებლის სახელმძღვანელო (ინგლისურად): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+მომხმარებლის სახელმძღვანელო (ინგლისურად): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-კონფიდენციალურობის პოლიტიკა: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+კონფიდენციალურობის პოლიტიკა: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## რა არის ახალი 1.1.21-ში
 

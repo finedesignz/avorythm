@@ -9,7 +9,7 @@ description = "Live and file-based multilingual translation for desktop and Chro
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 license = "MIT"
-authors = [{ name = "Mohammad Saleh Mahdinejad" }]
+authors = [{ name = "finedesignz" }]
 keywords = ["gemini", "live-translation", "dubbing", "accessibility", "browser-extension"]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -44,9 +44,9 @@ browser = ["playwright==1.65.2"]
 artwork = ["Pillow>=10.2,<14"]
 
 [project.urls]
-Homepage = "https://github.com/msmahdinejad/avorythm"
-Documentation = "https://github.com/msmahdinejad/avorythm#readme"
-Issues = "https://github.com/msmahdinejad/avorythm/issues"
+Homepage = "https://github.com/finedesignz/avorythm"
+Documentation = "https://github.com/finedesignz/avorythm#readme"
+Issues = "https://github.com/finedesignz/avorythm/issues"
 
 [project.scripts]
 avorythm = "avorythm.__main__:main"

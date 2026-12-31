@@ -28,11 +28,11 @@ Pagal numatytuosius nustatymus API raktai saugomi tik seanso metu. Galimybė įs
 
 Avorythm yra nemokamas ir atvirojo kodo. Išorinių dirbtinio intelekto paslaugų nemokamo naudojimo limitai ir modelių prieinamumas gali keistis. Tiesioginiam apdorojimui reikia laiko duomenims perduoti tinklu, todėl negarantuojama nei nulinė delsa, nei tobulas vertimas; svarbų turinį patikrinkite. DRM apsaugota medija ir vidiniai naršyklės puslapiai gali neleisti fiksuoti garso.
 
-Pirminis kodas: https://github.com/msmahdinejad/avorythm
+Pirminis kodas: https://github.com/finedesignz/avorythm
 
-Naudotojo vadovas (anglų kalba): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Naudotojo vadovas (anglų kalba): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Privatumo politika: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Privatumo politika: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Kas naujo 1.1.21 versijoje
 

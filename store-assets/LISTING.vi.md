@@ -28,11 +28,11 @@ Chế độ ghi thông thường tạo bốn đầu ra được tắt theo mặc
 
 Avorythm miễn phí và có mã nguồn mở. Hạn mức miễn phí và khả năng cung cấp mô hình của các dịch vụ AI bên ngoài có thể thay đổi. Xử lý trực tiếp cần thời gian truyền qua mạng và không bảo đảm độ trễ bằng không hay bản dịch hoàn hảo; hãy kiểm tra những nội dung quan trọng. Nội dung được bảo vệ bằng DRM và các trang nội bộ của trình duyệt có thể ngăn việc thu âm.
 
-Mã nguồn: https://github.com/msmahdinejad/avorythm
+Mã nguồn: https://github.com/finedesignz/avorythm
 
-Hướng dẫn sử dụng (tiếng Anh): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Hướng dẫn sử dụng (tiếng Anh): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Chính sách quyền riêng tư: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Chính sách quyền riêng tư: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Có gì mới trong 1.1.21
 

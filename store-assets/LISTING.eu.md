@@ -28,11 +28,11 @@ Lau irteerako ohiko grabaketa desaktibatuta dago lehenespenez. Sinkronizatutako 
 
 Avorythm doakoa eta iturburu irekikoa da. Kanpoko AI zerbitzuen doako kuotak eta modeloen erabilgarritasuna alda daitezke. Zuzeneko prozesamenduak sareko denbora behar du, eta ez du latentziarik ez egotea edo itzulpen perfektua bermatzen; egiaztatu eduki garrantzitsua. DRM bidez babestutako multimedia-edukiek eta barneko arakatzaile-orriek kaptura eragotz dezakete.
 
-Iturburua: https://github.com/msmahdinejad/avorythm
+Iturburua: https://github.com/finedesignz/avorythm
 
-Erabiltzaile-gida (ingelesez): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Erabiltzaile-gida (ingelesez): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Pribatutasun-politika: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Pribatutasun-politika: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Zer berri: version 1.1.21
 

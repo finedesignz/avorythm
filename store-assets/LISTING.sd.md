@@ -28,11 +28,11 @@ API ڪيون ڊفالٽ طور صرف سيشن تائين رهنديون آهن.
 
 Avorythm مفت ۽ کليل ذريعو آهي. ٻاهرين AI خدمتن جون مفت حدون ۽ ماڊلن جي دستيابي بدلجي سگهن ٿيون. لائيو پروسيسنگ ۾ نيٽ ورڪ جي ڪري وقت لڳندو آهي؛ ان ۾ دير بلڪل نه ٿيڻ يا ترجمو مڪمل درست هجڻ جي ضمانت ناهي. اهم مواد جي تصديق ڪريو. DRM سان محفوظ ميڊيا ۽ برائوزر جا اندروني صفحا ڪيپچر ٿيڻ کان روڪي سگهن ٿا.
 
-سورس ڪوڊ: https://github.com/msmahdinejad/avorythm
+سورس ڪوڊ: https://github.com/finedesignz/avorythm
 
-استعمال ڪندڙ جي رهنمائي (انگريزي): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+استعمال ڪندڙ جي رهنمائي (انگريزي): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-رازداري جي پاليسي: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+رازداري جي پاليسي: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## نسخو 1.1.21 ۾ نئون ڇا آهي
 

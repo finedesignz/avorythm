@@ -28,11 +28,11 @@ API ਕੁੰਜੀਆਂ ਮੂਲ ਰੂਪ ਵਿੱਚ ਸਿਰਫ਼ ਮ�
 
 Avorythm ਮੁਫ਼ਤ ਅਤੇ ਓਪਨ ਸੋਰਸ ਹੈ। ਬਾਹਰੀ AI ਸੇਵਾਵਾਂ ਦੀਆਂ ਮੁਫ਼ਤ ਵਰਤੋਂ ਸੀਮਾਵਾਂ ਅਤੇ ਮਾਡਲਾਂ ਦੀ ਉਪਲਬਧਤਾ ਬਦਲ ਸਕਦੀ ਹੈ। ਲਾਈਵ ਪ੍ਰਕਿਰਿਆ ਵਿੱਚ ਨੈੱਟਵਰਕ ਕਾਰਨ ਸਮਾਂ ਲੱਗਦਾ ਹੈ; ਬਿਨਾਂ ਕਿਸੇ ਦੇਰੀ ਜਾਂ ਬਿਲਕੁਲ ਸਹੀ ਅਨੁਵਾਦ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਹੈ। ਮਹੱਤਵਪੂਰਨ ਸਮੱਗਰੀ ਦੀ ਜਾਂਚ ਕਰੋ। DRM ਨਾਲ ਸੁਰੱਖਿਅਤ ਮੀਡੀਆ ਅਤੇ ਬ੍ਰਾਊਜ਼ਰ ਦੇ ਅੰਦਰੂਨੀ ਪੰਨੇ ਕੈਪਚਰ ਨੂੰ ਰੋਕ ਸਕਦੇ ਹਨ।
 
-ਸਰੋਤ ਕੋਡ: https://github.com/msmahdinejad/avorythm
+ਸਰੋਤ ਕੋਡ: https://github.com/finedesignz/avorythm
 
-ਵਰਤੋਂਕਾਰ ਗਾਈਡ (ਅੰਗਰੇਜ਼ੀ): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+ਵਰਤੋਂਕਾਰ ਗਾਈਡ (ਅੰਗਰੇਜ਼ੀ): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-ਪਰਦੇਦਾਰੀ ਨੀਤੀ: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+ਪਰਦੇਦਾਰੀ ਨੀਤੀ: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ
 

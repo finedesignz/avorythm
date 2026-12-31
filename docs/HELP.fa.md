@@ -2,7 +2,7 @@
 
 # راهنمای کامل Avorythm
 
-[English guide](HELP.md) · [简体中文](HELP.zh-CN.md) · [دانلود Avorythm](https://github.com/msmahdinejad/avorythm/releases) · [حریم خصوصی](../PRIVACY.md)
+[English guide](HELP.md) · [简体中文](HELP.zh-CN.md) · [دانلود Avorythm](https://github.com/finedesignz/avorythm/releases) · [حریم خصوصی](../PRIVACY.md)
 
 Avorythm دو محصول مستقل دارد. اپ دسکتاپ برای صدای برنامه‌های دیگر و فایل‌های صوتی/ویدئویی است. اکستنشن فقط تب انتخاب‌شده در Chrome یا Edge را ترجمه می‌کند و به اپ، FFmpeg، localhost یا صدای مجازی نیاز ندارد.
 
@@ -21,7 +21,7 @@ Avorythm دو محصول مستقل دارد. اپ دسکتاپ برای صدا�
 
 ### نصب و اتصال
 
-1. نسخهٔ سیستم‌عاملت را از [Releases](https://github.com/msmahdinejad/avorythm/releases) بگیر. نصب‌کنندهٔ ویندوز FFmpeg را داخل خودش دارد.
+1. نسخهٔ سیستم‌عاملت را از [Releases](https://github.com/finedesignz/avorythm/releases) بگیر. نصب‌کنندهٔ ویندوز FFmpeg را داخل خودش دارد.
 2. Avorythm را اجرا کن. اپ در پنجرهٔ مستقل دسکتاپ باز می‌شود و لازم نیست Chrome باز بماند.
 3. در **تنظیمات پیشرفته** کلید Gemini را وارد و ذخیره کن. برای استودیوی فایل به کلید Groq هم نیاز داری تا Whisper صدا را به متن تبدیل کند.
 4. اگر اتصال مستقیم به Google نداری، پروکسی را روی `http://127.0.0.1:10808` بگذار. در حالت عادی این فیلد را خالی نگه دار.
@@ -75,7 +75,7 @@ Avorythm دو محصول مستقل دارد. اپ دسکتاپ برای صدا�
 
 ### نصب
 
-نسخهٔ منتشرشده را از [Chrome Web Store](https://chromewebstore.google.com/detail/avorythm-live-translation/kbdbbedijheicmmnmoidamdaodjbhjje) نصب کن. برای نصب دستی هم می‌توانی `Avorythm-Extension.zip` را Extract کنی، به `chrome://extensions` بروی، **Developer mode** را روشن کنی، **Load unpacked** را بزنی و پوشهٔ Extractشده را انتخاب کنی. بهتر است Avorythm را Pin کنی.
+نسخهٔ منتشرشده را از [Chrome Web Store](https://github.com/finedesignz/avorythm) نصب کن. برای نصب دستی هم می‌توانی `Avorythm-Extension.zip` را Extract کنی، به `chrome://extensions` بروی، **Developer mode** را روشن کنی، **Load unpacked** را بزنی و پوشهٔ Extractشده را انتخاب کنی. بهتر است Avorythm را Pin کنی.
 
 ### راه‌اندازی اول — این مرحله اجباری است
 

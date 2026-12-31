@@ -28,11 +28,11 @@ Normal dört çıkışlı kayıt varsayılan olarak kapalıdır. Senkronize mod,
 
 Avorythm ücretsiz ve açık kaynaklıdır. Harici yapay zekâ hizmetlerinin ücretsiz kotaları ve model kullanılabilirliği değişebilir. Canlı işleme için ağ süresi gerekir ve sıfır gecikme ya da kusursuz çeviri garanti edilmez; önemli içerikleri doğrulayın. DRM korumalı medya ve dahili tarayıcı sayfaları yakalamayı engelleyebilir.
 
-Kaynak: https://github.com/msmahdinejad/avorythm
+Kaynak: https://github.com/finedesignz/avorythm
 
-Kullanım kılavuzu (İngilizce): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Kullanım kılavuzu (İngilizce): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Gizlilik politikası: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Gizlilik politikası: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 sürümündeki yenilikler
 

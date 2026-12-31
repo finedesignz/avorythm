@@ -28,11 +28,11 @@ Uburyo busanzwe bwo gufata ibiriho bugatanga ibintu bine ntibuba bufunguye mu nt
 
 Avorythm ni ubuntu kandi kode yayo irafunguye. Ingano y'ikoreshwa rya serivisi za AI zo hanze ritishyurwa n'uko imiterere yazo iboneka bishobora guhinduka. Gukora ako kanya bisaba igihe cyo guhererekanya amakuru ku muyoboro; ntibisezeranya ko nta gutinda kubaho cyangwa ko ubuhinduzi buzahora butunganye. Suzuma neza ibikubiyemo by'ingenzi. Ibirimo birinzwe na DRM n'amapaji y'imbere muri mushakisha bishobora kubuza gufata ibiriho.
 
-Kode y'inkomoko: https://github.com/msmahdinejad/avorythm
+Kode y'inkomoko: https://github.com/finedesignz/avorythm
 
-Igitabo cy'umukoresha (mu Cyongereza): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Igitabo cy'umukoresha (mu Cyongereza): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Politiki y'ibanga: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Politiki y'ibanga: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Ibishya muri 1.1.21
 

@@ -28,11 +28,11 @@ API कुंजियाँ डिफ़ॉल्ट रूप से केव
 
 Avorythm मुफ़्त और ओपन सोर्स है। बाहरी AI सेवाओं के मुफ़्त उपयोग की सीमाएँ और मॉडल की उपलब्धता बदल सकती हैं। लाइव प्रोसेसिंग में नेटवर्क के कारण समय लगता है; शून्य विलंब या पूरी तरह सटीक अनुवाद की गारंटी नहीं है। महत्वपूर्ण सामग्री की पुष्टि करें। DRM-सुरक्षित मीडिया और ब्राउज़र के आंतरिक पेज कैप्चर में बाधा डाल सकते हैं।
 
-स्रोत कोड: https://github.com/msmahdinejad/avorythm
+स्रोत कोड: https://github.com/finedesignz/avorythm
 
-उपयोगकर्ता मार्गदर्शिका (अंग्रेज़ी): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+उपयोगकर्ता मार्गदर्शिका (अंग्रेज़ी): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-गोपनीयता नीति: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+गोपनीयता नीति: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 में नया क्या है
 

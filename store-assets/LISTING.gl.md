@@ -28,11 +28,11 @@ A gravación convencional das catro saídas está desactivada por defecto. O mod
 
 Avorythm é gratuíto e de código aberto. As cotas gratuítas e a dispoñibilidade dos modelos dos servizos externos de IA poden cambiar. O procesamento en directo require tempo de rede e non garante unha latencia nula nin unha tradución perfecta; verifica o contido importante. Os contidos protexidos con DRM e as páxinas internas do navegador poden impedir a captura.
 
-Código fonte: https://github.com/msmahdinejad/avorythm
+Código fonte: https://github.com/finedesignz/avorythm
 
-Guía de uso (en inglés): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Guía de uso (en inglés): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Política de privacidade: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Política de privacidade: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Novidades da versión 1.1.21
 

@@ -28,11 +28,11 @@ Rékaman biasa nu ngahasilkeun opat kaluaran sacara baku pareum. Modeu singkron 
 
 Avorythm haratis jeung sumber kabuka. Kuota haratis jeung kasadiaan modél tina layanan AI luar bisa robah. Pamrosésan langsung merlukeun waktu jaringan, jadi henteu ngajamin tunda nol atawa tarjamahan sampurna; pariksa deui eusi nu penting. Média nu ditangtayungan DRM jeung kaca internal browser bisa nyegah ngarékam.
 
-Kode sumber: https://github.com/msmahdinejad/avorythm
+Kode sumber: https://github.com/finedesignz/avorythm
 
-Pituduh pamaké (basa Inggris): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Pituduh pamaké (basa Inggris): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Kawijakan privasi: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Kawijakan privasi: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Nu anyar dina 1.1.21
 

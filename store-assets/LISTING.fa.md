@@ -31,11 +31,11 @@ Avorythm — دوبلهٔ زنده و زیرنویس با AI
 
 پروژه رایگان و اوپن‌سورس است. سهمیه و مدل‌های سرویس‌دهنده ممکن است تغییر کنند؛ پردازش زنده به زمان شبکه نیاز دارد و دقت کامل یا تأخیر صفر تضمین نمی‌شود. رسانه‌های DRM و صفحات داخلی مرورگر ممکن است قابل ضبط نباشند.
 
-گیت‌هاب: https://github.com/msmahdinejad/avorythm
+گیت‌هاب: https://github.com/finedesignz/avorythm
 
-راهنما: https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.fa.md
+راهنما: https://github.com/finedesignz/avorythm/blob/main/docs/HELP.fa.md
 
-حریم خصوصی: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+حریم خصوصی: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## تغییرات 1.1.21
 

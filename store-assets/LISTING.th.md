@@ -28,11 +28,11 @@ Avorythm — พากย์สดและคำบรรยายด้วย 
 
 Avorythm ใช้งานได้ฟรีและเป็นโอเพนซอร์ส โควตาฟรีและความพร้อมใช้งานของโมเดลจากบริการ AI ภายนอกอาจเปลี่ยนแปลงได้ การประมวลผลสดต้องใช้เวลาในการรับส่งข้อมูลผ่านเครือข่าย จึงไม่รับประกันว่าจะไม่มีความหน่วงหรือแปลได้สมบูรณ์แบบ โปรดตรวจสอบเนื้อหาที่สำคัญ สื่อที่มีการป้องกันด้วย DRM และหน้าภายในของเบราว์เซอร์อาจทำให้จับเสียงไม่ได้
 
-ซอร์สโค้ด: https://github.com/msmahdinejad/avorythm
+ซอร์สโค้ด: https://github.com/finedesignz/avorythm
 
-คู่มือผู้ใช้ (ภาษาอังกฤษ): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+คู่มือผู้ใช้ (ภาษาอังกฤษ): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-นโยบายความเป็นส่วนตัว: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+นโยบายความเป็นส่วนตัว: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## มีอะไรใหม่ใน 1.1.21
 

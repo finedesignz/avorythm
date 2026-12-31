@@ -28,11 +28,11 @@ API key များကို မူလသတ်မှတ်ချက်အရ �
 
 Avorythm သည် အခမဲ့ဖြစ်ပြီး အရင်းအမြစ်ကုဒ် ဖွင့်လှစ်ထားသည်။ ပြင်ပ AI ဝန်ဆောင်မှုများ၏ အခမဲ့အသုံးပြုခွင့်ပမာဏနှင့် မော်ဒယ်ရရှိနိုင်မှုသည် ပြောင်းလဲနိုင်သည်။ တိုက်ရိုက်လုပ်ဆောင်မှုသည် ကွန်ရက်ဆက်သွယ်ရေးအတွက် အချိန်လိုအပ်သဖြင့် နှောင့်နှေးမှု လုံးဝမရှိမည် သို့မဟုတ် ဘာသာပြန်ချက် အပြည့်အဝ မှန်ကန်မည်ဟု အာမမခံပါ။ အရေးကြီးသော အကြောင်းအရာများကို ပြန်လည်စစ်ဆေးပါ။ DRM ဖြင့် ကာကွယ်ထားသော မီဒီယာနှင့် ဘရောက်ဇာ၏ အတွင်းပိုင်းစာမျက်နှာများတွင် ဖမ်းယူ၍ မရနိုင်ပါ။
 
-အရင်းအမြစ်ကုဒ်: https://github.com/msmahdinejad/avorythm
+အရင်းအမြစ်ကုဒ်: https://github.com/finedesignz/avorythm
 
-အသုံးပြုသူလမ်းညွှန် (English): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+အသုံးပြုသူလမ်းညွှန် (English): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-ကိုယ်ရေးလုံခြုံမှုမူဝါဒ: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+ကိုယ်ရေးလုံခြုံမှုမူဝါဒ: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 တွင် အသစ်ပါဝင်သည်များ
 

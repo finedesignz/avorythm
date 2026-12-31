@@ -28,11 +28,11 @@ Gewone opname met vier afzonderlijke uitvoerbestanden staat standaard uit. De ge
 
 Avorythm is gratis en open source. Gratis gebruikslimieten en de beschikbaarheid van modellen bij externe AI-diensten kunnen veranderen. Liveverwerking kost tijd via het netwerk en garandeert geen nul vertraging of perfecte vertaling; controleer belangrijke inhoud. DRM-beveiligde media en interne browserpagina's kunnen opname verhinderen.
 
-Broncode: https://github.com/msmahdinejad/avorythm
+Broncode: https://github.com/finedesignz/avorythm
 
-Gebruikershandleiding (Engels): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Gebruikershandleiding (Engels): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Privacybeleid: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Privacybeleid: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Nieuw in 1.1.21
 

@@ -28,11 +28,11 @@ Naka-off bilang default ang karaniwang pag-record ng apat na output. Lokal na na
 
 Libre at open source ang Avorythm. Maaaring magbago ang mga libreng quota at ang availability ng mga modelo ng mga panlabas na serbisyo ng AI. Nangangailangan ng oras sa network ang live na pagproseso at hindi ginagarantiya ang zero latency o perpektong pagsasalin; tiyaking tama ang mahahalagang nilalaman. Maaaring pigilan ng media na protektado ng DRM at ng mga panloob na pahina ng browser ang pagkuha ng audio.
 
-Source code: https://github.com/msmahdinejad/avorythm
+Source code: https://github.com/finedesignz/avorythm
 
-Gabay sa paggamit (English): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Gabay sa paggamit (English): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Patakaran sa privacy: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Patakaran sa privacy: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Ano ang bago sa 1.1.21
 

@@ -28,11 +28,11 @@ A tsoho, ana riƙe mabuɗan API ne kawai na tsawon zaman amfani. Zaɓin tuna mab
 
 Avorythm kyauta ce kuma buɗaɗɗiyar tushe. Iyakokin amfani kyauta da samuwar samfuran AI na sabis na waje na iya canzawa. Sarrafawa kai tsaye tana buƙatar lokacin sadarwar intanet, kuma ba ta tabbatar da cewa babu jinkiri ko fassara cikakkiya ba; ka tabbatar da muhimman bayanai. Kafofin watsa labarai masu kariyar DRM da shafukan cikin burauza na iya hana ɗaukar sauti.
 
-Lambar tushe: https://github.com/msmahdinejad/avorythm
+Lambar tushe: https://github.com/finedesignz/avorythm
 
-Jagorar mai amfani (Turanci): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Jagorar mai amfani (Turanci): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Manufar sirri: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Manufar sirri: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Sabbin abubuwa a 1.1.21
 

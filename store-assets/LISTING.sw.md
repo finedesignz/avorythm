@@ -28,11 +28,11 @@ Kurekodi kwa njia ya kawaida kunakotoa matokeo manne kumezimwa kwa chaguo-msingi
 
 Avorythm ni ya bure na ina msimbo huria. Viwango vya matumizi ya bure na upatikanaji wa modeli za huduma za nje za AI vinaweza kubadilika. Uchakataji wa moja kwa moja huhitaji muda wa mawasiliano ya mtandao na hauhakikishi kutokuwa na ucheleweshaji au tafsiri kamilifu; hakiki maudhui muhimu. Maudhui yanayolindwa kwa DRM na kurasa za ndani za kivinjari huenda zikazuia kunasa.
 
-Msimbo chanzo: https://github.com/msmahdinejad/avorythm
+Msimbo chanzo: https://github.com/finedesignz/avorythm
 
-Mwongozo wa mtumiaji (Kiingereza): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Mwongozo wa mtumiaji (Kiingereza): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Sera ya faragha: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Sera ya faragha: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Yaliyomo mapya katika 1.1.21
 

@@ -28,11 +28,11 @@ Avorythm — ພາກສຽງສົດ ແລະ ຄຳບັນຍາຍດ�
 
 Avorythm ໃຊ້ໄດ້ຟຣີ ແລະ ເປັນຊອບແວເປີດເຜີຍລະຫັດຕົ້ນສະບັບ. ໂຄຕ້າການໃຊ້ງານຟຣີແລະຄວາມພ້ອມໃຫ້ໃຊ້ຂອງໂມເດວໃນບໍລິການ AI ພາຍນອກອາດປ່ຽນແປງໄດ້. ການປະມວນຜົນສົດຕ້ອງໃຊ້ເວລາຜ່ານເຄືອຂ່າຍ ແລະ ບໍ່ຮັບປະກັນວ່າຈະບໍ່ມີຄວາມໜ່ວງເລີຍ ຫຼື ແປໄດ້ຖືກຕ້ອງສົມບູນ; ຄວນກວດສອບເນື້ອຫາທີ່ສຳຄັນ. ສື່ທີ່ປ້ອງກັນດ້ວຍ DRM ແລະ ໜ້າພາຍໃນຂອງເບຣົາເຊີອາດຂັດຂວາງການຈັບພາບແລະສຽງ.
 
-ລະຫັດຕົ້ນສະບັບ: https://github.com/msmahdinejad/avorythm
+ລະຫັດຕົ້ນສະບັບ: https://github.com/finedesignz/avorythm
 
-ຄູ່ມືຜູ້ໃຊ້ (ພາສາອັງກິດ): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+ຄູ່ມືຜູ້ໃຊ້ (ພາສາອັງກິດ): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## ມີຫຍັງໃໝ່ໃນ 1.1.21
 

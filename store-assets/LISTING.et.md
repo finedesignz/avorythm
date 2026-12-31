@@ -28,11 +28,11 @@ Tavaline nelja väljundiga salvestamine on vaikimisi välja lülitatud. Sünkroo
 
 Avorythm on tasuta ja avatud lähtekoodiga. Väliste AI-teenuste tasuta kasutusmahud ja mudelite saadavus võivad muutuda. Reaalajas töötlus vajab võrguühenduse tõttu aega ega taga viivituseta tööd või täiuslikku tõlget; kontrollige olulist sisu. DRM-iga kaitstud meedia ja brauseri sisemised lehed võivad takistada heli hõivamist.
 
-Lähtekood: https://github.com/msmahdinejad/avorythm
+Lähtekood: https://github.com/finedesignz/avorythm
 
-Kasutusjuhend (inglise keeles): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Kasutusjuhend (inglise keeles): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Privaatsuspoliitika: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Privaatsuspoliitika: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Mis on uut versioonis 1.1.21
 

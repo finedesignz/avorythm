@@ -28,11 +28,11 @@ Vanlig opptak med fire utdata er slått av som standard. Synkronisert modus tar 
 
 Avorythm er gratis og har åpen kildekode. Gratiskvoter og modelltilgjengelighet hos eksterne AI-tjenester kan endres. Behandling i sanntid krever tid over nettverket og garanterer verken null forsinkelse eller feilfri oversettelse; kontroller viktig innhold. DRM-beskyttede medier og nettleserens interne sider kan hindre opptak.
 
-Kildekode: https://github.com/msmahdinejad/avorythm
+Kildekode: https://github.com/finedesignz/avorythm
 
-Brukerveiledning (engelsk): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Brukerveiledning (engelsk): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Personvernerklæring: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Personvernerklæring: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Hva er nytt i 1.1.21
 

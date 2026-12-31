@@ -28,11 +28,11 @@ API കീകൾ സ്ഥിരസ്ഥിതിയായി നിലവി�
 
 Avorythm സൗജന്യവും ഓപ്പൺ സോഴ്‌സുമാണ്. ബാഹ്യ AI സേവനങ്ങളുടെ സൗജന്യ ഉപയോഗപരിധികളും മോഡലുകളുടെ ലഭ്യതയും മാറാം. തത്സമയ പ്രോസസ്സിങ്ങിന് നെറ്റ്‌വർക്ക് സമയം ആവശ്യമാണ്; കാലതാമസം ഒട്ടും ഉണ്ടാകില്ലെന്നോ വിവർത്തനം പൂർണമായും കൃത്യമായിരിക്കുമെന്നോ ഉറപ്പില്ല. പ്രധാനപ്പെട്ട ഉള്ളടക്കം പരിശോധിച്ചുറപ്പിക്കുക. DRM പരിരക്ഷയുള്ള മീഡിയയും ബ്രൗസറിന്റെ ആഭ്യന്തര പേജുകളും ശബ്ദം പകർത്തുന്നത് തടഞ്ഞേക്കാം.
 
-സോഴ്‌സ് കോഡ്: https://github.com/msmahdinejad/avorythm
+സോഴ്‌സ് കോഡ്: https://github.com/finedesignz/avorythm
 
-ഉപയോക്തൃ ഗൈഡ് (ഇംഗ്ലീഷ്): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+ഉപയോക്തൃ ഗൈഡ് (ഇംഗ്ലീഷ്): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-സ്വകാര്യതാ നയം: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+സ്വകാര്യതാ നയം: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21-ലെ പുതുമകൾ
 

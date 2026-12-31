@@ -28,11 +28,11 @@ Avorythm — կենդանի կրկնօրինակում և ենթագրեր ԱԲ-
 
 Avorythm-ն անվճար է և ունի բաց սկզբնական կոդ։ Արտաքին ԱԲ ծառայությունների անվճար օգտագործման սահմանաչափերն ու մոդելների հասանելիությունը կարող են փոխվել։ Կենդանի մշակման համար ցանցային ժամանակ է պահանջվում, և այն չի երաշխավորում զրոյական ուշացում կամ կատարյալ թարգմանություն. ստուգեք կարևոր բովանդակությունը։ DRM-ով պաշտպանված մեդիան և դիտարկիչի ներքին էջերը կարող են խոչընդոտել ձայնի գրանցմանը։
 
-Սկզբնական կոդ: https://github.com/msmahdinejad/avorythm
+Սկզբնական կոդ: https://github.com/finedesignz/avorythm
 
-Օգտագործողի ուղեցույց (անգլերեն): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Օգտագործողի ուղեցույց (անգլերեն): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Գաղտնիության քաղաքականություն: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Գաղտնիության քաղաքականություն: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Ինչ նորություն կա 1.1.21 տարբերակում
 

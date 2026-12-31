@@ -28,11 +28,11 @@ La grabación normal de cuatro salidas está desactivada por defecto. El modo si
 
 Avorythm es gratuito y de código abierto. Las cuotas gratuitas y la disponibilidad de modelos de los servicios externos de IA pueden cambiar. El procesamiento en directo necesita tiempo de red y no garantiza una latencia nula ni una traducción perfecta; verifica el contenido importante. Los contenidos protegidos por DRM y las páginas internas del navegador pueden impedir la captura.
 
-Fuente: https://github.com/msmahdinejad/avorythm
+Fuente: https://github.com/finedesignz/avorythm
 
-Guía del usuario (inglés): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Guía del usuario (inglés): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Política de privacidad: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Política de privacidad: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Novedades de la versión 1.1.21
 

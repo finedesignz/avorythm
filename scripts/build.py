@@ -10,7 +10,7 @@ import sys
 import tomllib
 from pathlib import Path
 
-MACOS_BUNDLE_IDENTIFIER = "io.github.msmahdinejad.avorythm"
+MACOS_BUNDLE_IDENTIFIER = "io.github.finedesignz.avorythm"
 MACOS_MICROPHONE_USAGE = (
     "Avorythm uses audio-input access only after you start live translation "
     "from a selected input or loopback device."

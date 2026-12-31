@@ -23,7 +23,7 @@ Avorythm's use of information received from Google APIs adheres to the Chrome We
 
 The public extension does not embed a developer-owned Gemini credential or operate a credential server. Users supply their own credentials and choose session-only or opt-in local storage as described above. Users should restrict the key to the Gemini API, monitor its usage, and rotate it if they suspect exposure. Any future managed-credential service must keep the operator credential server-side and return only short-lived tokens.
 
-Questions and privacy requests can be submitted through [GitHub Issues](https://github.com/msmahdinejad/avorythm/issues). Security reports should use the private GitHub vulnerability-reporting flow in [SECURITY.md](SECURITY.md).
+Questions and privacy requests can be submitted through [GitHub Issues](https://github.com/finedesignz/avorythm/issues). Security reports should use the private GitHub vulnerability-reporting flow in [SECURITY.md](SECURITY.md).
 
 ## فارسی
 
@@ -46,4 +46,4 @@ Avorythm فقط محتوایی را پردازش می‌کند که کاربر �
 
 اکستنشن هیچ کلید متعلق به توسعه‌دهنده را داخل بسته قرار نمی‌دهد و سرور واسط Credential هم ندارد. کاربر کلید خودش را وارد و روش نگه‌داری موقت یا ذخیرهٔ اختیاری روی دستگاه را مطابق توضیح بالا انتخاب می‌کند. بهتر است کاربر کلید را به Gemini API محدود کند، مصرفش را زیر نظر بگیرد و در صورت احتمال افشا آن را عوض کند. هر سرویس Credential مدیریت‌شدهٔ آینده باید کلید اپراتور را سمت سرور نگه دارد و فقط توکن کوتاه‌عمر را برگرداند.
 
-پرسش‌های حریم خصوصی را در [GitHub Issues](https://github.com/msmahdinejad/avorythm/issues) ثبت کنید. گزارش امنیتی خصوصی طبق [SECURITY.md](SECURITY.md) ارسال شود.
+پرسش‌های حریم خصوصی را در [GitHub Issues](https://github.com/finedesignz/avorythm/issues) ثبت کنید. گزارش امنیتی خصوصی طبق [SECURITY.md](SECURITY.md) ارسال شود.

@@ -31,11 +31,11 @@ Ordinary four-output recording is off by default. Synchronized mode records loca
 
 The extension is free and open source. AI provider quotas and supported models can change; real-time processing has network delay and cannot guarantee perfect translations or zero latency. DRM-protected media and internal browser pages may not be capturable.
 
-Source: https://github.com/msmahdinejad/avorythm
+Source: https://github.com/finedesignz/avorythm
 
-Guide: https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Guide: https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Privacy: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Privacy: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## What’s new in 1.1.21
 

@@ -28,11 +28,11 @@ API 金鑰預設僅在工作階段期間保留。是否在此裝置上記住各�
 
 Avorythm 免費且開放原始碼。外部 AI 服務的免費額度與模型供應情況可能變動。即時處理需要網路傳輸時間，不保證零延遲或翻譯完全正確；請核對重要內容。受 DRM 保護的媒體及瀏覽器內部頁面可能無法擷取。
 
-原始碼: https://github.com/msmahdinejad/avorythm
+原始碼: https://github.com/finedesignz/avorythm
 
-使用指南（英文）: https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+使用指南（英文）: https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-隱私權政策: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+隱私權政策: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 更新內容
 

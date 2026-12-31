@@ -1,6 +1,6 @@
 # Avorythm user guide
 
-[راهنمای فارسی](HELP.fa.md) · [简体中文](HELP.zh-CN.md) · [Download Avorythm](https://github.com/msmahdinejad/avorythm/releases) · [Privacy](../PRIVACY.md)
+[راهنمای فارسی](HELP.fa.md) · [简体中文](HELP.zh-CN.md) · [Download Avorythm](https://github.com/finedesignz/avorythm/releases) · [Privacy](../PRIVACY.md)
 
 Avorythm has two independent products. The desktop app handles other desktop programs and uploaded files. The browser extension handles one selected Chrome or Edge tab and does not require the app, FFmpeg, localhost, or a virtual audio device.
 
@@ -19,7 +19,7 @@ Both products share the same target-language catalog: English, Persian, Arabic, 
 
 ### Install and connect
 
-1. Download the build for your operating system from [Releases](https://github.com/msmahdinejad/avorythm/releases). The Windows installer already includes FFmpeg.
+1. Download the build for your operating system from [Releases](https://github.com/finedesignz/avorythm/releases). The Windows installer already includes FFmpeg.
 2. Launch Avorythm. It opens as a native desktop window; you do not need to keep Chrome open.
 3. Open **Advanced settings**, enter a Gemini API key, and save it. File Studio additionally needs a Groq API key for Whisper transcription.
 4. If Google is unavailable on your connection, set the proxy to `http://127.0.0.1:10808`. Leave it empty when you do not need a proxy.
@@ -73,7 +73,7 @@ File Studio keeps the source and generated outputs on your computer. It sends ex
 
 ### Install
 
-Install [Avorythm from the Chrome Web Store](https://chromewebstore.google.com/detail/avorythm-live-translation/kbdbbedijheicmmnmoidamdaodjbhjje), or extract `Avorythm-Extension.zip`, open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked**, and select the extracted folder. Pin Avorythm for quick access.
+Install [Avorythm from the Chrome Web Store](https://github.com/finedesignz/avorythm), or extract `Avorythm-Extension.zip`, open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked**, and select the extracted folder. Pin Avorythm for quick access.
 
 ### First-time setup — required
 

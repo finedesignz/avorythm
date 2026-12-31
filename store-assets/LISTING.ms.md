@@ -28,11 +28,11 @@ Rakaman biasa dengan empat output dimatikan secara lalai. Mod disegerakkan merak
 
 Avorythm adalah percuma dan sumber terbuka. Kuota percuma dan ketersediaan model bagi perkhidmatan AI luaran boleh berubah. Pemprosesan langsung memerlukan masa untuk komunikasi rangkaian dan tidak menjamin kependaman sifar atau terjemahan yang sempurna; semak kandungan penting. Media yang dilindungi DRM dan halaman dalaman pelayar mungkin menghalang tangkapan.
 
-Kod sumber: https://github.com/msmahdinejad/avorythm
+Kod sumber: https://github.com/finedesignz/avorythm
 
-Panduan pengguna (bahasa Inggeris): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Panduan pengguna (bahasa Inggeris): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Dasar privasi: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Dasar privasi: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Perkara baharu dalam 1.1.21
 

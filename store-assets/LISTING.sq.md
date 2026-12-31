@@ -28,11 +28,11 @@ Regjistrimi i zakonshëm me katër dalje është i çaktivizuar si parazgjedhje.
 
 Avorythm është falas dhe me burim të hapur. Kuotat falas dhe disponueshmëria e modeleve të shërbimeve të jashtme të AI mund të ndryshojnë. Përpunimi drejtpërdrejt kërkon kohë rrjeti dhe nuk garanton vonesë zero ose përkthim të përsosur; verifikoni përmbajtjet e rëndësishme. Materialet e mbrojtura me DRM dhe faqet e brendshme të shfletuesit mund të pengojnë regjistrimin.
 
-Burimi: https://github.com/msmahdinejad/avorythm
+Burimi: https://github.com/finedesignz/avorythm
 
-Udhëzuesi i përdoruesit (anglisht): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Udhëzuesi i përdoruesit (anglisht): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Politika e privatësisë: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Politika e privatësisë: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Çfarë ka të re në versionin 1.1.21
 

@@ -28,11 +28,11 @@ Standardno snimanje četiriju izlaza zadano je isključeno. Sinkronizirani nači
 
 Avorythm je besplatan i otvorenog koda. Besplatne kvote i dostupnost modela vanjskih AI usluga mogu se promijeniti. Obrada uživo zahtijeva vrijeme za mrežni prijenos i ne jamči rad bez kašnjenja ni savršen prijevod; provjerite važan sadržaj. Mediji zaštićeni tehnologijom DRM i interne stranice preglednika mogu onemogućiti snimanje.
 
-Izvorni kod: https://github.com/msmahdinejad/avorythm
+Izvorni kod: https://github.com/finedesignz/avorythm
 
-Korisnički vodič (engleski): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Korisnički vodič (engleski): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Pravila o privatnosti: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Pravila o privatnosti: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Što je novo u verziji 1.1.21
 

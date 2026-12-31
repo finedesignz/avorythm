@@ -28,11 +28,11 @@ Avorythm — жасанды интеллект көмегімен тікелей
 
 Avorythm тегін әрі ашық бастапқы кодты. Сыртқы жасанды интеллект қызметтерінің тегін пайдалану лимиттері мен модельдерінің қолжетімділігі өзгеруі мүмкін. Тікелей өңдеуге желі арқылы деректер алмасу уақыты қажет, сондықтан кідіріс мүлде болмайтынына немесе аударманың мінсіз болатынына кепілдік берілмейді; маңызды ақпаратты тексеріңіз. DRM арқылы қорғалған медиада және браузердің ішкі беттерінде дыбысты түсіру мүмкін болмауы ықтимал.
 
-Бастапқы код: https://github.com/msmahdinejad/avorythm
+Бастапқы код: https://github.com/finedesignz/avorythm
 
-Пайдаланушы нұсқаулығы (ағылшын тілінде): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Пайдаланушы нұсқаулығы (ағылшын тілінде): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Құпиялылық саясаты: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Құпиялылық саясаты: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 нұсқасындағы жаңалықтар
 
