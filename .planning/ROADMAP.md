@@ -34,6 +34,7 @@
 **Success:** a signed-in user gets a translation; no key or token in the extension.
 
 ### Phase 4: jw.org dubbing
+**Test content:** morning worship programs first (assumed mostly one speaker), foreign language into the listener's language. Phase 1 tested only English to Spanish, so this direction needs its own speech-to-text, translation and voice check.
 **Targets:** stream.jw.org first (signed-in player), then www.jw.org videos.
 **First:** reproduce the owner's report (2026-12-31) that the current extension neither buffers nor translates on stream.jw.org. Unconfirmed leads: protected or cross-origin player, media inside a frame the source bridge does not reach, or missing keys or retired model names.
 **Goal:** Dubbed, captioned playback in step with the video.

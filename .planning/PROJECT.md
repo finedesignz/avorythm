@@ -3,6 +3,9 @@
 ## What this is
 A rebranded Chrome extension, built from the Avorythm fork, that translates and dubs video on stream.jw.org (main target; signed-in viewers) and www.jw.org (secondary).
 
+## Main use
+Listening to foreign-language programs on stream.jw.org: mainly morning worship, also spiritual gems and Bethel lectures. Direction: foreign speech into the listener's language (assumed English; not confirmed).
+
 ## Core value
 Watch a jw.org video in your language, dubbed in a voice as close to the speaker's as possible.
 
