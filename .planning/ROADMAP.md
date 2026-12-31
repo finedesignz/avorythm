@@ -1,0 +1,50 @@
+# Roadmap
+
+**Modules:** see PROJECT.md.
+
+- [ ] Phase 1: Voice and dubbing test
+- [ ] Phase 2: Rebrand and trim to the extension
+- [ ] Phase 3: Sign-in and backend
+- [ ] Phase 4: jw.org dubbing
+- [ ] Phase 5: Titanium UI
+- [ ] Phase 6: Publish
+
+## Phase Details
+
+### Phase 1: Voice and dubbing test
+**Goal:** Pick the speech-to-text and voice engines from measured results on one jw.org clip.
+**Depends on:** nothing
+**Requirements:** DUB-03, DUB-05
+**Also test:** staying in step with the original video. The current synchronized player records video and replays a copy, and pause or seek on the source does not reset dubbing (extension/background.js).
+**Success:** side-by-side samples with voice similarity, delay, cost, handling of several speakers, and a sign-in or credential route the standards permit; the owner picks one.
+
+### Phase 2: Rebrand and trim to the extension
+**Goal:** A renamed, extension-only repo with no ties to the original owner.
+**Depends on:** nothing
+**Requirements:** BRND-01, BRND-02
+**Before deleting desktop code:** give the extension its own packaging and release job (today it is packaged inside the Windows desktop job in release.yml and publishing depends on it), and separate tests and i18n checks that read desktop files.
+**Success:** owner-reference search finds only the license notice; checks pass.
+
+### Phase 3: Sign-in and backend
+**Goal:** Titanium Licensing sign-in and translation through a rotator lease.
+**Depends on:** invitee model-access decision, Phase 2
+**Requirements:** AUTH-01 to AUTH-04, QUAL-03
+**Success:** a signed-in user gets a translation; no key or token in the extension.
+
+### Phase 4: jw.org dubbing
+**Goal:** Dubbed, captioned playback in step with the video.
+**Depends on:** Phases 1 and 3
+**Requirements:** DUB-01 to DUB-07
+**Success:** a full jw.org video plays dubbed, surviving pause and seek.
+
+### Phase 5: Titanium UI
+**Goal:** Popup, settings and player on the standard.
+**Depends on:** Phase 4
+**Requirements:** QUAL-01, QUAL-02
+**Success:** Titanium UI critique passes. Starts with the shell-map interview.
+
+### Phase 6: Publish
+**Goal:** Live in the Chrome Web Store.
+**Depends on:** Phase 5
+**Requirements:** PUB-01
+**Success:** installable from the owner's own listing.
