@@ -47,4 +47,5 @@
 **Goal:** Live in the Chrome Web Store.
 **Depends on:** Phase 5
 **Requirements:** PUB-01
+**Check first:** the sign-in design against the Chrome Web Store AI-restrictions policy (research/PROVIDERS.md).
 **Success:** installable from the owner's own listing.

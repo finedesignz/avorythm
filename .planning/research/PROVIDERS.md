@@ -13,6 +13,9 @@
 - Speech-to-text also needs an engine; the current code uses Groq Whisper with an API key.
 - Not verified: the Grok login against xAI's own terms, and audio support behind the Codex login.
 
+## Chrome Web Store
+Since August 1, 2026 the Malicious and Prohibited Products policy bans extensions built to get around AI services' guardrails, usage limits or other protections [7]. Inference, not confirmed: subscription sign-in used outside a provider's terms could be read that way.
+
 ## Sources
 1. https://code.claude.com/docs/en/legal-and-compliance
 2. https://developers.openai.com/siwc/token-sharing-open-source and https://xenospectrum.com/en/chatgpt-sign-in-subscription-apps/
@@ -20,3 +23,4 @@
 4. https://docs.grok.com/developers/model-capabilities/audio/custom-voices
 5. https://geminicli.com/docs/resources/faq/
 6. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+7. https://developer.chrome.com/blog/cws-policy-updates-2026
