@@ -73,7 +73,7 @@ File Studio keeps the source and generated outputs on your computer. It sends ex
 
 ### Install
 
-Install [Avorythm from the Chrome Web Store](https://github.com/finedesignz/avorythm), or extract `Avorythm-Extension.zip`, open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked**, and select the extracted folder. Pin Avorythm for quick access.
+Extract `Avorythm-Extension.zip`, open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked**, and select the extracted folder. Pin Avorythm for quick access.
 
 ### First-time setup — required
 

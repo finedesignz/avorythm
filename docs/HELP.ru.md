@@ -19,7 +19,7 @@ Avorythm состоит из двух независимых продуктов:
 
 ## Расширение браузера
 
-Установите [Avorythm из Chrome Web Store](https://github.com/finedesignz/avorythm) или включите Developer mode на `chrome://extensions` и выберите Load unpacked после распаковки ZIP.
+Включите Developer mode на `chrome://extensions` и выберите Load unpacked после распаковки ZIP.
 
 При первом запуске откройте Settings, введите ключ Gemini и явно подтвердите отправку аудио выбранной вкладки в Google Gemini. Выберите язык и режим:
 
