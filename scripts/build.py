@@ -24,7 +24,7 @@ def _project_version(root: Path) -> str:
 
 def _macos_icon(root: Path) -> Path:
     """Build a native icon from the canonical artwork using macOS system tools."""
-    source = root / "assets" / "branding" / "avorythm-logo.png"
+    source = root / "assets" / "branding" / "stream2heart-logo.png"
     iconset = root / "build" / "Stream2Heart.iconset"
     destination = root / "build" / "Stream2Heart.icns"
     shutil.rmtree(iconset, ignore_errors=True)

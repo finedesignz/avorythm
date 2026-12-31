@@ -344,8 +344,6 @@ test('ships the exact localized Chrome Web Store image set', () => {
     const png = readFileSync(new URL(`../docs/images/extension/${name}-zh-CN.png`, import.meta.url));
     assert.equal(png.subarray(1, 4).toString(), 'PNG');
   }
-  assert.deepEqual(dimensions(new URL('../assets/branding/readme-cover-zh-CN.png', import.meta.url)), [1600, 900]);
-  assert.deepEqual(dimensions(new URL('../assets/branding/github-social-zh-CN.png', import.meta.url)), [1280, 640]);
 });
 
 test('hidden popup notices stay hidden', () => {

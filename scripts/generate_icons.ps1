@@ -1,6 +1,6 @@
 param(
     [string]$OutputDirectory = "$PSScriptRoot\..\extension\icons",
-    [string]$SourceLogo = "$PSScriptRoot\..\assets\branding\avorythm-logo.png"
+    [string]$SourceLogo = "$PSScriptRoot\..\assets\branding\stream2heart-logo.png"
 )
 
 Add-Type -AssemblyName System.Drawing
