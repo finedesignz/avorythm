@@ -30,3 +30,17 @@ Speed on the owner's computer; multiple speakers; other speech-to-text engines; 
 
 ## Recommendation
 Keep cloning as the target and measure its speed on the owner's computer before settling the design. If it keeps up, run it in a local helper app (the existing desktop Python app can be its base).
+
+## Target laptop (2026-12-31)
+
+Core Ultra 7 155H, 31.5 GB RAM, Intel Arc integrated graphics, no NVIDIA GPU. Chatterbox
+multilingual, 11 Spanish lines. "x" = synthesis time / speech length.
+
+| Run | x | First line |
+|---|---|---|
+| Intel Arc | 4.1x | 26.6 s |
+| CPU, 16 threads | 4.9x | 25.9 s |
+| CPU, 6 threads | 6.1x | 31.4 s |
+
+Result: live cloned dubbing is not possible on this laptop with this engine (needs at least 4x faster).
+Voice likeness was not judged by ear. Kokoro presets were not run on the laptop.
