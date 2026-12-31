@@ -11,7 +11,7 @@ if (-not (Test-Path $python)) {
 }
 
 # An older .venv may lack the helper's packages.
-& $python -c "import importlib.util as u, sys; sys.exit(not all(map(u.find_spec, ['faster_whisper', 'kokoro_onnx', 'misaki', 'spacy', 'num2words', 'avorythm'])))"
+& $python -c "import importlib.util as u, sys; sys.exit(not all(map(u.find_spec, ['faster_whisper', 'kokoro_onnx', 'misaki', 'spacy', 'num2words', 'sentencepiece', 'avorythm'])))"
 if ($LASTEXITCODE -ne 0) {
     & $python -m pip install -e "$root[local]"
     if ($LASTEXITCODE -ne 0) { throw 'Install failed.' }

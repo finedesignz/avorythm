@@ -69,6 +69,16 @@ def test_engine_failure_is_reported() -> None:
         assert socket.receive_json()["error"]["message"] == "local_engine_failed: boom"
 
 
+def test_citations_are_spelled_out_for_the_voice() -> None:
+    assert local_dub.read_aloud("Psalm 130:3, 4") == "Psalm 130, verse 3, 4"
+    assert local_dub.read_aloud("At 8:30 we met.") == "At 8:30 we met."
+
+
+def test_english_wording_and_sentences() -> None:
+    assert local_dub.polish("the translation of the new world") == "the New World Translation"
+    assert local_dub.sentences("Hola. ¿Qué tal? Bien") == ["Hola.", "¿Qué tal?", "Bien"]
+
+
 def test_invented_phrases_are_dropped() -> None:
     assert not local_dub.heard(" Thanks for watching!", 0.1, -0.2)
     assert not local_dub.heard("Hm.", 0.9, -1.0)

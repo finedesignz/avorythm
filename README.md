@@ -10,8 +10,7 @@ Based on [Avorythm](https://github.com/msmahdinejad/avorythm) by Mohammad Saleh 
 On-page mode dubs a tab's audio into English with a ready-made voice, using a helper that runs on
 your computer. No sign-in or API key, and audio is not sent anywhere. Original-language subtitles are
 not available in this mode, and other extensions on this computer could also use the helper. It expects Spanish; add
-`--language auto` for other languages (slower), or `--model medium` for a more accurate but slower
-translation. If the computer cannot keep up, the dub falls behind and skips stretches. Voice cloning and sync to the picture are not built.
+`--language auto` for other languages (slower), or `--model small` for a faster but less accurate one. If the computer cannot keep up, the dub falls behind and skips stretches. Voice cloning and sync to the picture are not built.
 
 ## Use it
 

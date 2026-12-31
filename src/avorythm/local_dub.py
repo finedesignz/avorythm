@@ -13,6 +13,7 @@ import hashlib
 import json
 import logging
 import os
+import re
 import sys
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
@@ -42,7 +43,36 @@ KOKORO_FILES = {
 }
 
 # Stock phrases Whisper invents over music or near-silence.
-INVENTED = {"thanks for watching", "thank you for watching", "subscribe to my channel"}
+INVENTED = {
+    "thanks for watching",
+    "thank you for watching",
+    "subscribe to my channel",
+    "gracias por ver el video",
+    "subtítulos realizados por la comunidad de amara.org",
+}
+
+# Spanish is heard and translated in two steps: it is far more accurate than one step and
+# never leaves Spanish words in the English.
+TRANSLATOR = "gaudi/opus-mt-es-en-ctranslate2"
+TRANSLATOR_REVISION = "ef459fb7b0511ea2d1ec9279f8d6cf80661bf9f7"
+# Names the speech model should expect in these programs.
+SPANISH_HINT = (
+    "Adoración matutina. Jehová, Jesucristo, Salmo, Proverbios, Isaías, "
+    "Traducción del Nuevo Mundo, Betel, Atalaya, congregación, precursor."
+)
+GLOSSARY = (
+    (r"\b(?:translation of the New World|New World translation)\b", "New World Translation"),
+    (r"\bJehová\b", "Jehovah"),
+)
+BOOKS = (
+    "Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|Samuel|Kings|Chronicles|"
+    "Ezra|Nehemiah|Esther|Job|Psalms?|Proverbs|Ecclesiastes|Song of Solomon|Isaiah|Jeremiah|"
+    "Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|"
+    "Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|Corinthians|Galatians|"
+    "Ephesians|Philippians|Colossians|Thessalonians|Timothy|Titus|Philemon|Hebrews|James|Peter|"
+    "Jude|Revelation"
+)
+CITATION = re.compile(rf"\b({BOOKS}) (\d{{1,3}}):\s?(\d{{1,3}})")
 
 Translate = Callable[[np.ndarray], str]
 Speak = Callable[[str], np.ndarray]
@@ -94,6 +124,43 @@ def heard(text: str, no_speech: float, confidence: float) -> bool:
     """False for stretches Whisper most likely made up."""
     invented = text.strip().strip(".!").lower() in INVENTED
     return not invented and not (no_speech > 0.6 and confidence < -0.5)
+
+
+def polish(text: str) -> str:
+    """Use the usual English wording for names the translator gets slightly wrong."""
+    for pattern, wording in GLOSSARY:
+        text = re.sub(pattern, wording, text, flags=re.IGNORECASE)
+    return text
+
+
+def read_aloud(text: str) -> str:
+    """Spell out scripture citations so the voice does not read them like a clock time."""
+    return CITATION.sub(r"\1 \2, verse \3", text)
+
+
+def sentences(text: str) -> list[str]:
+    return [part for part in re.split(r"(?<=[.?!])\s+", text.strip()) if part]
+
+
+def spanish_translator() -> Callable[[str], str]:
+    import ctranslate2
+    import sentencepiece
+    from huggingface_hub import snapshot_download
+
+    folder = snapshot_download(TRANSLATOR, revision=TRANSLATOR_REVISION)
+    model = ctranslate2.Translator(folder, device="cpu", compute_type="int8")
+    source = sentencepiece.SentencePieceProcessor(model_file=f"{folder}/source.spm")
+    target = sentencepiece.SentencePieceProcessor(model_file=f"{folder}/target.spm")
+
+    def english(text: str) -> str:
+        parts = sentences(text)
+        if not parts:
+            return ""
+        batch = [source.encode(part, out_type=str) + ["</s>"] for part in parts]
+        results = model.translate_batch(batch, beam_size=4)
+        return polish(" ".join(target.decode(result.hypotheses[0]) for result in results))
+
+    return english
 
 
 def turn_message(text: str, speech: np.ndarray) -> dict[str, Any]:
@@ -239,6 +306,7 @@ def load_engines(whisper_model: str, voice: str, language: str | None) -> tuple[
 
     folder = model_dir()
     fetch_voice_files(folder)
+    two_steps = language == "es"
     print(f"Loading the {whisper_model} speech model (downloads on first run)...")
     whisper = WhisperModel(
         whisper_model, device="cpu", compute_type="int8", cpu_threads=min(16, os.cpu_count() or 4)
@@ -248,20 +316,24 @@ def load_engines(whisper_model: str, voice: str, language: str | None) -> tuple[
     # Kokoro was trained on misaki's phonemes; espeak alone sounds unnatural.
     pronounce = en.G2P(trf=False, british=False, fallback=espeak.EspeakFallback(british=False))
 
+    english = spanish_translator() if two_steps else None
+
     def translate(audio: np.ndarray) -> str:
         segments, _ = whisper.transcribe(
             audio,
-            task="translate",
+            task="transcribe" if two_steps else "translate",
             language=language,
+            initial_prompt=SPANISH_HINT if two_steps else None,
             vad_filter=True,
             condition_on_previous_text=False,
         )
-        return " ".join(
+        text = " ".join(
             s.text.strip() for s in segments if heard(s.text, s.no_speech_prob, s.avg_logprob)
         )
+        return english(text) if english else text
 
     def speak(text: str) -> np.ndarray:
-        phonemes, _ = pronounce(text)
+        phonemes, _ = pronounce(read_aloud(text))
         samples, rate = kokoro.create(phonemes, voice=voice, speed=SPEECH_SPEED, is_phonemes=True)
         if rate != OUTPUT_RATE:
             raise RuntimeError(f"unexpected voice sample rate {rate}")
@@ -274,7 +346,7 @@ def main() -> None:
     import uvicorn
 
     parser = argparse.ArgumentParser(description="Stream2Heart local dubbing helper")
-    parser.add_argument("--model", default="small", help="Whisper size: small, medium, large-v3")
+    parser.add_argument("--model", help="speech model: small, medium, turbo, large-v3")
     parser.add_argument(
         "--language", default="es", help="spoken language code, or 'auto' to detect it (slower)"
     )
@@ -283,7 +355,9 @@ def main() -> None:
     logging.basicConfig(level=logging.INFO)
     stay_at_full_speed()
     language = None if args.language == "auto" else args.language
-    translate, speak = load_engines(args.model, args.voice, language)
+    # "turbo" hears Spanish best for its speed but is weak at translating by itself.
+    model = args.model or ("turbo" if language == "es" else "small")
+    translate, speak = load_engines(model, args.voice, language)
     print("Ready. Leave this window open while you use Stream2Heart.")
     uvicorn.run(create_app(translate, speak), host=HOST, port=PORT, log_level="warning")
 
