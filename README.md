@@ -8,7 +8,8 @@ Based on [Avorythm](https://github.com/msmahdinejad/avorythm) by Mohammad Saleh 
 ## Current state
 
 On-page mode dubs a tab's audio into English with a ready-made voice, using a helper that runs on
-your computer. No sign-in or API key, and audio is not sent anywhere. Expect speech about 10 to 20
+your computer. No sign-in or API key, and audio is not sent anywhere. Original-language subtitles are
+not available in this mode, and other extensions on this computer could also use the helper. Expect speech about 10 to 20
 seconds behind the video. Voice cloning and sync to the picture are not built.
 
 ## Use it

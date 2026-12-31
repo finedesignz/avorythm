@@ -1,4 +1,4 @@
-import {groqReadinessError, normalizeSettings, outputMix, usesGroqAudio} from './core.mjs';
+import {applyEngine, groqReadinessError, normalizeSettings, outputMix, usesGroqAudio} from './core.mjs';
 
 const $ = (selector) => document.querySelector(selector);
 const CONSENT_VERSION = 1;
@@ -85,13 +85,13 @@ function fillLanguages() {
     const option = document.createElement('option');
     option.value = code;
     option.textContent = languageName(code);
-    option.selected = code === settings.targetLanguage;
+    option.selected = code === applyEngine(settings).targetLanguage;
     return option;
   }));
 }
 
 function outputItems() {
-  const mix = outputMix(settings, settings.playbackMode);
+  const mix = outputMix(settings, applyEngine(settings).playbackMode);
   return [
     ['originalAudioEnabled', 'originalAudio'],
     ['dubAudioEnabled', 'dubbedAudio'],
@@ -110,8 +110,8 @@ function setupError() {
 function renderSettings() {
   translate();
   fillLanguages();
-  document.querySelector(`input[name="playbackMode"][value="${settings.playbackMode}"]`).checked = true;
-  $('#actionHint').textContent = t(settings.playbackMode === 'synchronized' ? 'syncHint' : 'startHint');
+  document.querySelector(`input[name="playbackMode"][value="${applyEngine(settings).playbackMode}"]`).checked = true;
+  $('#actionHint').textContent = t(applyEngine(settings).playbackMode === 'synchronized' ? 'syncHint' : 'startHint');
   const items = outputItems();
   $('#outputCount').textContent = t('selectedCount')(items.length);
   $('#outputChips').replaceChildren(...(items.length ? items.map(([, key]) => {
@@ -130,7 +130,7 @@ function renderSettings() {
   $('#targetLanguage').disabled = local;
   document.querySelectorAll('input[name="playbackMode"]').forEach((input) => { input.disabled = local; });
   renderUpdate();
-  $('#languageBadge').textContent = `AUTO → ${settings.targetLanguage.toUpperCase()}`;
+  $('#languageBadge').textContent = `AUTO → ${applyEngine(settings).targetLanguage.toUpperCase()}`;
 }
 
 async function saveSettings() {
@@ -178,12 +178,12 @@ function renderState(state) {
   $('#toggleButton').classList.toggle('stopping', active);
   $('#toggleButton .action-icon').textContent = active ? '■' : '▶';
   $('#toggleButton b').textContent = t(active ? 'stop' : 'start');
-  $('#actionHint').textContent = t(active ? 'stopHint' : settings.playbackMode === 'synchronized' ? 'syncHint' : 'startHint');
+  $('#actionHint').textContent = t(active ? 'stopHint' : applyEngine(settings).playbackMode === 'synchronized' ? 'syncHint' : 'startHint');
   $('#toggleButton').disabled = !active && Boolean(setupError());
   const fixed = active || settings.engine === 'local';
   $('#targetLanguage').disabled = fixed;
   document.querySelectorAll('input[name="playbackMode"]').forEach((input) => { input.disabled = fixed; });
-  $('#languageBadge').textContent = `${(state.sourceLanguage || 'AUTO').toUpperCase()} → ${settings.targetLanguage.toUpperCase()}`;
+  $('#languageBadge').textContent = `${(state.sourceLanguage || 'AUTO').toUpperCase()} → ${applyEngine(settings).targetLanguage.toUpperCase()}`;
   $('#downloadReady').hidden = !state.recordingReady;
   showError(state.error || '');
   if (updateInfo) {

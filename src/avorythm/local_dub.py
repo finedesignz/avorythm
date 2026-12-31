@@ -14,6 +14,7 @@ import json
 import logging
 import os
 from collections.abc import Callable
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
@@ -115,7 +116,8 @@ def turn_message(text: str, speech: np.ndarray) -> dict[str, Any]:
 
 def create_app(translate: Translate, speak: Speak) -> FastAPI:
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
-    engine_lock = asyncio.Lock()
+    # One thread, so a dropped session's unfinished job cannot overlap the next one.
+    engine = ThreadPoolExecutor(max_workers=1)
 
     @app.websocket(PATH)
     async def live(socket: WebSocket) -> None:
@@ -127,28 +129,27 @@ def create_app(translate: Translate, speak: Speak) -> FastAPI:
         queue: asyncio.Queue[np.ndarray] = asyncio.Queue()
 
         async def work() -> None:
+            loop = asyncio.get_running_loop()
             while True:
                 segment = await queue.get()
                 try:
-                    async with engine_lock:
-                        text = (await asyncio.to_thread(translate, segment)).strip()
-                        if not text:
-                            continue
-                        speech = await asyncio.to_thread(speak, text)
-                    await socket.send_json(turn_message(text, speech))
-                except (WebSocketDisconnect, RuntimeError):
-                    return
+                    text = (await loop.run_in_executor(engine, translate, segment)).strip()
+                    if not text:
+                        continue
+                    speech = await loop.run_in_executor(engine, speak, text)
                 except Exception as error:  # surface engine failures to the popup
                     log.exception("segment failed")
                     await socket.send_json({"error": {"message": f"local_engine_failed: {error}"}})
+                    await socket.close(code=1011)
                     return
-                finally:
-                    queue.task_done()
+                try:
+                    await socket.send_json(turn_message(text, speech))
+                except (WebSocketDisconnect, RuntimeError):
+                    return
 
         def enqueue(segment: np.ndarray) -> None:
             if queue.qsize() >= MAX_QUEUE:
                 queue.get_nowait()
-                queue.task_done()
                 log.warning("computer is behind; skipped a stretch of audio")
             queue.put_nowait(segment)
 

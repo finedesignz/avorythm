@@ -58,6 +58,17 @@ def test_session_returns_caption_and_audio() -> None:
         assert len(audio) == 480
 
 
+def test_engine_failure_is_reported() -> None:
+    def broken(_: np.ndarray) -> str:
+        raise RuntimeError("boom")
+
+    app = local_dub.create_app(broken, lambda _: np.zeros(1))
+    with TestClient(app).websocket_connect(local_dub.PATH, headers=EXTENSION) as socket:
+        data = base64.b64encode(tone(15)).decode()
+        socket.send_json({"realtimeInput": {"audio": {"data": data}}})
+        assert socket.receive_json()["error"]["message"] == "local_engine_failed: boom"
+
+
 def test_invented_phrases_are_dropped() -> None:
     assert not local_dub.heard(" Thanks for watching!", 0.1, -0.2)
     assert not local_dub.heard("Hm.", 0.9, -1.0)

@@ -492,7 +492,7 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     }
     else if (message.type === 'audio') {
       let state = await getState();
-      const nextConfig = normalizeSettings(message.config);
+      const nextConfig = applyEngine(normalizeSettings(message.config));
       if (state.active) {
         if (subtitlesEnabled(nextConfig) && nextConfig.playbackMode !== 'synchronized') await injectOverlay(state.captureTabId);
         state = await setState({config: nextConfig});
