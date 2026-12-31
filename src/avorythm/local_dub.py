@@ -278,7 +278,7 @@ def main() -> None:
     parser.add_argument(
         "--language", default="es", help="spoken language code, or 'auto' to detect it (slower)"
     )
-    parser.add_argument("--voice", default="am_michael", help="Kokoro English voice")
+    parser.add_argument("--voice", default="am_liam", help="Kokoro English voice")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO)
     stay_at_full_speed()
