@@ -25,7 +25,7 @@ Watch a jw.org video in your language, dubbed in a voice as close to the speaker
 - MIT license: keep the original copyright notice.
 
 ## Audience
-The owner and invited people; unlisted store listing (owner choice, 2026-12-31).
+The owner and invited people; unlisted store listing (owner choice, 2026-12-31). Claude access starts with the owner only; invitees are added once the token rotator can hold their own accounts (planned, not built).
 
 ## Key decisions
 | Date | Decision | Why |
@@ -35,6 +35,5 @@ The owner and invited people; unlisted store listing (owner choice, 2026-12-31).
 | 2026-12-31 | Install the rotator although dev:install-llm-oauth stops on forks | The owner made this fork their own product and directed rotator use; needs a recorded deviation in Phase 3 |
 
 ## Open decisions
-1. Model access for invitees: owner accepts the risk above, or invitees use their own AI accounts.
-2. Voice engine: no verified subscription sign-in covers live speech translation or voice cloning. Settle after the Phase 1 test.
-3. AI assistant: the standard requires it in every app with AI embedded. Decide whether a dubbing extension is exempt.
+1. Voice engine: no verified subscription sign-in covers live speech translation or voice cloning. Settle after the Phase 1 test.
+2. AI assistant: the standard requires it in every app with AI embedded. Decide whether a dubbing extension is exempt.

@@ -27,7 +27,8 @@
 
 ### Phase 3: Sign-in and backend
 **Goal:** Titanium Licensing sign-in and translation through a rotator lease.
-**Depends on:** invitee model-access decision, Phase 2
+**Depends on:** Phase 2
+**Scope:** owner-only Claude access; invitees wait for rotator-held accounts.
 **Requirements:** AUTH-01 to AUTH-04, QUAL-03
 **Success:** a signed-in user gets a translation; no key or token in the extension.
 

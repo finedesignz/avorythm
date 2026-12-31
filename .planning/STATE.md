@@ -15,4 +15,4 @@ Last activity: 2026-12-31 - project initialized; codebase mapped
 90 pytest and 124 node tests passed; ruff, mypy, i18n and store-listing checks passed.
 
 ## Blockers
-- Model access for invitees (affects Phase 3).
+- None for Phase 1. Inviting others waits on rotator-held accounts.
