@@ -29,8 +29,8 @@ def test_segmenter_cuts_at_a_pause_and_ignores_silence() -> None:
 
 
 def test_segmenter_limits_length_without_pauses() -> None:
-    segments = local_dub.Segmenter().push(tone(30))
-    assert [len(s) / local_dub.INPUT_RATE for s in segments] == [14.0, 14.0]
+    segments = local_dub.Segmenter().push(tone(25))
+    assert [len(s) / local_dub.INPUT_RATE for s in segments] == [10.0, 10.0]
 
 
 @pytest.mark.parametrize("origin", ["https://example.com", "null", ""])

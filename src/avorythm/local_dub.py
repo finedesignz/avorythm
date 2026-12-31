@@ -29,7 +29,8 @@ HOST, PORT, PATH = "127.0.0.1", 8765, "/v1/live"
 INPUT_RATE, OUTPUT_RATE = 16000, 24000
 FRAME = INPUT_RATE // 10  # 100 ms
 SILENCE_RMS = 0.008
-MIN_SECONDS, MAX_SECONDS, PAUSE_SECONDS = 5.0, 14.0, 0.7
+MIN_SECONDS, MAX_SECONDS, PAUSE_SECONDS = 5.0, 10.0, 0.5
+SPEECH_SPEED = 1.15
 MAX_QUEUE = 5  # segments waiting; beyond this the oldest is dropped
 
 KOKORO_BASE = (
@@ -234,6 +235,7 @@ def stay_at_full_speed() -> None:
 def load_engines(whisper_model: str, voice: str, language: str | None) -> tuple[Translate, Speak]:
     from faster_whisper import WhisperModel
     from kokoro_onnx import Kokoro
+    from misaki import en, espeak
 
     folder = model_dir()
     fetch_voice_files(folder)
@@ -242,6 +244,9 @@ def load_engines(whisper_model: str, voice: str, language: str | None) -> tuple[
         whisper_model, device="cpu", compute_type="int8", cpu_threads=min(16, os.cpu_count() or 4)
     )
     kokoro = Kokoro(str(folder / "kokoro-v1.0.onnx"), str(folder / "voices-v1.0.bin"))
+
+    # Kokoro was trained on misaki's phonemes; espeak alone sounds unnatural.
+    pronounce = en.G2P(trf=False, british=False, fallback=espeak.EspeakFallback(british=False))
 
     def translate(audio: np.ndarray) -> str:
         segments, _ = whisper.transcribe(
@@ -256,7 +261,8 @@ def load_engines(whisper_model: str, voice: str, language: str | None) -> tuple[
         )
 
     def speak(text: str) -> np.ndarray:
-        samples, rate = kokoro.create(text, voice=voice, lang="en-us")
+        phonemes, _ = pronounce(text)
+        samples, rate = kokoro.create(phonemes, voice=voice, speed=SPEECH_SPEED, is_phonemes=True)
         if rate != OUTPUT_RATE:
             raise RuntimeError(f"unexpected voice sample rate {rate}")
         return np.asarray(samples, dtype=np.float32)
