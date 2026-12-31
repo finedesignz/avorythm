@@ -23,7 +23,7 @@ let nativeSubtitleOpen = false;
 const messages = {
   fa: {
     navLive: 'زنده', navStudio: 'استودیوی فایل', navHelp: 'راهنما', navGuide: 'تنظیم صدا', quitApp: 'خروج کامل',
-    appClosed: 'Avorythm بسته شد.', closeTab: 'اکنون می‌توانی این پنجره را ببندی.', translationModel: 'مدل ترجمه',
+    appClosed: 'Stream2Heart بسته شد.', closeTab: 'اکنون می‌توانی این پنجره را ببندی.', translationModel: 'مدل ترجمه',
     appOnline: 'اپ دسکتاپ آنلاین است', tagline: 'ترجمهٔ زنده، بدون دردسر',
     eyebrow: 'ترجمه و دوبلهٔ هم‌زمان با Gemini', heroTitle: 'هر صدایی را به زبان خودت بشنو.',
     heroText: 'صدای فیلم، کلاس و فایل صوتی را زنده ترجمه کن یا رسانه را برای پخش کاملاً هماهنگ پردازش کن.',
@@ -39,8 +39,8 @@ const messages = {
     setupDescription: 'یک مرحله در Windows Volume Mixer',
     setupDescriptionDarwin: 'انتخاب ورودی loopback در macOS',
     setupDescriptionLinux: 'انتخاب monitor صدا در Linux',
-    setupHelp: 'برای اپ دسکتاپ، خروجی برنامهٔ منبع را روی AMM Virtual بگذار و خروجی Avorythm را روی هدفون واقعی نگه دار. اکستنشن و پردازش فایل به این مسیر نیاز ندارند.',
-    setupHelpDarwin: 'در macOS یک ورودی loopback مثل BlackHole را به‌عنوان ورودی Avorythm انتخاب کن. استودیوی فایل و اکستنشن به آن نیاز ندارند.',
+    setupHelp: 'برای اپ دسکتاپ، خروجی برنامهٔ منبع را روی AMM Virtual بگذار و خروجی Stream2Heart را روی هدفون واقعی نگه دار. اکستنشن و پردازش فایل به این مسیر نیاز ندارند.',
+    setupHelpDarwin: 'در macOS یک ورودی loopback مثل BlackHole را به‌عنوان ورودی Stream2Heart انتخاب کن. استودیوی فایل و اکستنشن به آن نیاز ندارند.',
     setupHelpLinux: 'در Linux ورودی monitor مربوط به PipeWire/PulseAudio را انتخاب کن. استودیوی فایل و اکستنشن به مسیر مجازی نیاز ندارند.',
     openWindowsMixer: 'باز کردن میکسر صدای ویندوز', audioGuide: 'آموزش تصویری تنظیم صدا',
     targetLanguage: 'زبان مقصد', speaker: 'گویندهٔ فایل',
@@ -85,7 +85,7 @@ const messages = {
   },
   en: {
     navLive: 'Live', navStudio: 'File studio', navHelp: 'Guide', navGuide: 'Audio setup', quitApp: 'Quit app',
-    appClosed: 'Avorythm is closed.', closeTab: 'You can close this window now.', translationModel: 'Translation model',
+    appClosed: 'Stream2Heart is closed.', closeTab: 'You can close this window now.', translationModel: 'Translation model',
     appOnline: 'Desktop app is online', tagline: 'Live translation, minus the friction',
     eyebrow: 'Real-time translation and dubbing with Gemini', heroTitle: 'Hear anything in your language.',
     heroText: 'Translate live audio or process audio/video files for timeline-locked playback.',
@@ -101,8 +101,8 @@ const messages = {
     setupDescription: 'One step in Windows Volume Mixer',
     setupDescriptionDarwin: 'Select a macOS loopback input',
     setupDescriptionLinux: 'Select a Linux monitor source',
-    setupHelp: 'For desktop live dubbing, route the source app to AMM Virtual and keep Avorythm on physical headphones. The extension and file processor do not need this route.',
-    setupHelpDarwin: 'On macOS, select a loopback input such as BlackHole in Avorythm. Media Studio and the extension do not need it.',
+    setupHelp: 'For desktop live dubbing, route the source app to AMM Virtual and keep Stream2Heart on physical headphones. The extension and file processor do not need this route.',
+    setupHelpDarwin: 'On macOS, select a loopback input such as BlackHole in Stream2Heart. Media Studio and the extension do not need it.',
     setupHelpLinux: 'On Linux, select the relevant PipeWire/PulseAudio monitor source. Media Studio and the extension need no virtual route.',
     openWindowsMixer: 'Open Windows volume mixer', audioGuide: 'Open the visual audio guide',
     targetLanguage: 'Target language', speaker: 'File dubbing voice',
@@ -147,7 +147,7 @@ const messages = {
   },
   'zh-Hans': {
     navLive: '实时', navStudio: '文件工作室', navHelp: '帮助', navGuide: '音频设置', quitApp: '退出应用',
-    appClosed: 'Avorythm 已关闭。', closeTab: '现在可以关闭此窗口。', translationModel: '翻译模型',
+    appClosed: 'Stream2Heart 已关闭。', closeTab: '现在可以关闭此窗口。', translationModel: '翻译模型',
     appOnline: '桌面应用已在线', tagline: '实时翻译，告别繁琐',
     eyebrow: '使用 Gemini 进行实时翻译与配音', heroTitle: '用你的语言聆听任何声音。',
     heroText: '实时翻译音频，或处理音频/视频文件以进行时间轴同步的播放。',
@@ -163,8 +163,8 @@ const messages = {
     setupDescription: '在 Windows 音量合成器中一步完成',
     setupDescriptionDarwin: '选择 macOS 环回输入',
     setupDescriptionLinux: '选择 Linux 监听源',
-    setupHelp: '桌面实时配音时，将源应用的输出路由到 AMM Virtual，并让 Avorythm 输出到物理耳机。扩展和文件处理器无需此路由。',
-    setupHelpDarwin: '在 macOS 上，在 Avorythm 中选择诸如 BlackHole 的环回输入。媒体工作室和扩展不需要它。',
+    setupHelp: '桌面实时配音时，将源应用的输出路由到 AMM Virtual，并让 Stream2Heart 输出到物理耳机。扩展和文件处理器无需此路由。',
+    setupHelpDarwin: '在 macOS 上，在 Stream2Heart 中选择诸如 BlackHole 的环回输入。媒体工作室和扩展不需要它。',
     setupHelpLinux: '在 Linux 上，选择相应的 PipeWire/PulseAudio 监听源。媒体工作室和扩展无需虚拟路由。',
     openWindowsMixer: '打开 Windows 音量合成器', audioGuide: '打开音频设置图文指南',
     targetLanguage: '目标语言', speaker: '文件配音音色',
@@ -225,7 +225,7 @@ function buildSubtitleWindow(target) {
   const doc = target.document;
   doc.documentElement.lang = locale;
   doc.documentElement.dir = locale === 'fa' ? 'rtl' : 'ltr';
-  doc.title = 'Avorythm · Subtitles';
+  doc.title = 'Stream2Heart · Subtitles';
   doc.head.replaceChildren(); doc.body.replaceChildren();
   const style = doc.createElement('style');
   style.textContent = `

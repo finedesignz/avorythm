@@ -2,7 +2,7 @@
 
 ## Nombre
 
-Avorythm — doblaje y subtítulos en directo con IA
+Stream2Heart — doblaje y subtítulos en directo con IA
 
 ## Descripción breve
 
@@ -10,7 +10,7 @@ Traducción con IA para la pestaña seleccionada: doblaje en directo, subtítulo
 
 ## Descripción detallada
 
-Mira cursos, vídeos y películas, o escucha podcasts en tu idioma. Avorythm utiliza IA para traducir el audio de la pestaña del navegador que selecciones explícitamente. Escucha el habla doblada en directo, muestra subtítulos originales y traducidos, o conserva el audio original y lee solo la traducción.
+Mira cursos, vídeos y películas, o escucha podcasts en tu idioma. Stream2Heart utiliza IA para traducir el audio de la pestaña del navegador que selecciones explícitamente. Escucha el habla doblada en directo, muestra subtítulos originales y traducidos, o conserva el audio original y lee solo la traducción.
 
 Elige una reproducción de baja latencia en la página original o en la grabadora y el reproductor sincronizados. La captura sincronizada se adelanta, mientras que el reproductor independiente permite pausar, avanzar o retroceder y activar la pantalla completa. La grabación puede finalizarse manualmente.
 
@@ -20,19 +20,19 @@ La extensión funciona de forma independiente, sin la aplicación de escritorio,
 
 Configuración: introduce en Configuración tu propia clave de API de Gemini de Google AI Studio, acepta explícitamente enviar a Google Gemini el audio de la pestaña seleccionada, elige un idioma y pulsa Iniciar. El modo preciso opcional utiliza Groq Whisper para la transcripción, Gemini para la traducción de texto y Gemini 3.8 Flash TTS para el habla. Requiere una clave de Groq, permiso de host opcional y un consentimiento independiente para el audio.
 
-Privacidad: la captura comienza solo después de otorgar el consentimiento y pulsar Iniciar. El audio de la pestaña seleccionada y las transcripciones se envían directamente a los proveedores de IA necesarios para el procesamiento solicitado, nunca al responsable de Avorythm. No hay anuncios, analítica ni un servidor de retransmisión operado por el desarrollador.
+Privacidad: la captura comienza solo después de otorgar el consentimiento y pulsar Iniciar. El audio de la pestaña seleccionada y las transcripciones se envían directamente a los proveedores de IA necesarios para el procesamiento solicitado, nunca al responsable de Stream2Heart. No hay anuncios, analítica ni un servidor de retransmisión operado por el desarrollador.
 
 Las claves de API solo se conservan durante la sesión de forma predeterminada. Recordar la clave de cada proveedor en este dispositivo es opcional de forma independiente y está desactivado por defecto. Las copias almacenadas no se sincronizan ni están cifradas por la extensión. Al desactivar la opción de recordar, se elimina la copia del dispositivo; al borrar una clave, se eliminan tanto la copia del dispositivo como la de la sesión.
 
-La grabación normal de cuatro salidas está desactivada por defecto. El modo sincronizado graba localmente para la reproducción y la exportación, y conserva únicamente la captura más reciente en el almacenamiento privado de Chrome. Los archivos descargados se guardan en Downloads/Avorythm.
+La grabación normal de cuatro salidas está desactivada por defecto. El modo sincronizado graba localmente para la reproducción y la exportación, y conserva únicamente la captura más reciente en el almacenamiento privado de Chrome. Los archivos descargados se guardan en Downloads/Stream2Heart.
 
-Avorythm es gratuito y de código abierto. Las cuotas gratuitas y la disponibilidad de modelos de los servicios externos de IA pueden cambiar. El procesamiento en directo necesita tiempo de red y no garantiza una latencia nula ni una traducción perfecta; verifica el contenido importante. Los contenidos protegidos por DRM y las páginas internas del navegador pueden impedir la captura.
+Stream2Heart es gratuito y de código abierto. Las cuotas gratuitas y la disponibilidad de modelos de los servicios externos de IA pueden cambiar. El procesamiento en directo necesita tiempo de red y no garantiza una latencia nula ni una traducción perfecta; verifica el contenido importante. Los contenidos protegidos por DRM y las páginas internas del navegador pueden impedir la captura.
 
-Fuente: https://github.com/msmahdinejad/avorythm
+Fuente: https://github.com/finedesignz/avorythm
 
-Guía del usuario (inglés): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Guía del usuario (inglés): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Política de privacidad: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Política de privacidad: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Novedades de la versión 1.1.21
 

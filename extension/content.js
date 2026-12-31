@@ -45,7 +45,7 @@
   const grip = shadow.querySelector('.grip');
   const source = shadow.querySelector('.source');
   const translation = shadow.querySelector('.translation');
-  const Track = window.AvorythmCaptionTrack;
+  const Track = window.Stream2HeartCaptionTrack;
   const tracks = {source: new Track(), translated: new Track()};
   let dragged = false;
   let lastPosition = '';

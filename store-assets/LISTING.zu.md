@@ -2,7 +2,7 @@
 
 ## Igama
 
-Avorythm — Ukudabha Bukhoma Nemibhalo Engezansi nge-AI
+Stream2Heart — Ukudabha Bukhoma Nemibhalo Engezansi nge-AI
 
 ## Incazelo emfushane
 
@@ -10,7 +10,7 @@ Ukuhumusha nge-AI kuthebhu oyikhethile: ukudabha bukhoma, imibhalo engezansi nge
 
 ## Incazelo eningiliziwe
 
-Buka izifundo, amavidiyo namafilimu noma ulalele ama-podcast ngolimi lwakho. I-Avorythm isebenzisa i-AI ukuhumusha umsindo wethebhu yesiphequluli oyikhetha ngokucacile. Lalela amazwi ahunyushiwe bukhoma, buka imibhalo engezansi yolimi lokuqala nolimi oluhunyushiwe, noma ugcine umsindo wokuqala ufunde ukuhumusha kuphela.
+Buka izifundo, amavidiyo namafilimu noma ulalele ama-podcast ngolimi lwakho. I-Stream2Heart isebenzisa i-AI ukuhumusha umsindo wethebhu yesiphequluli oyikhetha ngokucacile. Lalela amazwi ahunyushiwe bukhoma, buka imibhalo engezansi yolimi lokuqala nolimi oluhunyushiwe, noma ugcine umsindo wokuqala ufunde ukuhumusha kuphela.
 
 Khetha ukudlala ngokubambezeleka okuncane ekhasini lokuqala noma usebenzise isirekhoda nesidlali esivumelanisiwe. Lapho uqopha ngendlela evumelanisiwe, ukuqopha kuhamba phambili kuyilapho isidlali esizimele singamisa isikhashana, siye engxenyeni oyifunayo futhi sibonise isikrini esigcwele. Ungakuqeda mathupha ukuqopha.
 
@@ -20,19 +20,19 @@ Isandiso sisebenza ngokuzimela, ngaphandle kohlelo lokusebenza lwedeskithophu, i
 
 Ukusetha: faka ukhiye wakho we-Gemini API ovela ku-Google AI Studio kokuthi Izilungiselelo, uvume ngokucacile ukuthumela umsindo wethebhu oyikhethile ku-Google Gemini, ukhethe ulimi bese ucindezela u-Start. Imodi enembile ongayikhetha isebenzisa i-Groq Whisper ukubhala okukhulunywayo, i-Gemini ukuhumusha umbhalo ne-Gemini 3.8 Flash TTS ukukhiqiza inkulumo. Idinga ukhiye we-Groq, imvume yokufinyelela kumsingathi ongayikhetha kanye nemvume ehlukile yokuthumela umsindo.
 
-Ubumfihlo: ukuqopha kuqala kuphela ngemva kokuba uvumile futhi ucindezele u-Start. Umsindo wethebhu oyikhethile nemibhalo ebhalwe ngokukhulunywayo kuthunyelwa ngokuqondile kubahlinzeki be-AI abadingekayo ekucubunguleni okucelile, hhayi kumlondolozi we-Avorythm. Azikho izikhangiso, ukuhlaziywa kokusetshenziswa noma iseva yomlamuli eqhutshwa umthuthukisi.
+Ubumfihlo: ukuqopha kuqala kuphela ngemva kokuba uvumile futhi ucindezele u-Start. Umsindo wethebhu oyikhethile nemibhalo ebhalwe ngokukhulunywayo kuthunyelwa ngokuqondile kubahlinzeki be-AI abadingekayo ekucubunguleni okucelile, hhayi kumlondolozi we-Stream2Heart. Azikho izikhangiso, ukuhlaziywa kokusetshenziswa noma iseva yomlamuli eqhutshwa umthuthukisi.
 
 Okhiye be-API bagcinwa ngesikhathi seseshini kuphela ngokuzenzakalelayo. Ukugcina ukhiye womhlinzeki ngamunye kule divayisi kuyinketho ezimele futhi kuvaliwe ngokuzenzakalelayo. Amakhophi agciniwe awavumelaniswa futhi awabethelwa yisandiso. Ukuvala ukugcinwa kususa ikhophi ekudivayisi; ukususa ukhiye kususa amakhophi asekudivayisini naweseshini.
 
-Ukuqopha okuvamile okukhiqiza amafayela amane kuvaliwe ngokuzenzakalelayo. Imodi evumelanisiwe iqopha endaweni yedivayisi ukuze kudlalwe futhi kuthekeliswe, futhi igcina ukuqopha kwakamuva kuphela endaweni yokugcina eyimfihlo ye-Chrome. Amafayela alandiwe aya ku-Downloads/Avorythm.
+Ukuqopha okuvamile okukhiqiza amafayela amane kuvaliwe ngokuzenzakalelayo. Imodi evumelanisiwe iqopha endaweni yedivayisi ukuze kudlalwe futhi kuthekeliswe, futhi igcina ukuqopha kwakamuva kuphela endaweni yokugcina eyimfihlo ye-Chrome. Amafayela alandiwe aya ku-Downloads/Stream2Heart.
 
-I-Avorythm imahhala futhi ikhodi yayo ivulekile. Izabelo zokusebenzisa mahhala nokutholakala kwamamodeli ezinsizakalo ze-AI zangaphandle kungashintsha. Ukucubungula bukhoma kudinga isikhathi senethiwekhi futhi akuqinisekisi ukungabikho kokubambezeleka noma ukuhumusha okuphelele; qinisekisa okuqukethwe okubalulekile. Imidiya evikelwe nge-DRM namakhasi angaphakathi esiphequluli kungase kuvimbele ukuqopha.
+I-Stream2Heart imahhala futhi ikhodi yayo ivulekile. Izabelo zokusebenzisa mahhala nokutholakala kwamamodeli ezinsizakalo ze-AI zangaphandle kungashintsha. Ukucubungula bukhoma kudinga isikhathi senethiwekhi futhi akuqinisekisi ukungabikho kokubambezeleka noma ukuhumusha okuphelele; qinisekisa okuqukethwe okubalulekile. Imidiya evikelwe nge-DRM namakhasi angaphakathi esiphequluli kungase kuvimbele ukuqopha.
 
-Ikhodi yomthombo: https://github.com/msmahdinejad/avorythm
+Ikhodi yomthombo: https://github.com/finedesignz/avorythm
 
-Umhlahlandlela womsebenzisi (ngesiNgisi): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Umhlahlandlela womsebenzisi (ngesiNgisi): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Inqubomgomo yobumfihlo: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Inqubomgomo yobumfihlo: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Yini entsha ku-1.1.21
 

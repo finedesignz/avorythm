@@ -58,7 +58,7 @@ def test_native_subtitle_window_is_created_lazily() -> None:
     assert api._subtitle_window is None
     assert api.show_subtitles(720, 180) is True
     assert webview.created is not None
-    assert webview.created["title"] == "Avorythm Subtitles"
+    assert webview.created["title"] == "Stream2Heart Subtitles"
     assert webview.created["on_top"] is True
     assert webview.created["frameless"] is True
     assert api._subtitle_window is not None

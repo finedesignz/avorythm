@@ -28,13 +28,13 @@ all.extra = {
   mixerFailed: 'Could not open Volume Mixer.'
 };
 all.manifest = {
-  appName: 'Avorythm — Live Translation',
+  appName: 'Stream2Heart — Live Translation',
   appDescription: 'Translate, dub, and caption a selected tab live with Gemini AI, plus an optional synchronized player.',
-  actionTitle: 'Open Avorythm live translation'
+  actionTitle: 'Open Stream2Heart live translation'
 };
 all.store = {
   short: 'AI dubbing and live captions for the tab you choose, with an optional synchronized player.',
-  introduction: 'Watch videos, courses, or podcasts in your language. Avorythm uses AI to translate audio from the browser tab you explicitly select, with translated speech and source or translated captions.',
+  introduction: 'Watch videos, courses, or podcasts in your language. Stream2Heart uses AI to translate audio from the browser tab you explicitly select, with translated speech and source or translated captions.',
   modes: 'Choose low-latency playback on the original page or a buffered recorder and player with pause, seek, fullscreen, and customized WebM and SRT export. Original audio, dubbed audio, source captions, and translated captions can be controlled independently.',
   setup: 'The extension runs independently, without the desktop app, Python, FFmpeg, localhost, or a virtual audio device. Add your own Google AI Studio Gemini key and confirm audio processing in Settings. Optional precise mode also requires a Groq key, host permission, and separate audio consent. Provider free tiers, availability, and quotas can change.',
   privacy: 'Processing starts only after consent and Start. Selected-tab audio and transcripts go directly to Google Gemini and, in precise mode, Groq for the requested transcription, translation, and voice generation. No advertising, analytics, or maintainer-operated relay server. Keys are session-only by default; remembering each key on this device is optional, not synced, and not encrypted by the extension. Ordinary four-output recording is off by default; synchronized mode records locally for playback and export.',

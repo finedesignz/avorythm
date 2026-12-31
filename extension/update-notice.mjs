@@ -2,7 +2,7 @@
 // Chrome updates extensions on its own; this only surfaces it (badge + popup
 // banner) and lets the user apply a downloaded update at a safe moment. It makes
 // no network request of its own: it relies on Chrome's built-in update check.
-export const CHANGELOG_URL = 'https://github.com/msmahdinejad/avorythm/blob/main/CHANGELOG.md';
+export const CHANGELOG_URL = 'https://github.com/finedesignz/avorythm/blob/main/CHANGELOG.md';
 const WHATS_NEW_TTL_MS = 14 * 24 * 60 * 60 * 1000;
 
 function versionParts(version) {

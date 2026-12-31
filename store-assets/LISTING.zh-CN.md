@@ -4,7 +4,7 @@
 
 ## 名称
 
-Avorythm — AI 实时配音与字幕
+Stream2Heart — AI 实时配音与字幕
 
 ## 简短说明
 
@@ -12,7 +12,7 @@ Avorythm — AI 实时配音与字幕
 
 ## 详细说明
 
-看外语视频、在线课程或听播客时，不必离开当前标签页。Avorythm 可以把所选 Chrome 标签页的音频翻译成你选择的语言：听 AI 配音、看原文和译文字幕，或只保留原声阅读译文。原声、配音、原文字幕和译文字幕四项都能单独开关，音量与字幕卡片也可以按需调整。
+看外语视频、在线课程或听播客时，不必离开当前标签页。Stream2Heart 可以把所选 Chrome 标签页的音频翻译成你选择的语言：听 AI 配音、看原文和译文字幕，或只保留原声阅读译文。原声、配音、原文字幕和译文字幕四项都能单独开关，音量与字幕卡片也可以按需调整。
 
 常用目标语言包括英语、波斯语、阿拉伯语、简体和繁体中文、德语、法语、意大利语、西班牙语、俄语、日语、韩语、土耳其语、葡萄牙语、印地语、乌尔都语等。
 
@@ -27,17 +27,17 @@ Avorythm — AI 实时配音与字幕
 
 如何开始：安装扩展，在设置中填入自己的 Google AI Studio Gemini API 密钥，确认所选标签页的音频可发送到 Google Gemini，选择目标语言，然后点击“开始翻译”。同步播放器还提供可选的精准路径：使用 Groq Whisper 转录、Gemini 翻译，并由 Gemini 3.8 Flash TTS 生成配音；该路径需要单独的 Groq 密钥和音频授权；主机访问权限为可选项。服务提供商的免费额度、可用模型与速率限制可能变化。
 
-隐私说明：只有在你明确授权并点击开始后，所选标签页的音频和文本才会直接发送到处理所需的 AI 服务，不会发送给 Avorythm 开发者。精准路径的短音频片段会直接发送给 Groq Whisper，所得文本再发送给 Google Gemini。扩展没有广告、开发者运营的中转服务器或用户行为分析。API 密钥默认仅保留浏览器会话；可分别选择在此设备上记住 Gemini 或 Groq 密钥。设备副本不会同步，也不由扩展加密。关闭此选项会删除设备副本，清除密钥会同时删除设备与会话副本。
+隐私说明：只有在你明确授权并点击开始后，所选标签页的音频和文本才会直接发送到处理所需的 AI 服务，不会发送给 Stream2Heart 开发者。精准路径的短音频片段会直接发送给 Groq Whisper，所得文本再发送给 Google Gemini。扩展没有广告、开发者运营的中转服务器或用户行为分析。API 密钥默认仅保留浏览器会话；可分别选择在此设备上记住 Gemini 或 Groq 密钥。设备副本不会同步，也不由扩展加密。关闭此选项会删除设备副本，清除密钥会同时删除设备与会话副本。
 
-普通四文件录制默认关闭。同步模式为播放和导出在本地录制，只在 Chrome 的私有存储中保留最近一次录制。主动下载的文件保存在 Downloads/Avorythm。
+普通四文件录制默认关闭。同步模式为播放和导出在本地录制，只在 Chrome 的私有存储中保留最近一次录制。主动下载的文件保存在 Downloads/Stream2Heart。
 
-Avorythm 免费且开源。受 DRM 保护的视频或 Chrome 内部页面可能无法直接录制。实时处理需要网络时间，无法保证零延迟或每句话都准确；请自行核对重要内容。
+Stream2Heart 免费且开源。受 DRM 保护的视频或 Chrome 内部页面可能无法直接录制。实时处理需要网络时间，无法保证零延迟或每句话都准确；请自行核对重要内容。
 
-源代码：https://github.com/msmahdinejad/avorythm
+源代码：https://github.com/finedesignz/avorythm
 
-使用指南：https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.zh-CN.md
+使用指南：https://github.com/finedesignz/avorythm/blob/main/docs/HELP.zh-CN.md
 
-隐私政策：https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+隐私政策：https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 更新内容
 

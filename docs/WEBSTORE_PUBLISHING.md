@@ -1,6 +1,6 @@
 # Publishing to the Chrome Web Store automatically
 
-Pushing a `v*` tag already builds and publishes the GitHub release. With the one-time setup below the same run also uploads `Avorythm-Extension.zip` to the Chrome Web Store and submits it for review, using the [Chrome Web Store API v2](https://developer.chrome.com/docs/webstore/using-api).
+Pushing a `v*` tag already builds and publishes the GitHub release. With the one-time setup below the same run also uploads `Stream2Heart-Extension.zip` to the Chrome Web Store and submits it for review, using the [Chrome Web Store API v2](https://developer.chrome.com/docs/webstore/using-api).
 
 What it automates: upload the package, wait for processing, submit for review. What it cannot: create the item, or edit the description, screenshots and privacy answers — those stay in the [dashboard](https://chrome.google.com/webstore/devconsole/). Google still reviews every submission (usually a few days).
 
@@ -35,9 +35,9 @@ The release workflow builds the installers and the extension ZIP, publishes the 
 
 ```bash
 export CWS_CLIENT_ID=… CWS_CLIENT_SECRET=… CWS_REFRESH_TOKEN=… CWS_PUBLISHER_ID=… CWS_EXTENSION_ID=…
-node scripts/publish-webstore.mjs dist/Avorythm-Extension.zip --dry-run      # checks credentials and version only
-node scripts/publish-webstore.mjs dist/Avorythm-Extension.zip --no-publish   # upload only, review it in the dashboard
-node scripts/publish-webstore.mjs dist/Avorythm-Extension.zip                # upload and submit
+node scripts/publish-webstore.mjs dist/Stream2Heart-Extension.zip --dry-run      # checks credentials and version only
+node scripts/publish-webstore.mjs dist/Stream2Heart-Extension.zip --no-publish   # upload only, review it in the dashboard
+node scripts/publish-webstore.mjs dist/Stream2Heart-Extension.zip                # upload and submit
 ```
 
 The script refuses to upload when the manifest version is not newer than the published one, or when a submission is already pending review (add `--cancel-pending` to replace it). Credentials are only read from the environment and never printed.

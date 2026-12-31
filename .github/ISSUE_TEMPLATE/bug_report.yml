@@ -1,5 +1,5 @@
 name: Bug report
-description: Report reproducible Avorythm behavior
+description: Report reproducible Stream2Heart behavior
 title: "[Bug]: "
 labels: [bug]
 body:
@@ -9,7 +9,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: Avorythm version
+      label: Stream2Heart version
       placeholder: 1.1.0
     validations:
       required: true

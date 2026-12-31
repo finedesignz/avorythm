@@ -8,11 +8,11 @@ $source = if (Test-Path -LiteralPath (Join-Path $installedSource "manifest.json"
     $repositorySource
 }
 if (-not (Test-Path -LiteralPath (Join-Path $source "manifest.json"))) {
-    throw "Avorythm extension files were not found."
+    throw "Stream2Heart extension files were not found."
 }
 
-$destination = [IO.Path]::GetFullPath((Join-Path $env:LOCALAPPDATA "Avorythm\Extension"))
-$expectedRoot = [IO.Path]::GetFullPath((Join-Path $env:LOCALAPPDATA "Avorythm"))
+$destination = [IO.Path]::GetFullPath((Join-Path $env:LOCALAPPDATA "Stream2Heart\Extension"))
+$expectedRoot = [IO.Path]::GetFullPath((Join-Path $env:LOCALAPPDATA "Stream2Heart"))
 if (-not $destination.StartsWith($expectedRoot, [StringComparison]::OrdinalIgnoreCase)) {
     throw "Unsafe extension destination."
 }

@@ -2,7 +2,7 @@
 
 ## Nama
 
-Avorythm — Sulih Suara Langsung & Teks Terjemahan dengan AI
+Stream2Heart — Sulih Suara Langsung & Teks Terjemahan dengan AI
 
 ## Deskripsi singkat
 
@@ -10,7 +10,7 @@ Terjemahan AI untuk tab yang dipilih: sulih suara langsung, teks dwibahasa, dan 
 
 ## Deskripsi lengkap
 
-Tonton kursus, video, dan film atau dengarkan podcast dalam bahasa Anda. Avorythm menggunakan AI untuk menerjemahkan audio dari tab browser yang Anda pilih secara eksplisit. Dengarkan ucapan yang dialihsuarakan secara langsung, lihat teks sumber dan terjemahan, atau pertahankan audio asli dan baca terjemahannya saja.
+Tonton kursus, video, dan film atau dengarkan podcast dalam bahasa Anda. Stream2Heart menggunakan AI untuk menerjemahkan audio dari tab browser yang Anda pilih secara eksplisit. Dengarkan ucapan yang dialihsuarakan secara langsung, lihat teks sumber dan terjemahan, atau pertahankan audio asli dan baca terjemahannya saja.
 
 Pilih pemutaran latensi rendah di halaman asli atau perekam dan pemutar tersinkronisasi. Perekaman tersinkronisasi berjalan mendahului pemutaran, sementara pemutar independen dapat dijeda, dipindahkan posisinya, dan ditampilkan dalam layar penuh. Perekaman dapat diakhiri secara manual.
 
@@ -20,19 +20,19 @@ Ekstensi ini bekerja secara mandiri tanpa aplikasi desktop, Python, FFmpeg, loca
 
 Penyiapan: masukkan kunci API Gemini Anda sendiri dari Google AI Studio di Setelan, berikan persetujuan secara eksplisit untuk mengirim audio dari tab yang dipilih ke Google Gemini, pilih bahasa, lalu tekan Mulai. Mode presisi opsional menggunakan Groq Whisper untuk transkripsi, Gemini untuk terjemahan teks, dan Gemini 3.8 Flash TTS untuk ucapan. Mode ini memerlukan kunci Groq, izin host opsional, dan persetujuan audio terpisah.
 
-Privasi: perekaman hanya dimulai setelah persetujuan dan tombol Mulai diberikan. Audio dan transkrip dari tab yang dipilih dikirim langsung ke penyedia AI yang diperlukan untuk pemrosesan yang diminta, bukan kepada pengelola Avorythm. Tidak ada iklan, analitik, atau server relai yang dioperasikan pengembang.
+Privasi: perekaman hanya dimulai setelah persetujuan dan tombol Mulai diberikan. Audio dan transkrip dari tab yang dipilih dikirim langsung ke penyedia AI yang diperlukan untuk pemrosesan yang diminta, bukan kepada pengelola Stream2Heart. Tidak ada iklan, analitik, atau server relai yang dioperasikan pengembang.
 
 Secara default, kunci API hanya berlaku selama sesi. Menyimpan kunci masing-masing penyedia di perangkat ini bersifat opsional dan secara default dinonaktifkan. Salinan yang disimpan tidak disinkronkan dan tidak dienkripsi oleh ekstensi. Menonaktifkan penyimpanan akan menghapus salinan di perangkat; menghapus kunci akan menghapus salinan di perangkat dan selama sesi.
 
-Perekaman empat keluaran biasa secara default dinonaktifkan. Mode tersinkronisasi merekam secara lokal untuk pemutaran dan ekspor, serta hanya menyimpan hasil perekaman terbaru di penyimpanan privat Chrome. File yang diunduh disimpan di Downloads/Avorythm.
+Perekaman empat keluaran biasa secara default dinonaktifkan. Mode tersinkronisasi merekam secara lokal untuk pemutaran dan ekspor, serta hanya menyimpan hasil perekaman terbaru di penyimpanan privat Chrome. File yang diunduh disimpan di Downloads/Stream2Heart.
 
-Avorythm gratis dan bersumber terbuka. Kuota gratis dan ketersediaan model dari layanan AI eksternal dapat berubah. Pemrosesan langsung memerlukan waktu jaringan dan tidak menjamin latensi nol atau terjemahan yang sempurna; periksa kembali konten penting. Media yang dilindungi DRM dan halaman internal browser mungkin mencegah perekaman.
+Stream2Heart gratis dan bersumber terbuka. Kuota gratis dan ketersediaan model dari layanan AI eksternal dapat berubah. Pemrosesan langsung memerlukan waktu jaringan dan tidak menjamin latensi nol atau terjemahan yang sempurna; periksa kembali konten penting. Media yang dilindungi DRM dan halaman internal browser mungkin mencegah perekaman.
 
-Sumber: https://github.com/msmahdinejad/avorythm
+Sumber: https://github.com/finedesignz/avorythm
 
-Panduan pengguna (English): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Panduan pengguna (English): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Kebijakan privasi: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Kebijakan privasi: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Yang baru di 1.1.21
 

@@ -2,7 +2,7 @@
 // Upload an extension ZIP to the Chrome Web Store and submit it for review using
 // the Chrome Web Store API v2. No dependencies; Node 22+.
 //
-//   node scripts/publish-webstore.mjs dist/Avorythm-Extension.zip [--dry-run] [--no-publish] [--cancel-pending]
+//   node scripts/publish-webstore.mjs dist/Stream2Heart-Extension.zip [--dry-run] [--no-publish] [--cancel-pending]
 //
 // Required environment (store them as GitHub Actions secrets, never in the repo):
 //   CWS_CLIENT_ID, CWS_CLIENT_SECRET, CWS_REFRESH_TOKEN, CWS_PUBLISHER_ID, CWS_EXTENSION_ID

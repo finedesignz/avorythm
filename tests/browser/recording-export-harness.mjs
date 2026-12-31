@@ -32,7 +32,7 @@ async function sourceVideo(duration = 1.5) {
     context.fillRect(0, 0, canvas.width, canvas.height);
     context.fillStyle = 'white';
     context.font = '42px sans-serif';
-    context.fillText(`Avorythm ${frame}`, 38, 78);
+    context.fillText(`Stream2Heart ${frame}`, 38, 78);
     videoTrack.requestFrame?.();
   };
   drawFrame();

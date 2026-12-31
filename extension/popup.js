@@ -1,4 +1,4 @@
-import {groqReadinessError, normalizeSettings, outputMix, usesGroqAudio} from './core.mjs';
+import {applyEngine, groqReadinessError, normalizeSettings, outputMix, usesGroqAudio} from './core.mjs';
 
 const $ = (selector) => document.querySelector(selector);
 const CONSENT_VERSION = 1;
@@ -17,7 +17,7 @@ const copy = {
     yourOutput: 'خروجی انتخاب‌شده', edit: 'ویرایش', selectedCount: (count) => `${count} مورد فعال`, noOutput: 'هیچ خروجی‌ای فعال نیست',
     originalAudio: 'صدای اصلی', dubbedAudio: 'صدای دوبله', sourceSubtitles: 'زیرنویس اصلی', translatedSubtitles: 'زیرنویس ترجمه',
     source: 'گفتار اصلی', translated: 'ترجمهٔ زنده', waiting: 'منتظر صدا…', waitingTranslation: 'ترجمه اینجا نمایش داده می‌شود…',
-    downloadReady: 'چهار فایل در Downloads ذخیره شدند.', privacyGoogle: 'پس از زدن «شروع»، صدای تب انتخاب‌شده فقط به Google Gemini فرستاده می‌شود.', privacyPrecise: 'در حالت دقیق، بازه‌های کوتاه صدای تب مستقیماً به Groq Whisper می‌روند؛ سپس متن برای ترجمه و ساخت صدا به Google Gemini فرستاده می‌شود.', help:'راهنما ↗', project: 'پروژه ↗',
+    downloadReady: 'چهار فایل در Downloads ذخیره شدند.', privacyLocal: 'صدا روی همین رایانه پردازش می‌شود و به انگلیسی ترجمه می‌شود.', local_helper_unreachable: 'برنامهٔ کمکی Stream2Heart را روی این رایانه اجرا کن.', local_engine_failed: 'موتور محلی خطا داد.', privacyGoogle: 'پس از زدن «شروع»، صدای تب انتخاب‌شده فقط به Google Gemini فرستاده می‌شود.', privacyPrecise: 'در حالت دقیق، بازه‌های کوتاه صدای تب مستقیماً به Groq Whisper می‌روند؛ سپس متن برای ترجمه و ساخت صدا به Google Gemini فرستاده می‌شود.', help:'راهنما ↗', project: 'پروژه ↗',
     api_key_missing: 'کلید Gemini را در تنظیمات وارد کن.', api_key_invalid: 'کلید Gemini معتبر نیست.', consent_required: 'اجازهٔ پردازش صدا را در تنظیمات تأیید کن.',
     gemini_socket_failed: 'اتصال مستقیم به Gemini برقرار نشد؛ پروکسی مرورگر را بررسی کن.', gemini_socket_closed: 'اتصال Gemini بسته شد.', gemini_socket_timeout: 'پاسخی از Gemini دریافت نشد.', gemini_token_failed: 'Google توکن کوتاه‌عمر صادر نکرد؛ کلید و اتصال را بررسی کن.', gemini_quota_exceeded: 'سهمیهٔ Gemini تمام شده است؛ کمی بعد دوباره امتحان کن.', groq_key_missing:'برای زمان‌بندی Whisper، کلید Groq را در تنظیمات وارد کن.', groq_consent_required:'برای حالت دقیق، اجازهٔ ارسال بازه‌های کوتاه صدا به Groq Whisper را در تنظیمات تأیید کن.', groq_permission_missing:'برای حالت دقیق، در تنظیمات دسترسی Chrome به Groq را فعال کن.', groq_auth_failed:'کلید Groq معتبر نیست.', groq_access_forbidden:'Chrome به Groq دسترسی ندارد؛ api.groq.com را از پروکسی سیستم یا مرورگر عبور بده.', groq_connection_failed:'اتصال Chrome به Groq برقرار نشد؛ پروکسی را بررسی کن.', groq_quota_exceeded:'سهمیهٔ Groq فعلاً تمام شده است.', capture_store_write_failed:'ذخیرهٔ محلی ضبط متوقف شد؛ فضای دیسک و دسترسی ذخیره‌سازی را بررسی کن.',
     active_tab_missing: 'تب فعالی پیدا نشد.', capture_failed: 'دریافت صدا از این تب ممکن نشد.', source_resume_failed:'ویدیوی تب منبع خودکار پخش نشد؛ پخش را یک‌بار دستی شروع کن و دوباره امتحان کن.', synchronized_player_unavailable: 'این تب امکان ساخت پلیر هماهنگ را نمی‌دهد؛ حالت داخل صفحه را انتخاب کن.', synchronized_player_failed: 'بافر ویدئو ساخته نشد؛ حالت داخل صفحه را امتحان کن.', downloads_permission_missing: 'برای ذخیرهٔ چهار خروجی، دسترسی Downloads لازم است.'
@@ -31,7 +31,7 @@ const copy = {
     yourOutput: 'Selected output', edit: 'Edit', selectedCount: (count) => `${count} enabled`, noOutput: 'No output is enabled',
     originalAudio: 'Original audio', dubbedAudio: 'Dubbed audio', sourceSubtitles: 'Source subtitles', translatedSubtitles: 'Translated subtitles',
     source: 'Source speech', translated: 'Live translation', waiting: 'Waiting for audio…', waitingTranslation: 'Translation appears here…',
-    downloadReady: 'Four files were saved to Downloads.', privacyGoogle: 'After you press Start, selected-tab audio goes only to Google Gemini.', privacyPrecise: 'In precise mode, short selected-tab audio windows go directly to Groq Whisper; transcript text then goes to Google Gemini for translation and voice generation.', help:'Guide ↗', project: 'Project ↗',
+    downloadReady: 'Four files were saved to Downloads.', privacyLocal: 'Audio is translated into English on this computer and is not sent anywhere.', local_helper_unreachable: 'Start the Stream2Heart helper on this computer, then try again.', local_engine_failed: 'The local helper could not process the audio.', privacyGoogle: 'After you press Start, selected-tab audio goes only to Google Gemini.', privacyPrecise: 'In precise mode, short selected-tab audio windows go directly to Groq Whisper; transcript text then goes to Google Gemini for translation and voice generation.', help:'Guide ↗', project: 'Project ↗',
     api_key_missing: 'Add your Gemini key in Settings.', api_key_invalid: 'The Gemini key is invalid.', consent_required: 'Confirm audio processing in Settings.',
     gemini_socket_failed: 'Could not connect to Gemini; check the browser proxy.', gemini_socket_closed: 'The Gemini connection closed.', gemini_socket_timeout: 'Gemini did not respond in time.', gemini_token_failed: 'Google could not issue a short-lived token; check the key and connection.', gemini_quota_exceeded: 'The Gemini quota is exhausted; try again shortly.', groq_key_missing:'Add a Groq key in Settings to use Whisper timing.', groq_consent_required:'Confirm permission for short audio windows to go to Groq Whisper in Settings.', groq_permission_missing:'Allow Chrome access to Groq in Settings to use precise mode.', groq_auth_failed:'The Groq key is invalid.', groq_access_forbidden:'Chrome cannot reach Groq; route api.groq.com through the browser or system proxy.', groq_connection_failed:'Chrome could not connect to Groq; check the proxy.', groq_quota_exceeded:'The Groq quota is temporarily exhausted.', capture_store_write_failed:'Local capture storage stopped; check available disk space and storage access.',
     active_tab_missing: 'No active tab was found.', capture_failed: 'Could not capture audio from this tab.', source_resume_failed:'The source video could not resume automatically. Play it once, then try again.', synchronized_player_unavailable: 'This tab cannot provide synchronized video; use on-page mode.', synchronized_player_failed: 'The video buffer could not start; try on-page mode.', downloads_permission_missing: 'Downloads access is required to save four outputs.'
@@ -45,7 +45,7 @@ const copy = {
     yourOutput: '已选输出', edit: '编辑', selectedCount: (count) => `${count} 项已启用`, noOutput: '未启用任何输出',
     originalAudio: '原始音频', dubbedAudio: '配音', sourceSubtitles: '原文字幕', translatedSubtitles: '译文字幕',
     source: '原话', translated: '实时翻译', waiting: '等待音频…', waitingTranslation: '翻译内容显示于此…',
-    downloadReady: '四个文件已保存到下载目录。', privacyGoogle: '按下"开始"后,所选标签页的音频只会发送到 Google Gemini。', privacyPrecise: '在精准模式下,所选标签页的短音频片段会直接发送到 Groq Whisper;随后文本会发送到 Google Gemini 进行翻译和配音。', help:'指南 ↗', project: '项目 ↗',
+    downloadReady: '四个文件已保存到下载目录。', privacyLocal: '音频在本机翻译为英语,不会发送到任何地方。', local_helper_unreachable: '请先在本机启动 Stream2Heart 辅助程序,然后重试。', local_engine_failed: '本地辅助程序无法处理音频。', privacyGoogle: '按下"开始"后,所选标签页的音频只会发送到 Google Gemini。', privacyPrecise: '在精准模式下,所选标签页的短音频片段会直接发送到 Groq Whisper;随后文本会发送到 Google Gemini 进行翻译和配音。', help:'指南 ↗', project: '项目 ↗',
     api_key_missing: '请在设置中填入 Gemini 密钥。', api_key_invalid: 'Gemini 密钥无效。', consent_required: '请在设置中确认音频处理授权。',
     gemini_socket_failed: '无法连接到 Gemini;请检查浏览器代理。', gemini_socket_closed: 'Gemini 连接已关闭。', gemini_socket_timeout: 'Gemini 未在规定时间内响应。', gemini_token_failed: 'Google 无法签发短期令牌;请检查密钥和网络。', gemini_quota_exceeded: 'Gemini 配额已耗尽;请稍后再试。', groq_key_missing:'请在设置中填入 Groq 密钥以使用 Whisper 计时。', groq_consent_required:'请在设置中确认允许将短音频片段发送到 Groq Whisper。', groq_permission_missing:'请在设置中允许 Chrome 访问 Groq 以使用精准模式。', groq_auth_failed:'Groq 密钥无效。', groq_access_forbidden:'Chrome 无法访问 Groq;请让 api.groq.com 通过浏览器或系统代理。', groq_connection_failed:'Chrome 无法连接到 Groq;请检查代理。', groq_quota_exceeded:'Groq 配额暂时已耗尽。', capture_store_write_failed:'本地录制存储已停止;请检查可用磁盘空间和存储权限。',
     active_tab_missing: '未找到活动标签页。', capture_failed: '无法从此标签页捕获音频。', source_resume_failed:'源视频无法自动恢复播放。请手动播放一次后重试。', synchronized_player_unavailable: '此标签页无法提供同步视频;请使用页面内模式。', synchronized_player_failed: '视频缓冲无法启动;请尝试页面内模式。', downloads_permission_missing: '保存四路输出需要下载权限。'
@@ -67,7 +67,7 @@ function translate() {
   document.querySelectorAll('[data-i18n]').forEach((node) => { node.textContent = t(node.dataset.i18n); });
   document.querySelectorAll('[data-i18n-aria]').forEach((node) => { node.setAttribute('aria-label', t(node.dataset.i18nAria)); });
   $('#localeToggle').value = locale;
-  $('#helpLink').href = `https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP${locale === 'fa' ? '.fa' : locale === 'zh-Hans' ? '.zh-CN' : ''}.md`;
+  $('#helpLink').href = `https://github.com/finedesignz/avorythm/blob/main/docs/HELP${locale === 'fa' ? '.fa' : locale === 'zh-Hans' ? '.zh-CN' : ''}.md`;
 }
 
 function languageName(code) {
@@ -85,13 +85,13 @@ function fillLanguages() {
     const option = document.createElement('option');
     option.value = code;
     option.textContent = languageName(code);
-    option.selected = code === settings.targetLanguage;
+    option.selected = code === applyEngine(settings).targetLanguage;
     return option;
   }));
 }
 
 function outputItems() {
-  const mix = outputMix(settings, settings.playbackMode);
+  const mix = outputMix(settings, applyEngine(settings).playbackMode);
   return [
     ['originalAudioEnabled', 'originalAudio'],
     ['dubAudioEnabled', 'dubbedAudio'],
@@ -101,6 +101,7 @@ function outputItems() {
 }
 
 function setupError() {
+  if (settings.engine === 'local') return '';
   if (!bootstrap?.api_key_set) return 'api_key_missing';
   if (settings.consentVersion !== CONSENT_VERSION) return 'consent_required';
   return groqReadinessError(settings, bootstrap);
@@ -109,8 +110,8 @@ function setupError() {
 function renderSettings() {
   translate();
   fillLanguages();
-  document.querySelector(`input[name="playbackMode"][value="${settings.playbackMode}"]`).checked = true;
-  $('#actionHint').textContent = t(settings.playbackMode === 'synchronized' ? 'syncHint' : 'startHint');
+  document.querySelector(`input[name="playbackMode"][value="${applyEngine(settings).playbackMode}"]`).checked = true;
+  $('#actionHint').textContent = t(applyEngine(settings).playbackMode === 'synchronized' ? 'syncHint' : 'startHint');
   const items = outputItems();
   $('#outputCount').textContent = t('selectedCount')(items.length);
   $('#outputChips').replaceChildren(...(items.length ? items.map(([, key]) => {
@@ -123,9 +124,13 @@ function renderSettings() {
   $('#setupNotice').hidden = !readinessError;
   $('#setupMessage').textContent = readinessError ? t(readinessError) : t('setupMessage');
   $('#toggleButton').disabled = Boolean(readinessError);
-  $('#privacyText').textContent = t(usesGroqAudio(settings) ? 'privacyPrecise' : 'privacyGoogle');
+  const local = settings.engine === 'local';
+  $('#privacyText').textContent = t(local ? 'privacyLocal' : usesGroqAudio(settings) ? 'privacyPrecise' : 'privacyGoogle');
+  // The local helper speaks English and plays on the page, so these choices are fixed.
+  $('#targetLanguage').disabled = local;
+  document.querySelectorAll('input[name="playbackMode"]').forEach((input) => { input.disabled = local; });
   renderUpdate();
-  $('#languageBadge').textContent = `AUTO → ${settings.targetLanguage.toUpperCase()}`;
+  $('#languageBadge').textContent = `AUTO → ${applyEngine(settings).targetLanguage.toUpperCase()}`;
 }
 
 async function saveSettings() {
@@ -173,11 +178,12 @@ function renderState(state) {
   $('#toggleButton').classList.toggle('stopping', active);
   $('#toggleButton .action-icon').textContent = active ? '■' : '▶';
   $('#toggleButton b').textContent = t(active ? 'stop' : 'start');
-  $('#actionHint').textContent = t(active ? 'stopHint' : settings.playbackMode === 'synchronized' ? 'syncHint' : 'startHint');
+  $('#actionHint').textContent = t(active ? 'stopHint' : applyEngine(settings).playbackMode === 'synchronized' ? 'syncHint' : 'startHint');
   $('#toggleButton').disabled = !active && Boolean(setupError());
-  $('#targetLanguage').disabled = active;
-  document.querySelectorAll('input[name="playbackMode"]').forEach((input) => { input.disabled = active; });
-  $('#languageBadge').textContent = `${(state.sourceLanguage || 'AUTO').toUpperCase()} → ${settings.targetLanguage.toUpperCase()}`;
+  const fixed = active || settings.engine === 'local';
+  $('#targetLanguage').disabled = fixed;
+  document.querySelectorAll('input[name="playbackMode"]').forEach((input) => { input.disabled = fixed; });
+  $('#languageBadge').textContent = `${(state.sourceLanguage || 'AUTO').toUpperCase()} → ${applyEngine(settings).targetLanguage.toUpperCase()}`;
   $('#downloadReady').hidden = !state.recordingReady;
   showError(state.error || '');
   if (updateInfo) {

@@ -1,16 +1,16 @@
-# Avorythm 使用指南
+# Stream2Heart 使用指南
 
-[English](HELP.md) · [فارسی](HELP.fa.md) · [安装扩展](https://chromewebstore.google.com/detail/avorythm-live-translation/kbdbbedijheicmmnmoidamdaodjbhjje) · [隐私政策](../PRIVACY.md)
+[English](HELP.md) · [فارسی](HELP.fa.md) · [安装扩展](https://github.com/finedesignz/avorythm) · [隐私政策](../PRIVACY.md)
 
-Avorythm 有两个独立产品：浏览器扩展翻译所选 Chrome 或 Edge 标签页，不需要安装桌面应用、Python、FFmpeg 或虚拟声卡；桌面应用处理其他程序的声音及上传文件。扩展界面提供简体中文；桌面应用目前提供英文和波斯文界面。
+Stream2Heart 有两个独立产品：浏览器扩展翻译所选 Chrome 或 Edge 标签页，不需要安装桌面应用、Python、FFmpeg 或虚拟声卡；桌面应用处理其他程序的声音及上传文件。扩展界面提供简体中文；桌面应用目前提供英文和波斯文界面。
 
 两种产品共享同一套目标语言目录：英语、波斯语、阿拉伯语、简体和繁体中文、德语、法语、意大利语、西班牙语、俄语、日语、韩语、土耳其语、巴西和葡萄牙葡萄牙语、荷兰语、波兰语、乌克兰语、印地语、乌尔都语、希伯来语、印度尼西亚语、马来语、越南语和泰语；目录还包含孟加拉语、保加利亚语、捷克语、丹麦语、芬兰语、希腊语、匈牙利语、罗马尼亚语和瑞典语等更多语言。常用语言会优先显示。
 
 ## 1. 桌面应用
 
-![Avorythm 桌面应用英文界面](images/app-en.png)
+![Stream2Heart 桌面应用英文界面](images/app-en.png)
 
-从 [Releases](https://github.com/msmahdinejad/avorythm/releases) 下载适合系统的安装包。Windows 安装包已包含 FFmpeg。启动后在高级设置中保存 Gemini API 密钥；处理上传文件还需要 Groq API 密钥。若当前网络无法直连 Google，可在应用内设置代理，例如 `http://127.0.0.1:10808`。这项设置只影响桌面应用的 API 请求，不改变 Chrome 的代理路由。密钥保存在操作系统的凭据库中。
+从 [Releases](https://github.com/finedesignz/avorythm/releases) 下载适合系统的安装包。Windows 安装包已包含 FFmpeg。启动后在高级设置中保存 Gemini API 密钥；处理上传文件还需要 Groq API 密钥。若当前网络无法直连 Google，可在应用内设置代理，例如 `http://127.0.0.1:10808`。这项设置只影响桌面应用的 API 请求，不改变 Chrome 的代理路由。密钥保存在操作系统的凭据库中。
 
 ### 翻译其他程序的实时声音
 
@@ -20,8 +20,8 @@ Avorythm 有两个独立产品：浏览器扩展翻译所选 Chrome 或 Edge 标
 
 1. 让来源程序先播放声音，使它出现在 **设置 → 系统 → 声音 → 音量混合器** 中。
 2. 将来源程序的输出设为 **Speakers (AMM Virtual Audio Device)**。
-3. 将 Avorythm 的音频输入设为 **Microphone (AMM Virtual Audio Device) [Loopback]**，监听输出设为真实耳机或音箱。
-4. 选择目标语言、原声／配音／字幕组合，然后点击 **Start translation**。不要把 Avorythm 的监听输出再次送入虚拟声卡，以免产生回声。
+3. 将 Stream2Heart 的音频输入设为 **Microphone (AMM Virtual Audio Device) [Loopback]**，监听输出设为真实耳机或音箱。
+4. 选择目标语言、原声／配音／字幕组合，然后点击 **Start translation**。不要把 Stream2Heart 的监听输出再次送入虚拟声卡，以免产生回声。
 
 macOS 可以选择 BlackHole 一类的回环设备；Linux 可选择对应的 PipeWire／PulseAudio monitor 输入。
 
@@ -29,7 +29,7 @@ macOS 可以选择 BlackHole 一类的回环设备；Linux 可选择对应的 Pi
 
 在 **File Studio** 上传文件，选择目标语言、配音声音及处理模式，等待转录、翻译、配音和对齐完成。随后可用内置播放器查看，或分别下载 `original.wav`、`dubbed.wav`、`source.srt`、`translated.srt`。文件保存在本机；提取的音频片段交给 Groq Whisper 转录，文本交给 Gemini 翻译，译文通过 Gemini Live 生成语音。
 
-原声、配音、原文字幕和译文字幕可以独立开关；悬浮字幕窗口也能拖动、缩放和调整字号。若没有实时输入，先检查来源程序输出与 Avorythm 回环输入是否匹配。彻底退出应用请使用顶部的 **Quit app**。
+原声、配音、原文字幕和译文字幕可以独立开关；悬浮字幕窗口也能拖动、缩放和调整字号。若没有实时输入，先检查来源程序输出与 Stream2Heart 回环输入是否匹配。彻底退出应用请使用顶部的 **Quit app**。
 
 ## 2. 浏览器扩展
 
@@ -37,7 +37,7 @@ macOS 可以选择 BlackHole 一类的回环设备；Linux 可选择对应的 Pi
 
 ![简体中文扩展弹出页](images/extension/popup-zh-CN.png)
 
-1. 从 [Chrome 网上应用店](https://chromewebstore.google.com/detail/avorythm-live-translation/kbdbbedijheicmmnmoidamdaodjbhjje) 安装并固定扩展图标。若使用 GitHub 发布包，请解压 `Avorythm-Extension.zip`，在 `chrome://extensions` 开启开发者模式，然后选择“加载已解压的扩展程序”。
+1. 安装并固定扩展图标：解压 `Stream2Heart-Extension.zip`，在 `chrome://extensions` 开启开发者模式，然后选择“加载已解压的扩展程序”。
 2. 打开扩展，进入“设置”，填入自己的 Google AI Studio Gemini API 密钥。密钥默认仅保留当前浏览器会话，完全退出后会清除。Gemini 和 Groq 可分别开启“在此设备上记住密钥”；该副本仅保存在此浏览器配置文件中，不会同步，也不由扩展加密。共用设备请勿开启。关闭选项会删除设备副本并保留当前会话；清除密钥会删除两份副本。恢复默认设置也会删除设备副本。
 3. 在“授权与隐私”中勾选“我允许将所选标签页的音频发送到 Google Gemini”。这是开始翻译前必须完成的步骤；音频只在你点击“开始翻译”后发送。
 4. 选择目标语言以及播放方式。Google AI Studio 的免费额度和模型可用性可能变化；免费使用不等于无限量使用。
@@ -67,7 +67,7 @@ macOS 可以选择 BlackHole 一类的回环设备；Linux 可选择对应的 Pi
 
 在同步播放器中，可以暂停、拖动进度条、跳到最新录制位置或全屏播放。媒体结束时录制会自动完成，也可以点击“结束录制”。导出前可调整四路输出的组合；“构建并下载定制视频”会按所选混音生成 WebM，并将启用的字幕另存为 SRT。浏览器需要回放本地录制来构建成品，因此导出耗时可能接近录制时长，页面会显示进度与预计剩余时间。
 
-只有最近一次同步录制临时保存在 Chrome 的私有本地存储中，开始下一次录制会替换它。你主动下载的文件保存在 `Downloads/Avorythm`，不会被扩展自动删除。普通四文件保存默认关闭；启用后可得到 `original.wav`、`dubbed.wav`、`source.srt` 和 `translated.srt`。
+只有最近一次同步录制临时保存在 Chrome 的私有本地存储中，开始下一次录制会替换它。你主动下载的文件保存在 `Downloads/Stream2Heart`，不会被扩展自动删除。普通四文件保存默认关闭；启用后可得到 `original.wav`、`dubbed.wav`、`source.srt` 和 `translated.srt`。
 
 ### 只看字幕
 

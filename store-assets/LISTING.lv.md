@@ -2,7 +2,7 @@
 
 ## Nosaukums
 
-Avorythm — AI tiešā dublēšana un subtitri
+Stream2Heart — AI tiešā dublēšana un subtitri
 
 ## Īss apraksts
 
@@ -10,7 +10,7 @@ AI tulkošana atlasītajai cilnei: tiešā dublēšana, divvalodu subtitri un si
 
 ## Detalizēts apraksts
 
-Skatieties kursus, videoklipus un filmas vai klausieties aplādes savā valodā. Avorythm izmanto AI, lai tulkotu audio no pārlūka cilnes, kuru esat skaidri atlasījis. Klausieties tiešraidē dublētu runu, skatiet avota un tulkotos subtitrus vai saglabājiet oriģinālo audio un lasiet tikai tulkojumu.
+Skatieties kursus, videoklipus un filmas vai klausieties aplādes savā valodā. Stream2Heart izmanto AI, lai tulkotu audio no pārlūka cilnes, kuru esat skaidri atlasījis. Klausieties tiešraidē dublētu runu, skatiet avota un tulkotos subtitrus vai saglabājiet oriģinālo audio un lasiet tikai tulkojumu.
 
 Izvēlieties zema latentuma atskaņošanu sākotnējā lapā vai sinhronizētajā ierakstītājā un atskaņotājā. Sinhronizētā tveršana notiek ar nobīdi uz priekšu, bet neatkarīgajā atskaņotājā var apturēt atskaņošanu, pārvietoties pa ierakstu un izmantot pilnekrāna režīmu. Ierakstīšanu var pabeigt manuāli.
 
@@ -20,19 +20,19 @@ Paplašinājums darbojas neatkarīgi, bez darbvirsmas lietotnes, Python, FFmpeg,
 
 Iestatīšana: sadaļā Settings ievadiet savu Gemini API atslēgu no Google AI Studio, skaidri piekrītiet atlasītās cilnes audio nosūtīšanai uz Google Gemini, izvēlieties valodu un nospiediet Start. Papildu precīzajā režīmā transkripcijai tiek izmantots Groq Whisper, teksta tulkošanai — Gemini, bet runai — Gemini 3.8 Flash TTS. Tam nepieciešama Groq atslēga, pēc izvēles piešķirama resursdatora atļauja un atsevišķa piekrišana audio apstrādei.
 
-Privātums: tveršana sākas tikai pēc piekrišanas un pogas Start nospiešanas. Atlasītās cilnes audio un transkripti tiek nosūtīti tieši tiem AI pakalpojumu sniedzējiem, kas nepieciešami pieprasītajai apstrādei, un nekad netiek nosūtīti Avorythm uzturētājam. Nav reklāmu, analītikas vai izstrādātāja pārvaldīta starpniekservera.
+Privātums: tveršana sākas tikai pēc piekrišanas un pogas Start nospiešanas. Atlasītās cilnes audio un transkripti tiek nosūtīti tieši tiem AI pakalpojumu sniedzējiem, kas nepieciešami pieprasītajai apstrādei, un nekad netiek nosūtīti Stream2Heart uzturētājam. Nav reklāmu, analītikas vai izstrādātāja pārvaldīta starpniekservera.
 
 Pēc noklusējuma API atslēgas tiek izmantotas tikai sesijas laikā. Katras pakalpojumu sniedzēja atslēgas saglabāšana šajā ierīcē ir neatkarīgi izvēlama un pēc noklusējuma izslēgta. Saglabātās kopijas paplašinājums nesinhronizē un nešifrē. Saglabāšanas atspējošana dzēš ierīcē esošo kopiju; atslēgas notīrīšana dzēš gan ierīces, gan sesijas kopiju.
 
-Parastā četru izvadu ierakstīšana pēc noklusējuma ir izslēgta. Sinhronizētais režīms ieraksta lokāli atskaņošanai un eksportēšanai un Chrome privātajā krātuvē saglabā tikai jaunāko tverto ierakstu. Lejupielādētie faili tiek saglabāti mapē Downloads/Avorythm.
+Parastā četru izvadu ierakstīšana pēc noklusējuma ir izslēgta. Sinhronizētais režīms ieraksta lokāli atskaņošanai un eksportēšanai un Chrome privātajā krātuvē saglabā tikai jaunāko tverto ierakstu. Lejupielādētie faili tiek saglabāti mapē Downloads/Stream2Heart.
 
-Avorythm ir bezmaksas atvērtā pirmkoda programmatūra. Ārējo AI pakalpojumu bezmaksas limiti un modeļu pieejamība var mainīties. Tiešraides apstrādei nepieciešams tīkla savienojuma laiks, un tā negarantē nulles latentumu vai nevainojamu tulkojumu; svarīgu saturu pārbaudiet. DRM aizsargāti multivides materiāli un iekšējās pārlūka lapas var novērst tveršanu.
+Stream2Heart ir bezmaksas atvērtā pirmkoda programmatūra. Ārējo AI pakalpojumu bezmaksas limiti un modeļu pieejamība var mainīties. Tiešraides apstrādei nepieciešams tīkla savienojuma laiks, un tā negarantē nulles latentumu vai nevainojamu tulkojumu; svarīgu saturu pārbaudiet. DRM aizsargāti multivides materiāli un iekšējās pārlūka lapas var novērst tveršanu.
 
-Avots: https://github.com/msmahdinejad/avorythm
+Avots: https://github.com/finedesignz/avorythm
 
-Lietotāja rokasgrāmata (angļu valodā): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Lietotāja rokasgrāmata (angļu valodā): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Privātuma politika: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Privātuma politika: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Kas jauns versijā 1.1.21
 

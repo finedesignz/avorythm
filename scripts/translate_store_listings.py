@@ -20,12 +20,12 @@ ROOT = Path(__file__).resolve().parents[1]
 URL = "http://127.0.0.1:2455/v1/responses"
 SOURCE = {
     "headings": ["Name", "Short description", "Detailed description", "What's new in 1.1.21"],
-    "name": "Avorythm — AI Live Dubbing & Subtitles",
+    "name": "Stream2Heart — AI Live Dubbing & Subtitles",
     "short": "AI translation for your selected tab: live dubbing, bilingual captions "
     "and a synchronized player.",
     "paragraphs": [
         "Watch courses, videos and films or listen to podcasts in your language. "
-        "Avorythm uses AI to translate audio from the browser tab you explicitly select. "
+        "Stream2Heart uses AI to translate audio from the browser tab you explicitly select. "
         "Hear live dubbed speech, view source and translated captions, or keep the original "
         "audio and read only the translation.",
         "Choose low-latency playback on the original page or the synchronized recorder and "
@@ -45,15 +45,16 @@ SOURCE = {
         "permission and separate audio consent.",
         "Privacy: capture begins only after consent and Start. Selected-tab audio and "
         "transcripts go directly to the AI providers needed for the requested processing, "
-        "never to the Avorythm maintainer. No ads, analytics or developer-operated relay server.",
+        "never to the Stream2Heart maintainer. No ads, analytics or developer-operated "
+        "relay server.",
         "API keys are session-only by default. Remembering each provider key on this device "
         "is independently optional and off by default. Stored copies are NOT synced and NOT "
         "encrypted by the extension. Disabling remembering deletes the device copy; clearing "
         "a key deletes both device and session copies.",
         "Ordinary four-output recording is off by default. Synchronized mode records locally "
         "for playback and export and keeps only the latest capture in Chrome's private "
-        "storage. Downloaded files go to Downloads/Avorythm.",
-        "Avorythm is free and open source. Free quotas and model availability of external "
+        "storage. Downloaded files go to Downloads/Stream2Heart.",
+        "Stream2Heart is free and open source. Free quotas and model availability of external "
         "AI services can change. Live processing needs network time and does NOT guarantee "
         "zero latency or perfect translation; verify important content. DRM-protected media "
         "and internal browser pages may prevent capture.",
@@ -77,8 +78,8 @@ def translate(code: str, name: str) -> dict[str, str]:
         f"Translate all values of this Chrome Web Store listing to {name} (locale {code}). "
         "Write naturally and professionally in that language's customary script. Do not "
         "abbreviate away any feature, disclosure, negative or condition. Preserve names "
-        "Avorythm, Google, Gemini, Groq, Whisper, Gemini 3.8 Flash TTS, Chrome, WebM, WAV, "
-        "SRT, DRM, Python, FFmpeg, localhost, Downloads/Avorythm and version 1.1.21 exactly. "
+        "Stream2Heart, Google, Gemini, Groq, Whisper, Gemini 3.8 Flash TTS, Chrome, WebM, WAV, "
+        "SRT, DRM, Python, FFmpeg, localhost, Downloads/Stream2Heart and version 1.1.21 exactly. "
         "Do not claim a localized INTERFACE; it only supports English, Persian and Simplified "
         "Chinese regardless of the translated description. Use natural translation of the "
         "short line mentioning AI; keep it <=132 UTF-16 characters; title <=75. Remove the "
@@ -123,7 +124,7 @@ def translate(code: str, name: str) -> dict[str, str]:
                 raise ValueError("title exceeds 75 characters")
             description = "\n\n".join(value["paragraphs"])
             for term in (
-                "Avorythm",
+                "Stream2Heart",
                 "Google",
                 "Gemini",
                 "Groq",
@@ -132,7 +133,7 @@ def translate(code: str, name: str) -> dict[str, str]:
                 "WAV",
                 "SRT",
                 "DRM",
-                "Downloads/Avorythm",
+                "Downloads/Stream2Heart",
                 "Python",
                 "FFmpeg",
                 "localhost",
@@ -146,9 +147,9 @@ def translate(code: str, name: str) -> dict[str, str]:
             md += f"## {headings[1]}\n\n{value['short']}\n\n"
             md += f"## {headings[2]}\n\n{description}\n\n"
             urls = [
-                "https://github.com/msmahdinejad/avorythm",
-                "https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md",
-                "https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md",
+                "https://github.com/finedesignz/avorythm",
+                "https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md",
+                "https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md",
             ]
             for label, url in zip(value["link_labels"], urls, strict=True):
                 md += f"{label}: {url}\n\n"

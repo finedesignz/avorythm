@@ -9,7 +9,7 @@ if ($LASTEXITCODE -ne 0) {
 }
 $source = Join-Path $repository "extension"
 $sourcePrefix = $source.TrimEnd("\") + "\"
-$destination = Join-Path $repository "dist\Avorythm-Extension.zip"
+$destination = Join-Path $repository "dist\Stream2Heart-Extension.zip"
 New-Item -ItemType Directory -Force -Path (Split-Path -Parent $destination) | Out-Null
 if (Test-Path -LiteralPath $destination) { Remove-Item -LiteralPath $destination -Force }
 
@@ -17,7 +17,7 @@ $stream = [IO.File]::Open($destination, [IO.FileMode]::CreateNew)
 $archive = [IO.Compression.ZipArchive]::new($stream, [IO.Compression.ZipArchiveMode]::Create)
 try {
     Get-ChildItem -LiteralPath $source -Recurse -File |
-        Where-Object Name -NE "Avorythm.ico" |
+        Where-Object Name -NE "Stream2Heart.ico" |
         Sort-Object FullName |
         ForEach-Object {
             $relative = $_.FullName.Substring($sourcePrefix.Length).Replace("\", "/")

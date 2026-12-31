@@ -2,7 +2,7 @@
 
 ## Navn
 
-Avorythm — AI-dubbing og undertekster i sanntid
+Stream2Heart — AI-dubbing og undertekster i sanntid
 
 ## Kort beskrivelse
 
@@ -10,7 +10,7 @@ AI-oversettelse av den valgte fanen: dubbing i sanntid, tospråklige undertekste
 
 ## Detaljert beskrivelse
 
-Se kurs, videoer og filmer, eller lytt til podkaster på ditt eget språk. Avorythm bruker AI til å oversette lyd fra nettleserfanen du selv velger. Hør dubbet tale i sanntid, se undertekster på originalspråket og i oversettelse, eller behold originallyden og les bare oversettelsen.
+Se kurs, videoer og filmer, eller lytt til podkaster på ditt eget språk. Stream2Heart bruker AI til å oversette lyd fra nettleserfanen du selv velger. Hør dubbet tale i sanntid, se undertekster på originalspråket og i oversettelse, eller behold originallyden og les bare oversettelsen.
 
 Velg avspilling med lav forsinkelse på den opprinnelige siden, eller bruk den synkroniserte opptaksfunksjonen og avspilleren. Det synkroniserte opptaket går foran den uavhengige avspilleren, der du kan sette på pause, spole og bruke fullskjerm. Du kan avslutte opptaket manuelt.
 
@@ -20,19 +20,19 @@ Utvidelsen fungerer selvstendig, uten skrivebordsappen, Python, FFmpeg, localhos
 
 Oppsett: Skriv inn din egen Gemini API-nøkkel fra Google AI Studio i Innstillinger, samtykk uttrykkelig til å sende lyd fra den valgte fanen til Google Gemini, velg språk og trykk på Start. Valgfri presisjonsmodus bruker Groq Whisper til transkripsjon, Gemini til tekstoversettelse og Gemini 3.8 Flash TTS til tale. Den krever en Groq-nøkkel, valgfri vertstillatelse og separat samtykke til lydoverføring.
 
-Personvern: Lydopptak starter først etter at du har gitt samtykke og trykket på Start. Lyd og transkripsjoner fra den valgte fanen sendes direkte til AI-leverandørene som trengs for behandlingen du har bedt om, aldri til Avorythms utvikler. Ingen annonser, analyseverktøy eller videresendingsserver som drives av utvikleren.
+Personvern: Lydopptak starter først etter at du har gitt samtykke og trykket på Start. Lyd og transkripsjoner fra den valgte fanen sendes direkte til AI-leverandørene som trengs for behandlingen du har bedt om, aldri til Stream2Hearts utvikler. Ingen annonser, analyseverktøy eller videresendingsserver som drives av utvikleren.
 
 API-nøkler lagres som standard bare for økten. Du kan velge å huske nøkkelen for hver leverandør på denne enheten uavhengig av de andre; dette er avslått som standard. Lagrede kopier synkroniseres ikke og krypteres ikke av utvidelsen. Hvis du slår av lagring, slettes kopien på enheten. Hvis du fjerner en nøkkel, slettes både kopien på enheten og kopien for økten.
 
-Ordinært opptak med fire utdata er slått av som standard. Synkronisert modus tar opp lokalt for avspilling og eksport og beholder bare det nyeste opptaket i Chromes private lagring. Nedlastede filer legges i Downloads/Avorythm.
+Ordinært opptak med fire utdata er slått av som standard. Synkronisert modus tar opp lokalt for avspilling og eksport og beholder bare det nyeste opptaket i Chromes private lagring. Nedlastede filer legges i Downloads/Stream2Heart.
 
-Avorythm er gratis og har åpen kildekode. Gratiskvoter og modelltilgjengelighet hos eksterne AI-tjenester kan endre seg. Behandling i sanntid tar tid over nettverket og garanterer verken null forsinkelse eller feilfri oversettelse. Kontroller viktig innhold. DRM-beskyttede medier og interne nettlesersider kan hindre lydopptak.
+Stream2Heart er gratis og har åpen kildekode. Gratiskvoter og modelltilgjengelighet hos eksterne AI-tjenester kan endre seg. Behandling i sanntid tar tid over nettverket og garanterer verken null forsinkelse eller feilfri oversettelse. Kontroller viktig innhold. DRM-beskyttede medier og interne nettlesersider kan hindre lydopptak.
 
-Kildekode: https://github.com/msmahdinejad/avorythm
+Kildekode: https://github.com/finedesignz/avorythm
 
-Brukerveiledning (engelsk): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Brukerveiledning (engelsk): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Personvernerklæring: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Personvernerklæring: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Hva er nytt i 1.1.21
 

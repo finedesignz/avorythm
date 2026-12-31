@@ -2,7 +2,7 @@
 
 ## Ngaran
 
-Avorythm — Dubbing Langsung ku AI jeung Takarir
+Stream2Heart — Dubbing Langsung ku AI jeung Takarir
 
 ## Pedaran pondok
 
@@ -10,7 +10,7 @@ Tarjamahan ku AI pikeun tab pilihan anjeun: dubbing langsung, takarir dwibasa, j
 
 ## Pedaran lengkep
 
-Tonton kursus, vidéo, jeung pilem, atawa dengekeun podcast dina basa anjeun. Avorythm ngagunakeun AI pikeun narjamahkeun audio tina tab browser anu sacara écés ku anjeun dipilih. Dengekeun sora hasil dubbing sacara langsung, tingali takarir basa asal jeung tarjamahanana, atawa pertahankeun audio aslina bari maca tarjamahan wungkul.
+Tonton kursus, vidéo, jeung pilem, atawa dengekeun podcast dina basa anjeun. Stream2Heart ngagunakeun AI pikeun narjamahkeun audio tina tab browser anu sacara écés ku anjeun dipilih. Dengekeun sora hasil dubbing sacara langsung, tingali takarir basa asal jeung tarjamahanana, atawa pertahankeun audio aslina bari maca tarjamahan wungkul.
 
 Pilih pamutaran kalayan tunda pondok dina kaca aslina, atawa paké pangrékam jeung pamuter nu singkron. Dina modeu singkron, prosés ngarékam lumangsung leuwih ti heula, sedengkeun pamuter mandiri bisa direureuhkeun, dipindahkeun ka bagian séjén, jeung dipaké dina layar pinuh. Rékaman ogé bisa dipungkas sacara manual.
 
@@ -20,19 +20,19 @@ Atur opat saluran sacara mandiri: audio asli, audio hasil dubbing, takarir basa 
 
 Pikeun nyetél: asupkeun konci API Gemini anjeun sorangan ti Google AI Studio dina Setélan, pasihan idin sacara écés pikeun ngirim audio tina tab pilihan ka Google Gemini, pilih basa, tuluy pencét Start. Modeu présisi nu opsional ngagunakeun Groq Whisper pikeun nyalin ucapan jadi téks, Gemini pikeun narjamahkeun téks, jeung Gemini 3.8 Flash TTS pikeun ngahasilkeun sora. Modeu ieu merlukeun konci Groq, idin aksés ka host nu opsional, jeung idin audio anu misah.
 
-Privasi: ngarékam kakara dimimitian sanggeus anjeun méré idin jeung mencét Start. Audio jeung transkrip tina tab pilihan dikirim langsung ka panyadia AI nu diperlukeun pikeun pamrosésan nu dipénta, henteu kungsi ka pangurus Avorythm. Henteu aya iklan, analitik, atawa sérver panganteur nu dijalankeun ku pamekar.
+Privasi: ngarékam kakara dimimitian sanggeus anjeun méré idin jeung mencét Start. Audio jeung transkrip tina tab pilihan dikirim langsung ka panyadia AI nu diperlukeun pikeun pamrosésan nu dipénta, henteu kungsi ka pangurus Stream2Heart. Henteu aya iklan, analitik, atawa sérver panganteur nu dijalankeun ku pamekar.
 
 Sacara baku, konci API ngan disimpen salila sési. Pilihan pikeun nginget unggal konci panyadia dina alat ieu bébas diatur masing-masing jeung sacara baku pareum. Salinan nu disimpen henteu disingkronkeun jeung henteu diénkripsi ku éksténsi. Lamun pilihan nginget dipareuman, salinan dina alat bakal dipupus; lamun koncina dipupus, salinan dina alat jeung dina sési duanana bakal dipupus.
 
-Rékaman biasa nu ngahasilkeun opat kaluaran sacara baku pareum. Modeu singkron ngarékam sacara lokal pikeun pamutaran jeung ékspor, sarta ngan nyimpen rékaman panganyarna dina panyimpenan pribadi Chrome. Berkas nu diundeur asup ka Downloads/Avorythm.
+Rékaman biasa nu ngahasilkeun opat kaluaran sacara baku pareum. Modeu singkron ngarékam sacara lokal pikeun pamutaran jeung ékspor, sarta ngan nyimpen rékaman panganyarna dina panyimpenan pribadi Chrome. Berkas nu diundeur asup ka Downloads/Stream2Heart.
 
-Avorythm haratis jeung sumber kabuka. Kuota haratis jeung kasadiaan modél tina layanan AI luar bisa robah. Pamrosésan langsung merlukeun waktu jaringan, jadi henteu ngajamin tunda nol atawa tarjamahan sampurna; pariksa deui eusi nu penting. Média nu ditangtayungan DRM jeung kaca internal browser bisa nyegah ngarékam.
+Stream2Heart haratis jeung sumber kabuka. Kuota haratis jeung kasadiaan modél tina layanan AI luar bisa robah. Pamrosésan langsung merlukeun waktu jaringan, jadi henteu ngajamin tunda nol atawa tarjamahan sampurna; pariksa deui eusi nu penting. Média nu ditangtayungan DRM jeung kaca internal browser bisa nyegah ngarékam.
 
-Kode sumber: https://github.com/msmahdinejad/avorythm
+Kode sumber: https://github.com/finedesignz/avorythm
 
-Pituduh pamaké (basa Inggris): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Pituduh pamaké (basa Inggris): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Kawijakan privasi: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Kawijakan privasi: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## Nu anyar dina 1.1.21
 

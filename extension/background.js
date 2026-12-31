@@ -2,6 +2,7 @@ import {
   DEFAULT_SETTINGS,
   GROQ_AUDIO_CONSENT_VERSION,
   LANGUAGES,
+  applyEngine,
   normalizeSettings,
   outputMix,
   subtitlesEnabled,
@@ -255,13 +256,15 @@ async function verifyGroqAccess(apiKey) {
 async function performStart(config) {
   const current = await getState();
   if (current.active) return current;
-  const nextConfig = normalizeSettings(config);
-  if (nextConfig.consentVersion !== 1) throw new Error('consent_required');
+  const nextConfig = applyEngine(normalizeSettings(config));
+  const local = nextConfig.engine === 'local';
+  // Consent covers sending audio to Google; the local helper sends it nowhere.
+  if (!local && nextConfig.consentVersion !== 1) throw new Error('consent_required');
   if (nextConfig.recording && !await chrome.permissions.contains({permissions: ['downloads']})) {
     throw new Error('downloads_permission_missing');
   }
   const {keys: {apiKey, groqApiKey}} = await runCredentials(readCredentials);
-  if (!apiKey) throw new Error('api_key_missing');
+  if (!local && !apiKey) throw new Error('api_key_missing');
   if (usesGroqAudio(nextConfig) && !groqApiKey) {
     throw new Error('groq_key_missing');
   }
@@ -489,7 +492,7 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     }
     else if (message.type === 'audio') {
       let state = await getState();
-      const nextConfig = normalizeSettings(message.config);
+      const nextConfig = applyEngine(normalizeSettings(message.config));
       if (state.active) {
         if (subtitlesEnabled(nextConfig) && nextConfig.playbackMode !== 'synchronized') await injectOverlay(state.captureTabId);
         state = await setState({config: nextConfig});

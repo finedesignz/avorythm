@@ -46,7 +46,7 @@ for (const targetLanguage of LANGUAGES) {
   assert(name.length <= 75 && !name.includes('\n'), `${filename}: title exceeds 75 characters`);
   assert(short.length <= 132 && !short.includes('\n'), `${filename}: short exceeds 132 characters`);
   assert(description.length <= 16000, `${filename}: description exceeds 16,000 characters`);
-  for (const term of ['Avorythm', 'Google', 'Gemini', 'Groq', 'Whisper', 'WebM', 'WAV', 'SRT', 'DRM', 'Downloads/Avorythm']) {
+  for (const term of ['Stream2Heart', 'Google', 'Gemini', 'Groq', 'Whisper', 'WebM', 'WAV', 'SRT', 'DRM', 'Downloads/Stream2Heart']) {
     assert(description.includes(term), `${filename}: missing ${term}`);
   }
   const guide = guidePaths[locale] || 'docs/HELP.md';

@@ -2,7 +2,7 @@
 
 ## Ad
 
-Avorythm — Süni intellektlə canlı dublyaj və subtitrlər
+Stream2Heart — Süni intellektlə canlı dublyaj və subtitrlər
 
 ## Qısa təsvir
 
@@ -10,7 +10,7 @@ Seçdiyiniz vərəqdəki səsin süni intellektlə tərcüməsi: canlı dublyaj,
 
 ## Ətraflı təsvir
 
-Kurslara, videolara və filmlərə öz dilinizdə baxın, yaxud podkastları öz dilinizdə dinləyin. Avorythm süni intellektdən istifadə edərək yalnız sizin açıq şəkildə seçdiyiniz brauzer vərəqindəki səsi tərcümə edir. Canlı dublyajı dinləyin, orijinal və tərcümə edilmiş subtitrlərə baxın, yaxud orijinal səsi saxlayıb yalnız tərcüməni oxuyun.
+Kurslara, videolara və filmlərə öz dilinizdə baxın, yaxud podkastları öz dilinizdə dinləyin. Stream2Heart süni intellektdən istifadə edərək yalnız sizin açıq şəkildə seçdiyiniz brauzer vərəqindəki səsi tərcümə edir. Canlı dublyajı dinləyin, orijinal və tərcümə edilmiş subtitrlərə baxın, yaxud orijinal səsi saxlayıb yalnız tərcüməni oxuyun.
 
 Orijinal səhifədə az gecikməli səsləndirməni və ya sinxronlaşdırılmış yazıcı və pleyeri seçin. Sinxronlaşdırılmış yazma əvvəlcədən irəliləyir, müstəqil pleyerdə isə videonu dayandırmaq, istədiyiniz yerə keçmək və tam ekranda baxmaq mümkündür. Yazmanı əl ilə bitirə bilərsiniz.
 
@@ -20,19 +20,19 @@ Genişlənmə masaüstü tətbiqi, Python, FFmpeg, localhost və ya virtual səs
 
 Quraşdırma: Google AI Studio-dan aldığınız şəxsi Gemini API açarını Ayarlara daxil edin, seçilmiş vərəqdəki səsin Google Gemini-yə göndərilməsinə açıq şəkildə razılıq verin, dil seçin və Başlat düyməsini basın. İstəyə bağlı dəqiq rejim transkripsiya üçün Groq Whisper, mətn tərcüməsi üçün Gemini və nitq üçün Gemini 3.8 Flash TTS istifadə edir. Bunun üçün Groq açarı, istəyə bağlı host icazəsi və səsin göndərilməsinə ayrıca razılıq tələb olunur.
 
-Məxfilik: səsin tutulması yalnız razılıq verib Başlat düyməsini basdıqdan sonra başlayır. Seçilmiş vərəqdəki səs və transkriptlər tələb olunan emal üçün lazım olan süni intellekt xidməti təminatçılarına birbaşa göndərilir, Avorythm-in tərtibatçısına isə heç vaxt göndərilmir. Reklam, analitika və ya tərtibatçının idarə etdiyi vasitəçi server yoxdur.
+Məxfilik: səsin tutulması yalnız razılıq verib Başlat düyməsini basdıqdan sonra başlayır. Seçilmiş vərəqdəki səs və transkriptlər tələb olunan emal üçün lazım olan süni intellekt xidməti təminatçılarına birbaşa göndərilir, Stream2Heart-in tərtibatçısına isə heç vaxt göndərilmir. Reklam, analitika və ya tərtibatçının idarə etdiyi vasitəçi server yoxdur.
 
 API açarları standart olaraq yalnız cari sessiya müddətində saxlanılır. Hər bir xidmət təminatçısının açarını bu cihazda yadda saxlamaq ayrıca seçilə bilər və standart olaraq söndürülüb. Cihazda saxlanan nüsxələr sinxronlaşdırılmır və genişlənmə tərəfindən şifrələnmir. Yadda saxlamağı söndürmək cihazdakı nüsxəni, açarı silmək isə həm cihazdakı, həm də sessiyadakı nüsxələri silir.
 
-Dörd çıxış faylı yaradan adi yazma rejimi standart olaraq söndürülüb. Sinxronlaşdırılmış rejim oxutma və ixrac üçün yazını yerli olaraq saxlayır və Chrome-un özəl yaddaşında yalnız ən son yazını saxlayır. Endirilən fayllar Downloads/Avorythm qovluğuna yerləşdirilir.
+Dörd çıxış faylı yaradan adi yazma rejimi standart olaraq söndürülüb. Sinxronlaşdırılmış rejim oxutma və ixrac üçün yazını yerli olaraq saxlayır və Chrome-un özəl yaddaşında yalnız ən son yazını saxlayır. Endirilən fayllar Downloads/Stream2Heart qovluğuna yerləşdirilir.
 
-Avorythm pulsuz və açıq mənbəlidir. Xarici süni intellekt xidmətlərinin pulsuz istifadə limitləri və modellərinin əlçatanlığı dəyişə bilər. Canlı emal şəbəkə üzərindən vaxt tələb edir və sıfır gecikməyə və ya qüsursuz tərcüməyə zəmanət vermir; vacib məzmunu yoxlayın. DRM ilə qorunan media və brauzerin daxili səhifələri səsin tutulmasına mane ola bilər.
+Stream2Heart pulsuz və açıq mənbəlidir. Xarici süni intellekt xidmətlərinin pulsuz istifadə limitləri və modellərinin əlçatanlığı dəyişə bilər. Canlı emal şəbəkə üzərindən vaxt tələb edir və sıfır gecikməyə və ya qüsursuz tərcüməyə zəmanət vermir; vacib məzmunu yoxlayın. DRM ilə qorunan media və brauzerin daxili səhifələri səsin tutulmasına mane ola bilər.
 
-Mənbə kodu: https://github.com/msmahdinejad/avorythm
+Mənbə kodu: https://github.com/finedesignz/avorythm
 
-İstifadəçi təlimatı (ingiliscə): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+İstifadəçi təlimatı (ingiliscə): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Məxfilik siyasəti: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Məxfilik siyasəti: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 versiyasında yeniliklər
 

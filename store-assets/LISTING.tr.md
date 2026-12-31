@@ -2,7 +2,7 @@
 
 ## Ad
 
-Avorythm — Yapay Zekâ ile Canlı Seslendirme ve Altyazı
+Stream2Heart — Yapay Zekâ ile Canlı Seslendirme ve Altyazı
 
 ## Kısa açıklama
 
@@ -10,7 +10,7 @@ Seçtiğiniz sekme için yapay zekâ çevirisi: canlı seslendirme, iki dilli al
 
 ## Ayrıntılı açıklama
 
-Kursları, videoları ve filmleri izleyin veya podcast'leri kendi dilinizde dinleyin. Avorythm, açıkça seçtiğiniz tarayıcı sekmesindeki sesi yapay zekâ kullanarak çevirir. Canlı seslendirmeyi dinleyin, kaynak ve çevrilmiş altyazıları görüntüleyin ya da özgün sesi koruyup yalnızca çeviriyi okuyun.
+Kursları, videoları ve filmleri izleyin veya podcast'leri kendi dilinizde dinleyin. Stream2Heart, açıkça seçtiğiniz tarayıcı sekmesindeki sesi yapay zekâ kullanarak çevirir. Canlı seslendirmeyi dinleyin, kaynak ve çevrilmiş altyazıları görüntüleyin ya da özgün sesi koruyup yalnızca çeviriyi okuyun.
 
 Özgün sayfada düşük gecikmeli oynatmayı veya senkronize kaydedici ve oynatıcıyı seçin. Senkronize yakalama işlemi önceden ilerlerken bağımsız oynatıcı duraklatılabilir, ileri veya geri sarılabilir ve tam ekran kullanılabilir. Kayıt elle sonlandırılabilir.
 
@@ -20,19 +20,19 @@ Uzantı; masaüstü uygulaması, Python, FFmpeg, localhost veya sanal ses aygıt
 
 Kurulum: Ayarlar bölümünde Google AI Studio'dan kendi Gemini API anahtarınızı girin, seçtiğiniz sekmenin sesinin Google Gemini'ye gönderilmesine açıkça izin verin, bir dil seçin ve Başlat'a basın. İsteğe bağlı hassas mod, konuşmayı metne dönüştürmek için Groq Whisper'ı, metin çevirisi için Gemini'yi ve konuşma için Gemini 3.8 Flash TTS'ı kullanır. Bu mod için bir Groq anahtarı, isteğe bağlı ana makine izni ve ayrı bir ses izni gerekir.
 
-Gizlilik: Yakalama yalnızca izin verilip Başlat'a basıldıktan sonra başlar. Seçilen sekmenin sesi ve metin dökümleri, istenen işlemi gerçekleştirmek için gereken yapay zekâ sağlayıcılarına doğrudan gönderilir; Avorythm geliştiricisine hiçbir zaman gönderilmez. Reklam, analiz veya geliştirici tarafından işletilen aktarma sunucusu yoktur.
+Gizlilik: Yakalama yalnızca izin verilip Başlat'a basıldıktan sonra başlar. Seçilen sekmenin sesi ve metin dökümleri, istenen işlemi gerçekleştirmek için gereken yapay zekâ sağlayıcılarına doğrudan gönderilir; Stream2Heart geliştiricisine hiçbir zaman gönderilmez. Reklam, analiz veya geliştirici tarafından işletilen aktarma sunucusu yoktur.
 
 API anahtarları varsayılan olarak yalnızca oturum boyunca tutulur. Her sağlayıcının anahtarını bu cihazda hatırlamak isteğe bağlıdır ve varsayılan olarak kapalıdır. Saklanan kopyalar senkronize edilmez ve uzantı tarafından şifrelenmez. Hatırlama özelliğini devre dışı bırakmak cihazdaki kopyayı siler; bir anahtarı temizlemek hem cihazdaki hem de oturumdaki kopyaları siler.
 
-Normal dört çıkışlı kayıt varsayılan olarak kapalıdır. Senkronize mod, oynatma ve dışa aktarma için yerel olarak kayıt yapar ve yalnızca en son yakalamayı Chrome'un özel depolama alanında tutar. İndirilen dosyalar Downloads/Avorythm klasörüne kaydedilir.
+Normal dört çıkışlı kayıt varsayılan olarak kapalıdır. Senkronize mod, oynatma ve dışa aktarma için yerel olarak kayıt yapar ve yalnızca en son yakalamayı Chrome'un özel depolama alanında tutar. İndirilen dosyalar Downloads/Stream2Heart klasörüne kaydedilir.
 
-Avorythm ücretsiz ve açık kaynaklıdır. Harici yapay zekâ hizmetlerinin ücretsiz kotaları ve model kullanılabilirliği değişebilir. Canlı işleme için ağ süresi gerekir ve sıfır gecikme ya da kusursuz çeviri garanti edilmez; önemli içerikleri doğrulayın. DRM korumalı medya ve dahili tarayıcı sayfaları yakalamayı engelleyebilir.
+Stream2Heart ücretsiz ve açık kaynaklıdır. Harici yapay zekâ hizmetlerinin ücretsiz kotaları ve model kullanılabilirliği değişebilir. Canlı işleme için ağ süresi gerekir ve sıfır gecikme ya da kusursuz çeviri garanti edilmez; önemli içerikleri doğrulayın. DRM korumalı medya ve dahili tarayıcı sayfaları yakalamayı engelleyebilir.
 
-Kaynak: https://github.com/msmahdinejad/avorythm
+Kaynak: https://github.com/finedesignz/avorythm
 
-Kullanım kılavuzu (İngilizce): https://github.com/msmahdinejad/avorythm/blob/main/docs/HELP.md
+Kullanım kılavuzu (İngilizce): https://github.com/finedesignz/avorythm/blob/main/docs/HELP.md
 
-Gizlilik politikası: https://github.com/msmahdinejad/avorythm/blob/main/PRIVACY.md
+Gizlilik politikası: https://github.com/finedesignz/avorythm/blob/main/PRIVACY.md
 
 ## 1.1.21 sürümündeki yenilikler
 

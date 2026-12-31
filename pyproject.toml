@@ -9,7 +9,7 @@ description = "Live and file-based multilingual translation for desktop and Chro
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 license = "MIT"
-authors = [{ name = "Mohammad Saleh Mahdinejad" }]
+authors = [{ name = "finedesignz" }]
 keywords = ["gemini", "live-translation", "dubbing", "accessibility", "browser-extension"]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -39,14 +39,15 @@ dev = [
   "pytest-asyncio==1.5.0",
   "ruff==0.17.6",
 ]
+local = ["faster-whisper>=1.2.1", "kokoro-onnx>=0.7.0", "misaki>=0.9.4", "num2words>=0.5.14", "spacy>=3.8", "sentencepiece>=0.2", "websockets>=13"]
 build = ["pyinstaller==6.22.3"]
 browser = ["playwright==1.65.2"]
 artwork = ["Pillow>=10.2,<14"]
 
 [project.urls]
-Homepage = "https://github.com/msmahdinejad/avorythm"
-Documentation = "https://github.com/msmahdinejad/avorythm#readme"
-Issues = "https://github.com/msmahdinejad/avorythm/issues"
+Homepage = "https://github.com/finedesignz/avorythm"
+Documentation = "https://github.com/finedesignz/avorythm#readme"
+Issues = "https://github.com/finedesignz/avorythm/issues"
 
 [project.scripts]
 avorythm = "avorythm.__main__:main"
@@ -74,3 +75,7 @@ warn_return_any = true
 warn_unused_configs = true
 disallow_untyped_defs = true
 packages = ["avorythm"]
+
+[[tool.mypy.overrides]]
+module = ["faster_whisper", "kokoro_onnx", "misaki", "ctranslate2", "sentencepiece", "huggingface_hub"]
+ignore_missing_imports = true
