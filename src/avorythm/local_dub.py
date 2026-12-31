@@ -245,7 +245,11 @@ def load_engines(whisper_model: str, voice: str, language: str | None) -> tuple[
 
     def translate(audio: np.ndarray) -> str:
         segments, _ = whisper.transcribe(
-            audio, task="translate", language=language, vad_filter=True, condition_on_previous_text=False
+            audio,
+            task="translate",
+            language=language,
+            vad_filter=True,
+            condition_on_previous_text=False,
         )
         return " ".join(
             s.text.strip() for s in segments if heard(s.text, s.no_speech_prob, s.avg_logprob)
