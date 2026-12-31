@@ -13,6 +13,7 @@ import hashlib
 import json
 import logging
 import os
+import sys
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -200,19 +201,51 @@ def fetch_voice_files(folder: Path) -> None:
         partial.replace(target)
 
 
-def load_engines(whisper_model: str, voice: str) -> tuple[Translate, Speak]:
+def stay_at_full_speed() -> None:
+    """Ask Windows not to slow this process down while its window is in the background."""
+    if sys.platform != "win32":
+        return
+    import ctypes
+    from ctypes import wintypes
+
+    class Throttling(ctypes.Structure):
+        _fields_ = [
+            ("Version", wintypes.ULONG),
+            ("ControlMask", wintypes.ULONG),
+            ("StateMask", wintypes.ULONG),
+        ]
+
+    kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+    kernel32.GetCurrentProcess.restype = wintypes.HANDLE
+    kernel32.SetProcessInformation.argtypes = [
+        wintypes.HANDLE,
+        ctypes.c_int,
+        ctypes.c_void_p,
+        wintypes.DWORD,
+    ]
+    # Control execution speed (1) and leave it switched off (0).
+    state = Throttling(1, 1, 0)
+    if not kernel32.SetProcessInformation(
+        kernel32.GetCurrentProcess(), 4, ctypes.byref(state), ctypes.sizeof(state)
+    ):
+        log.warning("could not turn off power throttling (%s)", ctypes.get_last_error())
+
+
+def load_engines(whisper_model: str, voice: str, language: str | None) -> tuple[Translate, Speak]:
     from faster_whisper import WhisperModel
     from kokoro_onnx import Kokoro
 
     folder = model_dir()
     fetch_voice_files(folder)
     print(f"Loading the {whisper_model} speech model (downloads on first run)...")
-    whisper = WhisperModel(whisper_model, device="cpu", compute_type="int8")
+    whisper = WhisperModel(
+        whisper_model, device="cpu", compute_type="int8", cpu_threads=min(16, os.cpu_count() or 4)
+    )
     kokoro = Kokoro(str(folder / "kokoro-v1.0.onnx"), str(folder / "voices-v1.0.bin"))
 
     def translate(audio: np.ndarray) -> str:
         segments, _ = whisper.transcribe(
-            audio, task="translate", vad_filter=True, condition_on_previous_text=False
+            audio, task="translate", language=language, vad_filter=True, condition_on_previous_text=False
         )
         return " ".join(
             s.text.strip() for s in segments if heard(s.text, s.no_speech_prob, s.avg_logprob)
@@ -231,11 +264,16 @@ def main() -> None:
     import uvicorn
 
     parser = argparse.ArgumentParser(description="Stream2Heart local dubbing helper")
-    parser.add_argument("--model", default="medium", help="Whisper size: small, medium, large-v3")
+    parser.add_argument("--model", default="small", help="Whisper size: small, medium, large-v3")
+    parser.add_argument(
+        "--language", default="es", help="spoken language code, or 'auto' to detect it (slower)"
+    )
     parser.add_argument("--voice", default="am_michael", help="Kokoro English voice")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO)
-    translate, speak = load_engines(args.model, args.voice)
+    stay_at_full_speed()
+    language = None if args.language == "auto" else args.language
+    translate, speak = load_engines(args.model, args.voice, language)
     print("Ready. Leave this window open while you use Stream2Heart.")
     uvicorn.run(create_app(translate, speak), host=HOST, port=PORT, log_level="warning")
 
