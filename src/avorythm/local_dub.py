@@ -1,0 +1,243 @@
+"""Local live-dubbing helper: tab audio in, English speech and captions out.
+
+Speaks the same WebSocket message shape as the Gemini Live API, so the extension's
+on-page mode can use either one. Audio stays on this computer and nothing is saved.
+"""
+
+from __future__ import annotations
+
+import argparse
+import asyncio
+import base64
+import hashlib
+import json
+import logging
+import os
+from collections.abc import Callable
+from pathlib import Path
+from typing import Any
+
+import httpx
+import numpy as np
+from fastapi import FastAPI, WebSocket, WebSocketDisconnect
+
+log = logging.getLogger("stream2heart.local_dub")
+
+HOST, PORT, PATH = "127.0.0.1", 8765, "/v1/live"
+INPUT_RATE, OUTPUT_RATE = 16000, 24000
+FRAME = INPUT_RATE // 10  # 100 ms
+SILENCE_RMS = 0.008
+MIN_SECONDS, MAX_SECONDS, PAUSE_SECONDS = 5.0, 14.0, 0.7
+MAX_QUEUE = 5  # segments waiting; beyond this the oldest is dropped
+
+KOKORO_BASE = (
+    "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+)
+KOKORO_FILES = {
+    "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+}
+
+# Stock phrases Whisper invents over music or near-silence.
+INVENTED = {"thanks for watching", "thank you for watching", "subscribe to my channel"}
+
+Translate = Callable[[np.ndarray], str]
+Speak = Callable[[str], np.ndarray]
+
+
+class Segmenter:
+    """Cuts a PCM16 16 kHz stream at pauses and drops silent stretches."""
+
+    def __init__(self) -> None:
+        self._pending = np.zeros(0, dtype=np.int16)
+        self._frames: list[np.ndarray] = []
+        self._voiced = False
+        self._quiet = 0
+
+    def push(self, pcm: bytes) -> list[np.ndarray]:
+        samples = np.frombuffer(pcm[: len(pcm) // 2 * 2], dtype="<i2")
+        self._pending = np.concatenate((self._pending, samples))
+        done: list[np.ndarray] = []
+        while len(self._pending) >= FRAME:
+            frame, self._pending = self._pending[:FRAME], self._pending[FRAME:]
+            loud = float(np.sqrt(np.mean((frame / 32768.0) ** 2))) >= SILENCE_RMS
+            self._frames.append(frame)
+            self._voiced = self._voiced or loud
+            self._quiet = 0 if loud else self._quiet + 1
+            seconds = len(self._frames) * FRAME / INPUT_RATE
+            paused = self._quiet * FRAME / INPUT_RATE >= PAUSE_SECONDS
+            if not self._voiced:
+                # Keep a short lead-in so the first syllable is not clipped.
+                del self._frames[:-3]
+            elif seconds >= MAX_SECONDS or (seconds >= MIN_SECONDS and paused):
+                done.append(self._cut())
+        return done
+
+    def flush(self) -> np.ndarray | None:
+        return self._cut() if self._voiced else None
+
+    def _cut(self) -> np.ndarray:
+        segment = np.concatenate(self._frames).astype(np.float32) / 32768.0
+        self._frames, self._voiced, self._quiet = [], False, 0
+        return segment
+
+
+def allowed_origin(origin: str | None) -> bool:
+    """Only browser extensions may connect; web pages on this computer may not."""
+    return bool(origin) and str(origin).startswith("chrome-extension://")
+
+
+def heard(text: str, no_speech: float, confidence: float) -> bool:
+    """False for stretches Whisper most likely made up."""
+    invented = text.strip().strip(".!").lower() in INVENTED
+    return not invented and not (no_speech > 0.6 and confidence < -0.5)
+
+
+def turn_message(text: str, speech: np.ndarray) -> dict[str, Any]:
+    pcm = (np.clip(speech, -1.0, 1.0) * 32767).astype("<i2").tobytes()
+    return {
+        "serverContent": {
+            "outputTranscription": {"text": text, "finished": True},
+            "modelTurn": {
+                "parts": [
+                    {
+                        "inlineData": {
+                            "data": base64.b64encode(pcm).decode("ascii"),
+                            "mimeType": f"audio/pcm;rate={OUTPUT_RATE}",
+                        }
+                    }
+                ]
+            },
+            "turnComplete": True,
+        }
+    }
+
+
+def create_app(translate: Translate, speak: Speak) -> FastAPI:
+    app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
+    engine_lock = asyncio.Lock()
+
+    @app.websocket(PATH)
+    async def live(socket: WebSocket) -> None:
+        if not allowed_origin(socket.headers.get("origin")):
+            await socket.close(code=1008)
+            return
+        await socket.accept()
+        segmenter = Segmenter()
+        queue: asyncio.Queue[np.ndarray] = asyncio.Queue()
+
+        async def work() -> None:
+            while True:
+                segment = await queue.get()
+                try:
+                    async with engine_lock:
+                        text = (await asyncio.to_thread(translate, segment)).strip()
+                        if not text:
+                            continue
+                        speech = await asyncio.to_thread(speak, text)
+                    await socket.send_json(turn_message(text, speech))
+                except (WebSocketDisconnect, RuntimeError):
+                    return
+                except Exception as error:  # surface engine failures to the popup
+                    log.exception("segment failed")
+                    await socket.send_json({"error": {"message": f"local_engine_failed: {error}"}})
+                    return
+                finally:
+                    queue.task_done()
+
+        def enqueue(segment: np.ndarray) -> None:
+            if queue.qsize() >= MAX_QUEUE:
+                queue.get_nowait()
+                queue.task_done()
+                log.warning("computer is behind; skipped a stretch of audio")
+            queue.put_nowait(segment)
+
+        worker = asyncio.create_task(work())
+        try:
+            while True:
+                message = json.loads(await socket.receive_text())
+                if "setup" in message:
+                    await socket.send_json({"setupComplete": {}})
+                    continue
+                realtime = message.get("realtimeInput", {})
+                if data := realtime.get("audio", {}).get("data"):
+                    for segment in segmenter.push(base64.b64decode(data)):
+                        enqueue(segment)
+                if realtime.get("audioStreamEnd") and (last := segmenter.flush()) is not None:
+                    enqueue(last)
+        except WebSocketDisconnect:
+            pass
+        finally:
+            worker.cancel()
+
+    return app
+
+
+def model_dir() -> Path:
+    base = os.environ.get("LOCALAPPDATA") or str(Path.home() / ".cache")
+    return Path(base) / "Stream2Heart" / "models"
+
+
+def fetch_voice_files(folder: Path) -> None:
+    folder.mkdir(parents=True, exist_ok=True)
+    for name, expected in KOKORO_FILES.items():
+        target = folder / name
+        if target.exists():
+            continue
+        print(f"Downloading {name} (first run only)...")
+        partial = target.with_suffix(".part")
+        digest = hashlib.sha256()
+        with httpx.stream("GET", KOKORO_BASE + name, follow_redirects=True, timeout=60) as reply:
+            reply.raise_for_status()
+            with partial.open("wb") as handle:
+                for chunk in reply.iter_bytes():
+                    handle.write(chunk)
+                    digest.update(chunk)
+        if digest.hexdigest() != expected:
+            partial.unlink()
+            raise RuntimeError(f"{name}: downloaded file does not match the expected checksum")
+        partial.replace(target)
+
+
+def load_engines(whisper_model: str, voice: str) -> tuple[Translate, Speak]:
+    from faster_whisper import WhisperModel
+    from kokoro_onnx import Kokoro
+
+    folder = model_dir()
+    fetch_voice_files(folder)
+    print(f"Loading the {whisper_model} speech model (downloads on first run)...")
+    whisper = WhisperModel(whisper_model, device="cpu", compute_type="int8")
+    kokoro = Kokoro(str(folder / "kokoro-v1.0.onnx"), str(folder / "voices-v1.0.bin"))
+
+    def translate(audio: np.ndarray) -> str:
+        segments, _ = whisper.transcribe(
+            audio, task="translate", vad_filter=True, condition_on_previous_text=False
+        )
+        return " ".join(
+            s.text.strip() for s in segments if heard(s.text, s.no_speech_prob, s.avg_logprob)
+        )
+
+    def speak(text: str) -> np.ndarray:
+        samples, rate = kokoro.create(text, voice=voice, lang="en-us")
+        if rate != OUTPUT_RATE:
+            raise RuntimeError(f"unexpected voice sample rate {rate}")
+        return np.asarray(samples, dtype=np.float32)
+
+    return translate, speak
+
+
+def main() -> None:
+    import uvicorn
+
+    parser = argparse.ArgumentParser(description="Stream2Heart local dubbing helper")
+    parser.add_argument("--model", default="medium", help="Whisper size: small, medium, large-v3")
+    parser.add_argument("--voice", default="am_michael", help="Kokoro English voice")
+    args = parser.parse_args()
+    logging.basicConfig(level=logging.INFO)
+    translate, speak = load_engines(args.model, args.voice)
+    print("Ready. Leave this window open while you use Stream2Heart.")
+    uvicorn.run(create_app(translate, speak), host=HOST, port=PORT, log_level="warning")
+
+
+if __name__ == "__main__":
+    main()

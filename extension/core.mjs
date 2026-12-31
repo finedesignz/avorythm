@@ -51,6 +51,7 @@ export const DEFAULT_SETTINGS = Object.freeze({
   // supported locale from the language selector.
   locale: 'en',
   targetLanguage: 'fa',
+  engine: 'local',
   consentVersion: 0,
   groqAudioConsentVersion: 0,
   onPageOutput: DEFAULT_OUTPUT_MIX,
@@ -99,6 +100,13 @@ function legacyOutputMix(input) {
   return legacy;
 }
 
+export const LOCAL_ENGINE_URL = 'ws://127.0.0.1:8765/v1/live';
+
+// The local helper translates into English and plays on the page only.
+export function applyEngine(settings) {
+  return settings.engine === 'gemini' ? settings : {...settings, targetLanguage: 'en', playbackMode: 'low-latency'};
+}
+
 export function detectSystemLocale() {
   const uiLang = typeof chrome !== 'undefined' && chrome?.i18n?.getUILanguage?.();
   const lang = (uiLang || navigator?.language || 'en').toLowerCase();
@@ -127,6 +135,7 @@ export function normalizeSettings(input = {}) {
   for (const field of OUTPUT_FIELDS) delete settings[field];
   delete settings.audioMode;
   delete settings.subtitleShowSource;
+  settings.engine = settings.engine === 'gemini' ? 'gemini' : 'local';
   settings.playbackMode = settings.playbackMode === 'synchronized' ? 'synchronized' : 'low-latency';
   settings.consentVersion = settings.consentVersion === 1 ? 1 : 0;
   settings.groqAudioConsentVersion = settings.groqAudioConsentVersion === GROQ_AUDIO_CONSENT_VERSION

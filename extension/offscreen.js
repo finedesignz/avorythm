@@ -3,6 +3,7 @@ import {
   audioMessage,
   base64ToBytes,
   captionSegments,
+  LOCAL_ENGINE_URL,
   liveUrl,
   mergeTranscript,
   normalizeSettings,
@@ -697,7 +698,11 @@ async function flushTranscripts(preserveCommittedPrefix = false) {
 }
 
 async function handleLiveMessage(message) {
-  if (message.error) throw new Error(message.error.message || 'gemini_live_error');
+  if (message.error) {
+    const detail = message.error.message || 'gemini_live_error';
+    if (detail.startsWith('local_engine_failed')) console.warn(detail);
+    throw new Error(detail.split(':')[0]);
+  }
   if (message.goAway) {
     liveReady = false;
     socket?.close(1000, 'renew');
@@ -747,10 +752,10 @@ async function openSocket() {
     const timeout = setTimeout(() => {
       if (!connected) {
         current.close();
-        reject(new Error('gemini_socket_timeout'));
+        reject(new Error(config?.engine === 'local' ? 'local_helper_unreachable' : 'gemini_socket_timeout'));
       }
     }, 15000);
-    const current = new WebSocket(liveUrl(apiKey));
+    const current = new WebSocket(config.engine === 'local' ? LOCAL_ENGINE_URL : liveUrl(apiKey));
     socket = current;
     current.onopen = () => current.send(JSON.stringify(setupMessage(config.targetLanguage, config.syncCaptionEngine)));
     current.onmessage = (event) => {
@@ -772,7 +777,7 @@ async function openSocket() {
     };
     current.onerror = () => {
       clearTimeout(timeout);
-      if (!connected) reject(new Error('gemini_socket_failed'));
+      if (!connected) reject(new Error(config?.engine === 'local' ? 'local_helper_unreachable' : 'gemini_socket_failed'));
     };
     current.onclose = () => {
       clearTimeout(timeout);
@@ -780,7 +785,7 @@ async function openSocket() {
         socket = null;
         liveReady = false;
       }
-      if (!connected) reject(new Error('gemini_socket_closed'));
+      if (!connected) reject(new Error(config?.engine === 'local' ? 'local_helper_unreachable' : 'gemini_socket_closed'));
       else if (!stopping) reconnectSocket().catch(() => {});
     };
   });

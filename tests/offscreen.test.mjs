@@ -92,6 +92,7 @@ async function exerciseLowLatencyEngine(engine, model) {
     config: {
       playbackMode: 'low-latency',
       targetLanguage: 'fa',
+      engine: 'gemini',
       syncCaptionEngine: engine,
       originalAudioEnabled: false,
       dubAudioEnabled: true,

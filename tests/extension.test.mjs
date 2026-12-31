@@ -118,7 +118,7 @@ test('public surfaces link to the canonical project and privacy policy', () => {
   assert.equal(manifest.default_locale, 'en');
   assert.deepEqual(manifest.optional_permissions, ['downloads']);
   assert.deepEqual(manifest.optional_host_permissions, ['https://api.groq.com/*']);
-  assert.deepEqual(manifest.host_permissions, ['https://generativelanguage.googleapis.com/*']);
+  assert.deepEqual(manifest.host_permissions, ['https://generativelanguage.googleapis.com/*', 'http://127.0.0.1/*']);
 });
 
 test('extension requires explicit first-capture consent', () => {

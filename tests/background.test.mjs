@@ -162,6 +162,7 @@ test('keeps the key session-only and starts tab capture without the desktop app'
 
   const subtitleSettings = {
     ...local.settings,
+    engine: 'gemini',
     consentVersion: 1,
     onPageOutput: {
       ...local.settings.onPageOutput,
@@ -322,4 +323,12 @@ test('keeps the key session-only and starts tab capture without the desktop app'
   assert.equal(lastOffscreenMessage.apiKey, 'test-api-key-123');
   assert.equal(lastOffscreenMessage.groqApiKey, 'test-groq-key-123');
   await message({type: 'stop'}, {tab: {id: 84}});
+
+  // Local helper: no key and no consent needed, always English on the page.
+  await message({type: 'clear-key'});
+  response = await message({type: 'start', config: {engine: 'local', targetLanguage: 'fa', playbackMode: 'synchronized'}});
+  assert.equal(response.ok, true, response.error);
+  assert.equal(lastOffscreenMessage.config.targetLanguage, 'en');
+  assert.equal(lastOffscreenMessage.config.playbackMode, 'low-latency');
+  await message({type: 'stop'});
 });

@@ -7,13 +7,19 @@ Based on [Avorythm](https://github.com/msmahdinejad/avorythm) by Mohammad Saleh 
 
 ## Current state
 
-The code still behaves like the original: a standalone browser extension (`extension/`) and a
-desktop app (`src/avorythm/`), both using your own API keys. Neither does cloned-voice dubbing yet.
+On-page mode dubs a tab's audio into English with a ready-made voice, using a helper that runs on
+your computer. No sign-in or API key, and audio is not sent anywhere. Expect speech about 10 to 20
+seconds behind the video. Voice cloning and sync to the picture are not built.
 
-## Install the extension
+## Use it
 
-Open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked** and select
-`extension/`. See the [user guide](docs/HELP.md) and [installation guide](docs/INSTALLATION.md).
+1. Start the helper: `powershell -ExecutionPolicy Bypass -File scripts/start-helper.ps1`
+   (Python 3.12; the first run downloads about 2 GB). Leave the window open.
+2. Open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked** and select
+   `extension/`.
+3. Play a video, open the extension and press **Start translating**.
+
+The [user guide](docs/HELP.md) still describes the original Gemini-based modes.
 
 ## Development
 
