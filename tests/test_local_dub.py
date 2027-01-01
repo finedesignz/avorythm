@@ -76,6 +76,7 @@ def test_citations_are_spelled_out_for_the_voice() -> None:
 
 def test_english_wording_and_sentences() -> None:
     assert local_dub.polish("the translation of the new world") == "the New World Translation"
+    assert local_dub.polish("Matthew 6, 30 and 3") == "Matthew 6:33"
     assert local_dub.sentences("Hola. ¿Qué tal? Bien") == ["Hola.", "¿Qué tal?", "Bien"]
 
 

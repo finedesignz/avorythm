@@ -72,6 +72,8 @@ BOOKS = (
     "Ephesians|Philippians|Colossians|Thessalonians|Timothy|Titus|Philemon|Hebrews|James|Peter|"
     "Jude|Revelation"
 )
+# A spoken verse number such as "seis treinta y tres" can come out as "6, 30 and 3".
+SPLIT_VERSE = re.compile(rf"\b({BOOKS}) (\d{{1,3}}),? ([2-9]0) and ([1-9])\b")
 CITATION = re.compile(rf"\b({BOOKS}) (\d{{1,3}}):\s?(\d{{1,3}})")
 
 Translate = Callable[[np.ndarray], str]
@@ -130,7 +132,7 @@ def polish(text: str) -> str:
     """Use the usual English wording for names the translator gets slightly wrong."""
     for pattern, wording in GLOSSARY:
         text = re.sub(pattern, wording, text, flags=re.IGNORECASE)
-    return text
+    return SPLIT_VERSE.sub(lambda m: f"{m[1]} {m[2]}:{int(m[3]) + int(m[4])}", text)
 
 
 def read_aloud(text: str) -> str:
@@ -346,7 +348,7 @@ def main() -> None:
     import uvicorn
 
     parser = argparse.ArgumentParser(description="Stream2Heart local dubbing helper")
-    parser.add_argument("--model", help="speech model: small, medium, turbo, large-v3")
+    parser.add_argument("--model", default="small", help="speech model: small, medium, turbo, large-v3")
     parser.add_argument(
         "--language", default="es", help="spoken language code, or 'auto' to detect it (slower)"
     )
@@ -355,9 +357,8 @@ def main() -> None:
     logging.basicConfig(level=logging.INFO)
     stay_at_full_speed()
     language = None if args.language == "auto" else args.language
-    # "turbo" hears Spanish best for its speed but is weak at translating by itself.
-    model = args.model or ("turbo" if language == "es" else "small")
-    translate, speak = load_engines(model, args.voice, language)
+    # "turbo" did no better than "small" on Spanish test speech and left a laptop no spare time.
+    translate, speak = load_engines(args.model, args.voice, language)
     print("Ready. Leave this window open while you use Stream2Heart.")
     uvicorn.run(create_app(translate, speak), host=HOST, port=PORT, log_level="warning")
 
