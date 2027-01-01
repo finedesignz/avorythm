@@ -301,7 +301,9 @@ def stay_at_full_speed() -> None:
         log.warning("could not turn off power throttling (%s)", ctypes.get_last_error())
 
 
-def load_engines(whisper_model: str, voice: str, language: str | None) -> tuple[Translate, Speak]:
+def load_engines(
+    whisper_model: str, voice: str, language: str | None, text_log: Path | None = None
+) -> tuple[Translate, Speak]:
     from faster_whisper import WhisperModel
     from kokoro_onnx import Kokoro
     from misaki import en, espeak
@@ -332,7 +334,11 @@ def load_engines(whisper_model: str, voice: str, language: str | None) -> tuple[
         text = " ".join(
             s.text.strip() for s in segments if heard(s.text, s.no_speech_prob, s.avg_logprob)
         )
-        return english(text) if english else text
+        result = english(text) if english else text
+        if text_log and text:
+            with text_log.open("a", encoding="utf-8") as handle:
+                handle.write(f"{len(audio) / INPUT_RATE:.1f}s\nHEARD: {text}\nSAID:  {result}\n\n")
+        return result
 
     def speak(text: str) -> np.ndarray:
         phonemes, _ = pronounce(read_aloud(text))
@@ -355,12 +361,17 @@ def main() -> None:
         "--language", default="es", help="spoken language code, or 'auto' to detect it (slower)"
     )
     parser.add_argument("--voice", default="am_liam", help="Kokoro English voice")
+    parser.add_argument(
+        "--log-text",
+        type=Path,
+        help="for fixing mistakes: append what was heard and said to this file (off by default)",
+    )
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO)
     stay_at_full_speed()
     language = None if args.language == "auto" else args.language
     # "turbo" did no better than "small" on Spanish test speech and left a laptop no spare time.
-    translate, speak = load_engines(args.model, args.voice, language)
+    translate, speak = load_engines(args.model, args.voice, language, args.log_text)
     print("Ready. Leave this window open while you use Stream2Heart.")
     uvicorn.run(create_app(translate, speak), host=HOST, port=PORT, log_level="warning")
 
