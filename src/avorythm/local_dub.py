@@ -348,7 +348,9 @@ def main() -> None:
     import uvicorn
 
     parser = argparse.ArgumentParser(description="Stream2Heart local dubbing helper")
-    parser.add_argument("--model", default="small", help="speech model: small, medium, turbo, large-v3")
+    parser.add_argument(
+        "--model", default="small", help="speech model: small, medium, turbo, large-v3"
+    )
     parser.add_argument(
         "--language", default="es", help="spoken language code, or 'auto' to detect it (slower)"
     )
